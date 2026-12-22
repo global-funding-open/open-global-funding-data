@@ -1,6 +1,8 @@
 # Add or correct a grant
 
-**The easy way:** open a new issue and choose **Submit a grant** or **Report a problem with a listing**. A script checks your answers and replies. A maintainer then compares them with the funder's page.
+**Without a GitHub account:** use the **Submit a grant** and **Report a mistake** page on the website.
+
+**With a GitHub account:** open a new issue and choose **Submit a grant** or **Report a problem with a listing**. A script checks your answers and replies. A maintainer then compares them with the funder's page.
 
 **With Git:** add a file to `data/grants/`, run `python scripts/validate.py`, and open a pull request. The file name must match the `id`.
 

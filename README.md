@@ -31,6 +31,13 @@ If `main` is a protected branch, the daily workflow must be allowed to push to i
 
 The sign-up box appears at the next build. Sign up once yourself and check that the contact, its interests and its regions arrive in Brevo.
 
+### Turn on the submit and report forms
+
+1. Get a free access key from [Web3Forms](https://web3forms.com) with the address that should receive the messages. The key is meant to be public: it can only send mail to that address.
+2. In `config/site.json`, paste it into `form_key`.
+
+Until then, `docs/contribute.html` sends people to the GitHub forms. The free plan covers 250 messages a month. Messages arrive by email and change nothing on the site: check the funder's page, then fill in the GitHub grant form or edit the record.
+
 ## Work on it locally
 
 ```sh

@@ -199,13 +199,12 @@ function card(g,why){
   const paint=()=>{const on=saved.has(g.id);star.textContent=on?"★ Saved":"☆ Save";star.setAttribute("aria-pressed",on);star.setAttribute("aria-label",(on?"Remove from saved: ":"Save: ")+g.title)};
   star.onclick=()=>{saved.has(g.id)?saved.delete(g.id):saved.add(g.id);store.set("saved",JSON.stringify([...saved]));paint();countSaved();if(savedOnly)render()};
   paint();
-  const link=(label,path)=>S.repo?el("a",{className:"btn",href:`https://github.com/${S.repo}${path}`,target:"_blank",rel:"noopener"},label):"";
   const box=el("div",{className:"details",id:g.id+"--more",hidden:true},
     g.computed.dead_link?el("p",{className:"soon"},"This link did not work when we last checked. Search for the funder's site instead."):"",
     el("div",{className:"actions"},
       el("a",{className:"btn primary",href:safe(g.application_url||g.official_url),target:"_blank",rel:"noopener"},g.access==="nomination_only"?"Read about this grant":"Go to funder's page"),
       g.deadline.closes_on&&!ended(g)?el("button",{type:"button",onclick:()=>calendar(g)},"Add deadline to calendar"):"",
-      link("Report a problem","/issues/new?template=report-problem.yml&grant="+encodeURIComponent(g.title+" ("+g.id+")"))),
+      el("a",{className:"btn",href:"contribute.html?grant="+encodeURIComponent(g.title+" ("+g.id+")")+"#report"},"Report a problem")),
     el("dl",{},...rows(g).map(([k,v])=>el("div",{},el("dt",{},k),el("dd",{},v)))));
   const more=el("button",{type:"button",className:"primary","aria-controls":box.id});
   const open=on=>{box.hidden=!on;more.textContent=on?"Hide details":"View details";more.setAttribute("aria-expanded",on)};

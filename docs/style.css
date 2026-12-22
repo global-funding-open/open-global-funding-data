@@ -9,8 +9,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 system-ui,-app
 a{color:var(--main);text-underline-offset:2px}
 h1,h2,h3,p,dl,dd,ul{margin:0}
 ul{padding:0;list-style:none}
-input,select,button,.btn{font:inherit;font-size:.9375rem;min-height:40px;border-radius:6px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);padding:6px 12px}
-input,select{width:100%}
+input,select,textarea,button,.btn{font:inherit;font-size:.9375rem;min-height:40px;border-radius:6px;border:1px solid var(--edge);background:var(--bg);color:var(--ink);padding:6px 12px}
+input,select,textarea{width:100%}
 ::placeholder{color:var(--mute);opacity:1}
 button,.btn{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;font-weight:600;white-space:nowrap}
 button:hover,.btn:hover{border-color:var(--main)}
@@ -87,6 +87,18 @@ button:hover,.btn:hover{border-color:var(--main)}
 .prose li{margin:6px 0 6px 18px;list-style:disc}
 .prose .tag{color:var(--warn);font-weight:600;font-size:.9375rem;margin-bottom:2px}
 .prose .actions{margin-top:20px}
+
+.send{display:grid;gap:14px;max-width:34em;margin:12px 0 16px}
+.send label{font-size:.9375rem;font-weight:600}
+.send small{display:block;color:var(--mute);font-size:.8125rem;font-weight:400}
+.send input:not([type=checkbox]),.send select,.send textarea{display:block;margin-top:4px;font-size:1rem;font-weight:400;min-height:44px}
+.send button{justify-self:start;min-height:44px;padding:6px 20px}
+.send button:disabled{opacity:.6}
+.send .note{margin:0;padding:0;font-size:.875rem}
+.send .done{color:var(--main);font-weight:600}
+.send .soon{color:var(--warn);font-weight:600}
+.prose .types{margin:18px 0 0}
+.prose .types li{margin:0;list-style:none}
 
 .foot{margin-top:40px;border-top:1px solid var(--line);background:var(--soft);font-size:.875rem;color:var(--mute)}
 .foot .wrap{padding-top:20px;padding-bottom:28px}

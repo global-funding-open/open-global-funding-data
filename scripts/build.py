@@ -16,6 +16,7 @@ from common import ROOT, allowed_values, closing_moment, config, expand_countrie
 
 ORDER = {"open": 0, "upcoming": 1, "paused": 2}
 BREVO_FORM = re.compile(r"https://[a-z0-9.-]*sibforms\.com/serve/[A-Za-z0-9_-]+={0,2}$")
+FORM_KEY = re.compile(r"^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$")
 CSV_COLUMNS = [
     "id", "title", "funder", "category", "status", "summary", "currency", "amount_min", "amount_max", "amount_usd_max",
     "deadline_type", "opens_on", "closes_on", "regions", "countries", "focus_area", "applicant_type",
@@ -114,17 +115,23 @@ def render_pages(out, site, settings):
     parts = {p.stem[1:]: p.read_text(encoding="utf-8") for p in out.glob("_*.html")}
     for path in out.glob("_*.html"):
         path.unlink()
-    values = {key.upper(): site[key] for key in ("title", "short_name", "publisher", "tagline", "intro", "scope_note", "description", "brevo_form_url")}
+    values = {key.upper(): site[key] for key in ("title", "short_name", "publisher", "tagline", "intro", "scope_note", "description", "brevo_form_url", "form_key")}
     values["SITE_URL"] = site["site_url"].rstrip("/") + "/" if site["site_url"] else ""
 
     # The sign-up form and the email address only appear once they are set in config/site.json.
     if site["brevo_form_url"] and not BREVO_FORM.match(site["brevo_form_url"]):
         raise ValueError("config/site.json: brevo_form_url must look like https://....sibforms.com/serve/...")
+    if site["form_key"] and not FORM_KEY.match(site["form_key"]):
+        raise ValueError("config/site.json: form_key must be the access key that Web3Forms sent you")
     email = html.escape(site["contact_email"])
     contact = f'<p>Email: <a href="mailto:{email}">{email}</a></p>' if email else ""
     policy = ("<li><strong>Email alerts:</strong> we use your address only to send the alerts you asked for. "
               '<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a> stores it and sends the emails for us. '
               "Every email has an unsubscribe link.</li>") if site["brevo_form_url"] else ""
+    form_policy = ("<li><strong>Grants and mistakes you send us:</strong> these come to our inbox through "
+                   '<a href="https://web3forms.com/privacy">Web3Forms</a>, which also keeps a copy and records your IP address. '
+                   "We use your email address only to reply. Anything you write on GitHub instead is public.</li>") if site["form_key"] else (
+                   "<li><strong>Submissions and reports:</strong> these are public on GitHub, so do not include private details.</li>")
     soon = [(i["page"], html.escape(i["name"]), html.escape(i["what"])) for i in site["coming_soon"]]
     blocks = {
         "KINDS": "\n".join(f"<li><strong>{name}</strong>: {what}</li>" for _, name, what in soon),
@@ -134,6 +141,7 @@ def render_pages(out, site, settings):
         "CHOICES": "\n".join(f'<label><input type="checkbox" value="{name}"> {name}</label>' for _, name, _ in soon),
         "CONTACT": contact,
         "EMAIL_POLICY": policy,
+        "FORM_POLICY": form_policy,
     }
     repo_link = f"https://github.com/{settings['repo']}" if settings["repo"] else ""
 
@@ -146,6 +154,8 @@ def render_pages(out, site, settings):
             template = template.replace(f"__{key}__", html.escape(value))
         if not site["brevo_form_url"]:
             template = re.sub(r"<!--alerts-->.*?<!--/alerts-->\n?", "", template, flags=re.S)
+        off = "noform" if site["form_key"] else "form"
+        template = re.sub(rf"<!--{off}-->.*?<!--/{off}-->\n?", "", template, flags=re.S)
         # Links to GitHub stay hidden until the repository is known.
         if repo_link:
             template = re.sub(r'data-repo="([^"]*)" hidden', lambda m: f'href="{html.escape(repo_link)}{m[1]}"', template)

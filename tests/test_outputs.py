@@ -31,12 +31,30 @@ def test_build_writes_every_output(repo, make, now):
     assert '"repo": "owner/name"' in page and "__TITLE__" not in page
     for name in ("subsidies", "vouchers", "prizes", "tenders"):  # Tabs in the one page, not pages of their own.
         assert f'data-panel="{name}"' in page and f'href="#{name}"' in page
-    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "404.html"}
+    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "contribute.html", "404.html"}
     for path in (repo / "_site").glob("*.html"):
         assert not re.search(r"__[A-Z_]+__", path.read_text())
     assert not list((repo / "_site").glob("_*"))
     assert sum((repo / "_site" / f).stat().st_size for f in ("index.html", "style.css", "theme.js", "logo.svg")) < 100_000
-    assert "https://github.com/owner/name/issues/new?template=submit-grant.yml" in page
+    assert "https://github.com/owner/name/issues/new?template=submit-grant.yml" in (repo / "_site/contribute.html").read_text()
+
+
+def test_forms_replace_github_once_configured(repo, now):
+    site = json.loads((repo / "config/site.json").read_text())
+    write_json(repo / "config/site.json", {**site, "form_key": ""})
+    build(repo, now=now)
+    page = (repo / "_site/contribute.html").read_text()
+    assert "web3forms" not in page and "Both forms are on GitHub" in page
+
+    key = "00000000-0000-4000-8000-000000000000"
+    write_json(repo / "config/site.json", {**site, "form_key": key})
+    build(repo, now=now)
+    page = (repo / "_site/contribute.html").read_text()
+    assert page.count(f'value="{key}"') == 2 and "Both forms are on GitHub" not in page
+    assert "Web3Forms" in (repo / "_site/about.html").read_text()
+    write_json(repo / "config/site.json", {**site, "form_key": "someone@example.org"})
+    with pytest.raises(ValueError):
+        build(repo, now=now)
 
 
 def test_link_results():
