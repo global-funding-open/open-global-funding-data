@@ -1,0 +1,189 @@
+{
+  "checked_on": "2026-12-22",
+  "links": [
+    {
+      "url": "https://rflgd.org/africa-grant-portfolio",
+      "grants": [
+        "rfld-pan-african-grants-2027"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://beittrust.org.uk/beit-trust-grants/",
+      "grants": [
+        "beit-trust-grant-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://civicus.org/index.php/engage-and-act/explore-resourcing-opportunities/crisis-response-fund",
+      "grants": [
+        "civicus-crisis-response-fund"
+      ],
+      "result": "could_not_check",
+      "http_status": 307
+    },
+    {
+      "url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
+      "grants": [
+        "german-embassy-senegal-microprojects"
+      ],
+      "result": "could_not_check",
+      "http_status": 400
+    },
+    {
+      "url": "https://fundinnovation.dev/en/launch-project",
+      "grants": [
+        "fid-innovation-pilot-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://gycaf.org/grant-focus/grant-guidelines/",
+      "grants": [
+        "gycaf-youth-climate-microgrant-2026"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://lilongwe.diplo.de/mw-en/germany-and-malawi/weitere-themen/2699854-2699854",
+      "grants": [
+        "german-embassy-malawi-small-projects"
+      ],
+      "result": "could_not_check",
+      "http_status": 400
+    },
+    {
+      "url": "https://rflgd.org/waff-fund/",
+      "grants": [
+        "rfld-waff-urgent-action"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://thepollinationproject.org/apply/",
+      "grants": [
+        "pollination-project-seed-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
+      "grants": [
+        "awesome-foundation-climate-micro-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/chapters/disability",
+      "grants": [
+        "awesome-foundation-disability-micro-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=conservationandclimate",
+      "grants": [
+        "awesome-foundation-climate-micro-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=disability",
+      "grants": [
+        "awesome-foundation-disability-micro-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.bj.emb-japan.go.jp/itpr_fr/cooperation_fr.html",
+      "grants": [
+        "japan-embassy-benin-apl"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.botswana.emb-japan.go.jp/itpr_en/ggp.html",
+      "grants": [
+        "japan-embassy-botswana-ggp-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.frontlinedefenders.org/en/programme/protection-grants",
+      "grants": [
+        "front-line-defenders-protection-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.frontlinedefenders.org/secure/grant.php",
+      "grants": [
+        "front-line-defenders-protection-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+      "grants": [
+        "japan-embassy-kenya-ggp-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.mamacash.org/funds/resilience-fund/",
+      "grants": [
+        "mama-cash-resilience-fund"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.reecefoundation.charity/get-involved/apply",
+      "grants": [
+        "reece-foundation-water-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+      "grants": [
+        "tony-elumelu-entrepreneurship-programme-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
+      "grants": [
+        "japan-embassy-uganda-ggp-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.unicefventurefund.org/apply-funding",
+      "grants": [
+        "unicef-venture-fund-startup-funding"
+      ],
+      "result": "ok",
+      "http_status": 200
+    }
+  ]
+}
