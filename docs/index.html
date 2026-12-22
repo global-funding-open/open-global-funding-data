@@ -58,7 +58,7 @@ __PANELS__
 <!--alerts-->
 <section class="wrap" aria-labelledby="alerts-heading"><div class="alerts">
 <div>
-<h2 id="alerts-heading">Get weekly funding alerts</h2>
+<h2 id="alerts-heading" tabindex="-1">Get weekly funding alerts</h2>
 <p>New verified grants and non-dilutive funding sent to your inbox every week. Free, no spam.</p>
 </div>
 <form id="alerts" method="post" target="brevo_hidden_target" action="__BREVO_FORM_URL__">
@@ -330,8 +330,11 @@ function view(id){
   document.querySelectorAll("[data-panel]").forEach(n=>n.hidden=n.dataset.panel!==on);
   document.querySelectorAll(".types a").forEach(a=>a.hash==="#"+on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
   prefer(on==="grants"?"Grants":panel(on).querySelector("[data-waitlist]")?.dataset.waitlist)}
+function toAlerts(){$("alerts-heading").focus({preventScroll:true});$("alerts-heading").closest("section").scrollIntoView()}
 function openShared(){
   let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+  // The button at the top of the About page lands here. It runs again once the grants have loaded.
+  if(id==="alerts"&&$("alerts"))return toAlerts();
   view(id);
   if(!id||id==="grants"||panel(id))return;
   if(!grants.some(g=>g.id===id)){if(/^[a-z0-9-]{5,}$/.test(id))$("count").textContent="That grant has closed or been removed. Here are the current grants.";return}
@@ -389,7 +392,7 @@ $("show").onclick=()=>{const at=limit;limit+=PAGE;render();$("list").children[at
 $("saved").onclick=()=>{toggleSaved(!savedOnly);fresh()};
 $("clear").onclick=reset;
 addEventListener("hashchange",openShared);
-if($("alerts"))alerts();
+if($("alerts")){alerts();$("getalerts").onclick=e=>{e.preventDefault();toAlerts()}}
 openShared();countSaved();load();
 </script>
 </body>

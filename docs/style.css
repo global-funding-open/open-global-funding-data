@@ -25,6 +25,8 @@ button:hover,.btn:hover{border-color:var(--main)}
 .brand strong{display:block}
 .brand small{color:var(--mute);font-size:.8125rem}
 .links{display:flex;align-items:center;gap:4px}
+#getalerts{min-height:36px;padding:4px 12px;font-size:.875rem}
+#alerts-heading:focus{outline:0}
 .links a:not(.btn){padding:8px 10px;font-size:.9375rem;font-weight:600;text-decoration:none}
 #theme{min-width:40px;padding:6px;border-color:transparent;font-size:1.125rem}
 
@@ -109,7 +111,12 @@ button:hover,.btn:hover{border-color:var(--main)}
 .alerts .row{display:flex;gap:8px;margin:12px 0 8px}
 .alerts .done{color:var(--main);font-weight:600}
 .alerts .soon{color:var(--warn);font-weight:600}
+/* The footer has the same links, so on small screens the name and the alerts button get the room. */
+@media(max-width:639px){
+.links .wide{display:none}
+}
 @media(max-width:479px){
+.links a:not(.btn){display:none}
 .search{flex-wrap:wrap}
 .search input{flex-basis:100%}
 #country{flex:1 1 0}
