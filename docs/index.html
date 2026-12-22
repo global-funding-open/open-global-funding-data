@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>__TITLE__ (__SHORT_NAME__)</title>
+__HEAD__
+</head>
+<body>
+__HEADER__
+<main>
+<div class="wrap lead">
+<h1>__TAGLINE__</h1>
+<p>__INTRO__</p>
+</div>
+<nav class="types wrap" aria-label="Type of non-dilutive funding">
+<ul>
+<li><a href="#grants" aria-current="true">Grants</a></li>
+__TABS__
+</ul>
+</nav>
+<div class="wrap page" data-panel="grants">
+<form class="search" id="searchform" role="search">
+<input id="q" type="search" aria-label="Search grants" placeholder="Try food, solar or Kenya" autocomplete="off">
+<select id="country" aria-label="Country / Region"></select>
+<button type="button" id="toggle" aria-controls="filters" aria-expanded="false">Filters</button>
+</form>
+<div class="quick" id="chips" role="group" aria-label="Quick start"></div>
+<input type="hidden" id="quick">
+<form class="filters" id="filters" aria-label="Filters">
+<div><label for="focus">Focus area</label><select id="focus"></select></div>
+<div><label for="who">Who can apply</label><select id="who"></select></div>
+<div><label for="type">Funding type</label><select id="type"></select></div>
+<div><label for="led">Led by / Priority group</label><select id="led"></select></div>
+</form>
+<section aria-label="Results">
+<div class="bar">
+<p id="count" role="status">Loading grants…</p>
+<div class="tools">
+<button type="button" id="clear" class="plain" hidden>Clear all</button>
+<a class="btn" id="sharesaved" target="_blank" rel="noopener" hidden>Share list<span class="wide">on WhatsApp</span></a>
+<button type="button" id="saved" aria-pressed="false">★ Saved</button>
+<div class="sort"><label for="sort">Sort</label><select id="sort" aria-label="Sort"><option value="">Closing soonest</option><option value="new">Newest</option><option value="big">Largest amount</option></select></div>
+</div>
+</div>
+<p class="note" id="scope">__SCOPE_NOTE__</p>
+<p class="note" id="hint" hidden></p>
+<ul id="list"></ul>
+<button type="button" id="show" hidden>Show more grants</button>
+<noscript><p>This page needs JavaScript to show grants. You can <a href="dist/active-grants.csv">download the full list</a> instead.</p></noscript>
+<div id="more" hidden>
+<h2>Other grants to check</h2>
+<p class="note">These are not an exact match, but your group may still qualify.</p>
+<ul id="extra"></ul>
+</div>
+<!--alerts--><p class="nudge" id="nudge" hidden>Want to hear when new grants are added? <button type="button" class="plain" data-waitlist="Grants">Get alerts by email</button></p><!--/alerts-->
+</section>
+</div>
+__PANELS__
+<!--alerts-->
+<section class="wrap" aria-labelledby="alerts-heading"><div class="alerts">
+<div>
+<h2 id="alerts-heading">Get weekly funding alerts</h2>
+<p>New verified grants and non-dilutive funding sent to your inbox every week. Free, no spam.</p>
+</div>
+<form id="alerts" method="post" target="brevo_hidden_target" action="__BREVO_FORM_URL__">
+<fieldset>
+<legend>Funding types you want</legend>
+<label><input type="checkbox" value="Grants" checked> Grants</label>
+__CHOICES__
+</fieldset>
+<fieldset>
+<legend>Regions (leave empty for all)</legend>
+<label><input type="checkbox" data-region value="Africa"> Africa</label>
+<label><input type="checkbox" data-region value="Asia"> Asia</label>
+<label><input type="checkbox" data-region value="UK &amp; Europe"> UK &amp; Europe</label>
+<label><input type="checkbox" data-region value="America"> America</label>
+<label><input type="checkbox" data-region value="Global"> Global</label>
+</fieldset>
+<input type="hidden" name="INTERESTS[]" id="interests" value='["Grants"]'>
+<input type="hidden" name="REGION[]" id="regions" value='["Global"]'>
+<input type="text" name="email_address_check" value="" hidden tabindex="-1" autocomplete="off">
+<input type="hidden" name="locale" value="en">
+<div class="row"><input type="email" name="EMAIL" id="email" aria-label="Email address" placeholder="Email address" required autocomplete="email"><button class="primary">Get alerts</button></div>
+<p id="alertstatus" role="status">We'll email you a link to confirm. Unsubscribe at any time. <a href="about.html#privacy">How we use your email</a></p>
+</form>
+<iframe name="brevo_hidden_target" id="brevo" title="Sign-up response" hidden></iframe>
+</div></section>
+<!--/alerts-->
+</main>
+__FOOTER__
+<script>
+"use strict";
+const S=/*__SETTINGS__*/{};
+const $=id=>document.getElementById(id);
+const FIELDS=["q","quick","country","focus","who","type","led","sort"];
+const FILTERS=FIELDS.slice(0,-1);
+const PAGE=10;
+const NAMES=S.countries||{};
+const ANY="Open to all focus areas",INFORMAL="Unregistered groups / Individuals";
+const O=S.options||{focus_area:[],applicant_type:[],funding_type:[],led_by:[]},TERMS=S.terms||{};
+// Each dropdown: the text of its first option, then every option as [value, label].
+const same=a=>a.map(v=>[v,v]);
+const LED={"Youth-led":"Youth-led (under 30 or 35)","Marginalised & minority groups":"Marginalised & minority groups (disability, Indigenous, LGBTQ+, refugee-led)"};
+const MENUS={
+  country:["Any country",[["africa","Pan-African"],["world","Outside Africa (worldwide grants)"],...Object.entries(NAMES).sort((a,b)=>a[1].localeCompare(b[1]))]],
+  focus:["All focus areas",same(O.focus_area.filter(v=>v!==ANY))],
+  who:["All applicants",same(O.applicant_type)],
+  type:["All funding types",same(O.funding_type)],
+  led:["All groups",O.led_by.map(v=>[v,LED[v]||v])]};
+// How well a grant fits: 2 is a direct match, 1 means it is open to all focus areas, 0 is no match.
+const area=(g,name)=>g.focus_area.includes(name)?2:g.focus_area.includes(ANY)?1:0;
+const QUICK={
+  // Some community grants still ask for registration, so the group type alone is not enough.
+  unregistered:["No registration needed",g=>g.eligibility.registration_required==="no"||g.eligibility.registration_required!=="yes"&&g.applicant_type.includes(INFORMAL)?2:0],
+  women:["Women & girls",g=>g.led_by.includes("Women & girls-led")?2:area(g,"Gender & women's rights")],
+  tech:["Tech & digital",g=>area(g,"Technology & digital innovation")],
+  youth:["Youth-led",g=>g.led_by.includes("Youth-led")?2:0],
+  food:["Food & farming",g=>area(g,"Agriculture & food security")],
+  climate:["Climate & energy",g=>area(g,"Climate, energy & environment")],
+  core:["Core / running costs",g=>g.funding_type.includes("Core & unrestricted funding")?2:0]};
+const REGIONS={global:"Worldwide",africa:"Pan-African"};
+const REG={yes:"Must be registered",no:"Unregistered groups can apply",not_stated:"Not stated. Ask the funder"};
+const SPONSOR={accepted:"Accepted",not_accepted:"Not accepted",not_stated:"Not stated"};
+const METHOD={online_form:"Online form",email:"Email",post:"Post or by hand",phone_or_messaging:"Phone or messaging app",nomination:"By nomination only"};
+let grants=[],savedOnly=false,limit=PAGE;
+
+// Storage can be switched off or full. The page must still work.
+const store={get(k){try{return localStorage.getItem(k)}catch{return null}},set(k,v){try{localStorage.setItem(k,v)}catch{}}};
+let saved;try{saved=new Set(JSON.parse(store.get("saved"))||[])}catch{saved=new Set()}
+
+function el(tag,props,...kids){const n=document.createElement(tag);for(const k in props||{})k in n?n[k]=props[k]:n.setAttribute(k,props[k]);n.append(...kids.filter(x=>x!=null&&x!==""));return n}
+const words=s=>{s=s.replace(/-/g," ");return s[0].toUpperCase()+s.slice(1)};
+const safe=u=>/^https?:\/\//i.test(u)?u:"#";
+// Plain lower-case words with a space before each, so that a search matches the start of a word.
+const plain=s=>" "+s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^\p{L}\p{N}]+/gu," ").trim();
+const SMALL=new Set(["and","or","for","in","the","of","to","a","my","our","group","groups","initiative","initiatives","project","projects","organisation","organisations","organization","organizations","program","programme","with","no","not","i","we","un","need","non","dilutive","equity","free","money","grant","grants","fund","funding"]);
+const withTerms=a=>a.flatMap(v=>[v,TERMS[v]||""]).join(" ");
+const day=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+// Whole days from the visitor's own date today.
+const daysTo=d=>{const t=new Date();return Math.round((Date.parse(d)-Date.UTC(t.getFullYear(),t.getMonth(),t.getDate()))/864e5)};
+// The list is rebuilt once a day, so a deadline can pass in between.
+const ended=g=>g.computed.closes_utc&&Date.parse(g.computed.closes_utc)<=Date.now();
+function money(n,c){try{return new Intl.NumberFormat("en",{style:"currency",currency:c,maximumFractionDigits:0,currencyDisplay:"code"}).format(n).replace(/\u00a0/g," ")}catch{return c+" "+n.toLocaleString("en")}}
+function language(c){try{return new Intl.DisplayNames(["en"],{type:"language"}).of(c)}catch{return c}}
+
+function amount(g){
+  const f=g.funding,u=g.computed.amount_usd_max;let t;
+  if(f.amount_status!=="stated")t=f.max_percent_of_income?`Up to ${f.max_percent_of_income}% of your yearly income`:"Amount not stated";
+  else{const a=f.amount_min,b=f.amount_max;
+    t=a==null?"Up to "+money(b,f.currency):b==null?"From "+money(a,f.currency):a===b?money(a,f.currency):money(a,f.currency)+" to "+money(b,f.currency);
+    if(u&&f.currency!=="USD")t+=` (about\u00a0$${Number(u.toPrecision(2)).toLocaleString("en")})`}
+  return t}
+function when(g){
+  const d=g.deadline,s=g.computed.status;
+  if(s==="paused"&&d.note)return[words(d.note),"soon"];
+  if(s==="paused"||d.type==="rolling"&&ended(g))return["Paused for now","soon"];
+  if(d.opens_on&&daysTo(d.opens_on)>0)return["Opens "+day(d.opens_on),"soon"];
+  if(d.closes_on){const n=Math.max(0,daysTo(d.closes_on)); // It can already be tomorrow for the visitor.
+    if(d.type==="fixed")return[`Closes ${day(d.closes_on)} (${n===0?"today":n===1?"1\u00a0day\u00a0left":n+"\u00a0days\u00a0left"})`,n<15?"soon":"open"];
+    return["Rolling until "+day(d.closes_on),"open"]}
+  return["Rolling: "+(d.note||"apply at any time"),"open"]}
+function place(g){
+  const r=(g.geography.regions||[]).map(x=>REGIONS[x]||words(x)),c=(g.geography.countries||[]).map(x=>NAMES[x]||x),x=(g.geography.excluded_countries||[]).map(x=>NAMES[x]||x);
+  return[...r,...c].join(", ")+(x.length?" (not "+x.join(", ")+")":"")}
+
+const where=g=>{const p=place(g);return(g.geography.regions||[]).includes("global")?p:(g.geography.countries||[]).length===1&&!g.geography.regions?p+" only":p};
+function rows(g){
+  const e=g.eligibility,a=g.application,c=g.funding.currency,d=g.deadline;
+  return[["Funding type",g.funding_type.join("; ")],["Focus area",g.focus_area.join("; ")],
+  ["Registration",REG[e.registration_required]],["Apply through a registered partner",e.fiscal_sponsor==="not_stated"?"":SPONSOR[e.fiscal_sponsor]],
+  ["Audited accounts",{true:"Required",false:"Not on the funder's list of what to send"}[e.audited_accounts_required]||"Not stated. Ask the funder"],
+  ["Led by",g.led_by.join(", ")],
+  ["Years running",e.min_years_operating?`At least ${e.min_years_operating}`:""],
+  ["Yearly budget",e.max_annual_budget!=null?"Up to "+money(e.max_annual_budget,c):""],
+  ["Project budget",e.max_project_budget!=null?"Up to "+money(e.max_project_budget,c):""],
+  ["Also note",e.note],["How to apply",METHOD[a.method]],
+  ["Closing time",d.closes_at?`${d.closes_at} (${d.timezone.replace(/_/g," ")})`:""],
+  ["Languages",a.languages.map(language).join(", ")||"Not stated"],
+  ["Decision",a.decision_weeks_max?`Within ${a.decision_weeks_max} weeks`:""],
+  ["Last checked",day(g.provenance.last_verified_on)]].filter(r=>r[1])}
+
+// Say why a grant is in the results, because its text may not repeat the visitor's word.
+const TOPIC={women:"Gender & women's rights",tech:"Technology & digital innovation",food:"Agriculture & food security",climate:"Climate, energy & environment"};
+function reason(g,v){
+  const w=keywords(v.q),asked=[v.focus,TOPIC[v.quick]].filter(Boolean),told=plain(g.title+" "+covered(g.summary));
+  const areas=g.focus_area.filter(a=>a!==ANY&&(asked.includes(a)||w.some(x=>!told.includes(" "+x)&&plain(withTerms([a])).includes(" "+x))));
+  // Name the area that fits most of the words, and the first word when it is a tie.
+  const hits=a=>w.reduce((n,x,i)=>n+(plain(withTerms([a])).includes(" "+x)?1+(i?0:.5):0),0);
+  if(areas.length)return"Covers "+areas.sort((a,b)=>hits(b)-hits(a))[0];
+  return g.focus_area.includes(ANY)&&(asked.length||w.some(x=>!told.includes(" "+x)&&ALL.includes(" "+x)))?"Open to any kind of work":""}
+const link=g=>location.origin+location.pathname+"#"+g.id;
+const message=g=>`${g.title} (${g.funder.name})\n${amount(g)}\n${when(g)[0]}\n${link(g)}`;
+// The languages an application can be written in, most useful first.
+function speaks(g){
+  const l=g.application.languages,first=["en","fr","pt","ar","sw"].filter(x=>l.includes(x));
+  return l.length?"Apply in "+[...first,...l.filter(x=>!first.includes(x))].slice(0,3).map(language).join(", ")+(l.length>3?` +${l.length-3}`:""):""}
+function card(g,why){
+  const[text,cls]=when(g);
+  const star=el("button",{type:"button"});
+  const paint=()=>{const on=saved.has(g.id);star.textContent=on?"★ Saved":"☆ Save";star.setAttribute("aria-pressed",on);star.setAttribute("aria-label",(on?"Remove from saved: ":"Save: ")+g.title)};
+  star.onclick=()=>{saved.has(g.id)?saved.delete(g.id):saved.add(g.id);store.set("saved",JSON.stringify([...saved]));paint();countSaved();if(savedOnly)render()};
+  paint();
+  const link=(label,path)=>S.repo?el("a",{className:"btn",href:`https://github.com/${S.repo}${path}`,target:"_blank",rel:"noopener"},label):"";
+  const box=el("div",{className:"details",id:g.id+"--more",hidden:true},
+    g.computed.dead_link?el("p",{className:"soon"},"This link did not work when we last checked. Search for the funder's site instead."):"",
+    el("div",{className:"actions"},
+      el("a",{className:"btn primary",href:safe(g.application_url||g.official_url),target:"_blank",rel:"noopener"},g.access==="nomination_only"?"Read about this grant":"Go to funder's page"),
+      g.deadline.closes_on&&!ended(g)?el("button",{type:"button",onclick:()=>calendar(g)},"Add deadline to calendar"):"",
+      link("Report a problem","/issues/new?template=report-problem.yml&grant="+encodeURIComponent(g.title+" ("+g.id+")"))),
+    el("dl",{},...rows(g).map(([k,v])=>el("div",{},el("dt",{},k),el("dd",{},v)))));
+  const more=el("button",{type:"button",className:"primary","aria-controls":box.id});
+  const open=on=>{box.hidden=!on;more.textContent=on?"Hide details":"View details";more.setAttribute("aria-expanded",on)};
+  more.onclick=()=>open(box.hidden);open(false);
+  const[main,extra]=amount(g).split(" (");
+  return el("li",{className:"card",id:g.id},
+    el("div",{className:"head"},
+      el("div",{},el("h2",{},g.title),el("p",{className:"sub"},g.funder.name)),
+      el("p",{className:"facts"},el("b",{},main,extra?el("span",{style:"font-weight:400"}," ("+extra):""),el("span",{className:cls},text))),
+    why?el("p",{className:"why"},"✓ "+why):"",
+    el("p",{className:"text"},g.summary),
+    el("ul",{className:"badges","aria-label":"Where and who"},el("li",{className:"key"},where(g)),...[...g.eligibility_tags.filter(t=>t!=="Women-led"&&t!=="Youth-led"),...g.eligibility.audited_accounts_required===false?["No audited accounts asked for"]:[],...g.led_by.filter(x=>x!=="Open to all").map(x=>x.endsWith("-led")?x:"For "+x[0].toLowerCase()+x.slice(1))].map(t=>el("li",{className:"key"},t)),...[speaks(g),...g.applicant_type].filter(Boolean).map(t=>el("li",{},t))),
+    el("div",{className:"actions"},more,star,el("a",{className:"btn",href:"https://wa.me/?text="+encodeURIComponent(message(g)),target:"_blank",rel:"noopener","aria-label":"Share on WhatsApp: "+g.title},"Share",el("span",{className:"wide"},"on WhatsApp"))),
+    box)}
+
+function calendar(g){
+  const c=g.deadline.closes_on,next=new Date(Date.parse(c)+864e5).toISOString().slice(0,10),esc=s=>s.replace(/[\\;,]/g,"\\$&").replace(/\s+/g," ");
+  const ics=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//OpGFD//Grants//EN","BEGIN:VEVENT","UID:"+g.id+"@opgfd","DTSTAMP:"+new Date().toISOString().replace(/[-:]|\.\d+/g,""),
+    "DTSTART;VALUE=DATE:"+c.replace(/-/g,""),"DTEND;VALUE=DATE:"+next.replace(/-/g,""),"SUMMARY:"+esc("Deadline: "+g.title),"URL:"+g.official_url,"END:VEVENT","END:VCALENDAR",""].join("\r\n");
+  const a=el("a",{href:URL.createObjectURL(new Blob([ics],{type:"text/calendar"})),download:g.id+".ics"});a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1e4)}
+
+// Phrases that mean something different from their separate words.
+const PHRASES=[[/ solar( powered)? (water )?pumps?\b/," water pump"],[/ (no|without|not) audit(ed)?( accounts?)?\b/," unaudited"],[/ (no registration|not registered|without registration)\b/," unregistered"],[/ for profit\b/," company"],[/ r d\b/," research"],[/ self help\b/," informal"]];
+// Every country name in English and French, longest first, so "Guinea-Bissau" is not read as "Guinea".
+const PLACES=(()=>{
+  const out=new Map([["uk","GB"],["england","GB"],["scotland","GB"],["wales","GB"],["usa","US"],["america","US"],["asia",""],["europe",""],["latin america",""]].map(([n,c])=>[" "+n,{code:c,name:c==="US"?"the USA":c==="GB"?"the UK":n.replace(/\b./g,x=>x.toUpperCase())}]));
+  try{const names=["en","fr"].map(l=>new Intl.DisplayNames([l],{type:"region",fallback:"none"}));
+    for(let a=65;a<91;a++)for(let b=65;b<91;b++){const c=String.fromCharCode(a,b);if(/^(EU|EZ|UN|XA|XB|ZZ|QO|[X].)$/.test(c))continue;for(const n of names){const t=n.of(c);if(t)out.set(plain(t),{code:c,name:names[0].of(c)})}}}catch{}
+  for(const c in NAMES)out.set(plain(NAMES[c]),{code:c,name:NAMES[c]});
+  return[...out].filter(([n])=>n.trim().length>1).sort((a,b)=>b[0].length-a[0].length)})();
+let last={};
+function ask(q){
+  if(last.q===q)return last;
+  let text=plain(q),place=null;
+  for(const[from,to]of PHRASES)text=text.replace(from,to);
+  for(const[name,where]of PLACES)if((text+" ").includes(name+" ")){place=where;text=(text+" ").replace(name+" "," ").trimEnd();break}
+  return last={q,place,words:text.split(" ").filter(w=>w.length>1&&!SMALL.has(w))}}
+const keywords=q=>ask(q).words;
+const opento=(g,code)=>g.computed.countries.includes(code)||g.computed.is_global&&!(g.geography.excluded_countries||[]).includes(code);
+const values=()=>({...Object.fromEntries(FIELDS.map(f=>[f,$(f).value])),place:ask($("q").value).place});
+function fit(g,v){
+  const c=g.computed;
+  if(savedOnly&&!saved.has(g.id))return 0;
+  if(v.who&&!g.applicant_type.includes(v.who)||v.type&&!g.funding_type.includes(v.type)||v.led&&!g.led_by.includes(v.led))return 0;
+  if(v.country==="africa"){if(!c.is_global&&!(g.geography.regions||[]).includes("africa"))return 0}
+  else if(v.country==="world"){if(!c.is_global)return 0}
+  else if(v.country&&!opento(g,v.country))return 0;
+  if(v.place&&!opento(g,v.place.code))return 0; // A country typed in the search works like the filter.
+  let best=2;
+  if(v.focus)best=Math.min(best,area(g,v.focus));
+  if(v.quick)best=Math.min(best,QUICK[v.quick][1](g));
+  for(const w of keywords(v.q))best=Math.min(best,g.text.includes(" "+w)?2:g.focus_area.includes(ANY)&&ALL.includes(" "+w)?1:0);
+  return best}
+const ALL=plain(withTerms(O.focus_area)+" youth young");
+// When little matches, suggest grants that miss only on topic. Rules about who can apply still hold.
+const VAGUE=new Set(["security","community","development","support","infrastructure","infra","training","skills","local","costs","cost"]);
+function nearby(v,found){
+  if(savedOnly||found.length>2||!(v.q||v.focus||v.quick))return[];
+  const all=keywords(v.q),strong=all.filter(x=>!VAGUE.has(x)),w=strong.length?strong:all,topic=["women","tech","food","climate"].includes(v.quick),score=g=>w.filter(x=>g.text.includes(" "+x)).length;
+  // If no word is known, fall back to grants that accept any kind of work, so nobody hits a dead end.
+  const pool=grants.filter(g=>!found.includes(g)&&g.computed.status!=="paused"&&fit(g,{...v,q:"",focus:"",quick:topic?"":v.quick}));
+  const known=pool.some(score),near=g=>!w.length||(known?score(g):g.focus_area.includes(ANY));
+  return pool.filter(near)
+    .sort((a,b)=>score(b)-score(a)).slice(0,3)}
+
+// Only offer choices that lead to at least one grant, given everything else that is chosen.
+function menus(v,all){
+  for(const f in MENUS){
+    const[first,options]=MENUS[f];
+    $(f).replaceChildren(el("option",{value:""},first),...options.filter(([o])=>all||o===v[f]||grants.some(g=>fit(g,{...v,[f]:o}))).map(([o,label])=>el("option",{value:o},label)));
+    $(f).value=v[f]}}
+function chips(){
+  const pick=(k,label)=>el("button",{type:"button",value:k,"aria-pressed":$("quick").value===k,onclick:()=>{if(!k)return reset();$("quick").value=$("quick").value===k?"":k;fresh()}},label);
+  $("chips").replaceChildren(pick("","All grants"),...Object.entries(QUICK).filter(([,[,test]])=>grants.some(test)).map(([k,[label]])=>pick(k,label)))}
+
+const largest=g=>g.computed.amount_usd_max??g.computed.amount_usd_min??-1;
+// Point people to a tab that is not open yet, or explain what is open to their country.
+const SOON=[["subsidies",/ subsid/],["vouchers",/ voucher/],["prizes",/ (prize|award|challenge)/],["tenders",/ (tender|procurement|contract|consult|bid)/]];
+function hint(v,found){
+  const q=plain(v.q),soon=SOON.find(([,test])=>test.test(q)),box=$("hint"),p=v.place;
+  box.replaceChildren();
+  if(soon)box.append(`${words(soon[0])} are coming soon. `,el("a",{href:"#"+soon[0]},`See what is planned for ${soon[0]}`));
+  else if(p&&!NAMES[p.code])box.append(`We do not list grants only for ${p.name} yet. `+(found.length?"These are open worldwide.":""));
+  box.hidden=!box.childNodes.length}
+function render(){
+  const v=values(),how=new Map(grants.map(g=>[g,fit(g,v)])),found=grants.filter(g=>how.get(g)),used=FILTERS.filter(f=>v[f]);
+  if(v.sort==="new")found.sort((a,b)=>b.provenance.first_listed_on.localeCompare(a.provenance.first_listed_on));
+  if(v.sort==="big")found.sort((a,b)=>largest(b)-largest(a));
+  // Direct matches come before grants that are open to every focus area.
+  const words=keywords(v.q),named=g=>words.some(x=>plain(g.title).includes(" "+x)),
+    kept=g=>!g.led_by.includes("Open to all")&&!v.led&&!["women","youth"].includes(v.quick)&&!named(g),rank=g=>how.get(g)*4+(named(g)?2:0)-(kept(g)?5:0); // Most visitors cannot get a grant kept for certain groups.
+  if(v.q||v.focus||v.quick)found.sort((a,b)=>rank(b)-rank(a));
+  menus(v);
+  document.querySelectorAll("#chips button").forEach(b=>b.setAttribute("aria-pressed",b.value===v.quick));
+  $("show").hidden=found.length<=limit;
+  document.querySelector(".sort").hidden=found.length<(used.length||savedOnly?8:4);
+  $("clear").hidden=!used.some(f=>f!=="quick")&&!savedOnly; // The "All grants" chip already clears a chip.
+  $("scope").hidden=used.length>0||savedOnly;
+  const n=used.filter(f=>f in MENUS&&f!=="country").length;$("toggle").textContent=n?`Filters (${n})`:"Filters";
+  $("count").textContent=found.length?`${found.length} ${found.length===1?"grant":"grants"}`:savedOnly&&!saved.size?"You have not saved any grants yet.":v.q?`No grants for “${v.q.trim()}” yet.`:"No grants match. Try removing a filter.";
+  $("list").replaceChildren(...found.slice(0,limit).map(g=>card(g,reason(g,v))));
+  hint(v,found);
+  $("sharesaved").hidden=!savedOnly||!found.length;
+  $("sharesaved").href="https://wa.me/?text="+encodeURIComponent("Grants to look at:\n\n"+found.map(message).join("\n\n"));
+  const extra=nearby(v,found);
+  $("more").hidden=!extra.length;$("extra").replaceChildren(...extra.map(g=>card(g,reason(g,v)||(g.focus_area.includes(ANY)?"Open to any kind of work":""))));
+  if($("nudge"))$("nudge").hidden=found.length>2}
+// Keep the filters in the address, so a filtered list can be bookmarked or shared.
+function remember(){
+  const p=new URLSearchParams();FIELDS.forEach(f=>{if($(f).value)p.set(f,$(f).value)});
+  history.replaceState(null,"",location.pathname+([...p].length?"?"+p:""))}
+function recall(){new URLSearchParams(location.search).forEach((v,k)=>{if(FIELDS.includes(k)&&(k!=="quick"||Object.hasOwn(QUICK,v))){$(k).value=v;if($(k).value!==v)$(k).value=""}})}
+function fresh(){limit=PAGE;remember();render()}
+function countSaved(){$("saved").textContent=saved.size?`★ Saved (${saved.size})`:"★ Saved"}
+function toggleSaved(on){savedOnly=on;$("saved").setAttribute("aria-pressed",on);$("saved").classList.toggle("primary",on)}
+function reset(){FIELDS.forEach(f=>$(f).value="");toggleSaved(false);fresh()}
+// The tabs. Each has its own address, so the back button and shared links work.
+let prefer=()=>{};
+const panel=id=>[...document.querySelectorAll("[data-panel]")].find(n=>n.dataset.panel===id);
+function view(id){
+  const on=panel(id)?id:"grants";
+  document.querySelectorAll("[data-panel]").forEach(n=>n.hidden=n.dataset.panel!==on);
+  document.querySelectorAll(".types a").forEach(a=>a.hash==="#"+on?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
+  prefer(on==="grants"?"Grants":panel(on).querySelector("[data-waitlist]")?.dataset.waitlist)}
+function openShared(){
+  let id;try{id=decodeURIComponent(location.hash.slice(1))}catch{return}
+  view(id);
+  if(!id||id==="grants"||panel(id))return;
+  if(!grants.some(g=>g.id===id)){if(/^[a-z0-9-]{5,}$/.test(id))$("count").textContent="That grant has closed or been removed. Here are the current grants.";return}
+  if(!$(id)){reset();limit=grants.length;history.replaceState(null,"","#"+id);render()}
+  document.querySelectorAll(".target").forEach(n=>n.classList.remove("target"));
+  const n=$(id);n.classList.add("target");if(n.querySelector(".details").hidden)n.querySelector("button").click();n.scrollIntoView()}
+
+// Leave out what a grant refuses to pay for, or "salaries" would find grants that do not cover them.
+const covered=s=>s.split(/(?<=\.)\s+/).filter(x=>!/\bnot\b/i.test(x)).join(" ");
+function show(data,old){
+  grants=data.grants.filter(g=>g.category==="grant"&&!(g.deadline.type==="fixed"&&ended(g))).map(g=>{
+    const c=g.computed,not=g.geography.excluded_countries||[],where=c.is_global?Object.keys(NAMES).filter(k=>!not.includes(k)):c.countries;
+    return{...g,text:plain([g.title,g.funder.name,covered(g.summary),place(g),...g.application.languages.map(language),g.application.languages.includes("fr")?"francais":"",g.eligibility.audited_accounts_required===false?"unaudited":"",...where.map(k=>NAMES[k]||""),...g.eligibility_tags,covered(g.eligibility.note||""),withTerms([...g.focus_area,...g.applicant_type,...g.funding_type,...g.led_by])].join(" "))}});
+  chips();
+  $("updated").textContent=(old?"You seem to be offline. Showing the copy from ":"Updated ")+day(data.generated_on)+".";
+  render();openShared()}
+async function load(){
+  try{
+    const r=await fetch("dist/active-grants.json");if(!r.ok)throw new Error(r.status);
+    const body=await r.text();show(JSON.parse(body));store.set("grants-2",body)
+  }catch{
+    const old=store.get("grants-2");
+    if(old)show(JSON.parse(old),true);
+    else{$("count").textContent="The grants could not be loaded. Check your connection and ";$("count").append(el("button",{type:"button",onclick:load},"Try again"))}}}
+
+// The sign-up form posts to Brevo inside a hidden frame, so nobody leaves the page.
+function alerts(){
+  const form=$("alerts"),status=$("alertstatus"),boxes=[...form.querySelectorAll("[type=checkbox]:not([data-region])")],regions=[...form.querySelectorAll("[data-region]")];
+  let waiting,touched=false;
+  form.onchange=e=>{if(boxes.includes(e.target))touched=true};
+  // Opening a tab ticks that funding type only, unless the visitor has already chosen.
+  prefer=name=>{if(!touched)boxes.forEach(b=>b.checked=b.value===name)};
+  const say=(text,cls)=>{clearTimeout(waiting);waiting=0;status.textContent=text;status.className=cls};
+  form.onsubmit=e=>{
+    if(!navigator.onLine){e.preventDefault();return say("You seem to be offline. Please try again when you are connected.","soon")}
+    const ticked=(list,none)=>{const on=list.filter(b=>b.checked).map(b=>b.value);return JSON.stringify(on.length?on:[none])};
+    $("interests").value=ticked(boxes,"Grants");
+    $("regions").value=ticked(regions,"Global");
+    say("Sending…","");
+    waiting=setTimeout(()=>say("This is taking too long. Please check your connection and try again.","soon"),30000)};
+  // Brevo does not let this page read its answer, so the message must not promise that it worked.
+  $("brevo").onload=()=>{if(waiting)say("Almost done. Open the email we send you and click the link to confirm. Nothing after a few minutes? Check your spam folder or try again.","done")};
+  document.querySelectorAll("[data-waitlist]").forEach(n=>n.onclick=()=>{
+    // Someone joining from one tab wants that type only, unless they have already chosen.
+    boxes.forEach(b=>{b.checked=b.value===n.dataset.waitlist||touched&&b.checked});
+    form.scrollIntoView({block:"center"});$("email").focus({preventScroll:true})})}
+
+menus(values(),true);
+recall();
+$("filters").onsubmit=e=>e.preventDefault();
+$("searchform").onsubmit=e=>{e.preventDefault();document.activeElement.blur();$("searchform").scrollIntoView()};
+$("q").oninput=$("country").onchange=$("filters").onchange=$("sort").onchange=fresh;
+$("toggle").onclick=()=>$("toggle").setAttribute("aria-expanded",$("filters").classList.toggle("open"));
+$("show").onclick=()=>{const at=limit;limit+=PAGE;render();$("list").children[at]?.querySelector("button").focus()};
+$("saved").onclick=()=>{toggleSaved(!savedOnly);fresh()};
+$("clear").onclick=reset;
+addEventListener("hashchange",openShared);
+if($("alerts"))alerts();
+openShared();countSaved();load();
+</script>
+</body>
+</html>

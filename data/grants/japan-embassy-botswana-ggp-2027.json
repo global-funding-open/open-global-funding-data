@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0",
+  "id": "japan-embassy-botswana-ggp-2027",
+  "category": "grant",
+  "title": "Japan grassroots project grant: Botswana",
+  "summary": "Funds projects in Botswana in education, health, water and energy, farming and the environment. For non-profit bodies, including community organisations, schools, clinics and local authorities.",
+  "funder": {
+    "name": "Embassy of Japan in Botswana",
+    "website": "https://www.botswana.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.botswana.emb-japan.go.jp/itpr_en/ggp.html",
+  "application_url": "https://www.botswana.emb-japan.go.jp/itpr_en/ggp.html",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "BWP",
+    "amount_max": 2000000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-17"
+  },
+  "geography": {
+    "countries": [
+      "BW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "At least two years of experience in the sector of the project."
+  },
+  "application": {
+    "method": "post",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Agriculture & food security",
+    "Climate, energy & environment",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.botswana.emb-japan.go.jp/itpr_en/ggp.html",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  },
+  "series_id": "japan-embassy-botswana-ggp"
+}

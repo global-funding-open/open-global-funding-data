@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.1",
+  "id": "beit-trust-grant-2027",
+  "category": "grant",
+  "title": "Beit Trust building and equipment grant",
+  "summary": "Grants for established, independent secondary schools, hospitals and health centres in Malawi, Zambia and Zimbabwe. Most go to buildings and other lasting improvements. Primary schools are very rarely funded.",
+  "funder": {
+    "name": "The Beit Trust",
+    "website": "https://beittrust.org.uk/"
+  },
+  "official_url": "https://beittrust.org.uk/beit-trust-grants/",
+  "application_url": "https://beittrust.org.uk/beit-trust-grants/",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_max": 50000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-05-31"
+  },
+  "geography": {
+    "countries": [
+      "MW",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Send a letter by email first. If it is accepted you get the full form, which must be complete by 31 May. Running costs and new organisations are not covered."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing"
+  ],
+  "applicant_type": [
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://beittrust.org.uk/beit-trust-grants/",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

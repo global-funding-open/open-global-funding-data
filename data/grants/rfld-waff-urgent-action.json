@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.1",
+  "id": "rfld-waff-urgent-action",
+  "category": "grant",
+  "title": "West Africa feminist fund: urgent action grant",
+  "summary": "Fast, small grants for women-led groups in West Africa that face an urgent threat or a chance to act. The funder aims to decide within five working days.",
+  "funder": {
+    "name": "Réseau des Femmes Leaders pour le Développement (RFLD)",
+    "website": "https://rflgd.org/"
+  },
+  "official_url": "https://rflgd.org/waff-fund/",
+  "application_url": "https://rflgd.org/waff-fund/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 5000
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "BJ",
+      "BF",
+      "CV",
+      "CI",
+      "GM",
+      "GH",
+      "GN",
+      "GW",
+      "LR",
+      "ML",
+      "NE",
+      "NG",
+      "SN",
+      "SL",
+      "TG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "accepted",
+    "note": "Groups that support vulnerable people can also apply. Registration is preferred. Unregistered groups may be accepted case by case through a registered partner. Use the form and secure address in the funder's guidelines."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr",
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Rapid response & emergency grants"
+  ],
+  "led_by": [
+    "Women & girls-led",
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [
+    "Fiscal sponsor accepted"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://rflgd.org/waff-fund/",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

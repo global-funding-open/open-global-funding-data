@@ -1,0 +1,31 @@
+{
+  "_note": "Units of each currency per 1 GBP. Used only to sort grants into size tiers. Refresh every few months.",
+  "source": "https://www.trade-tariff.service.gov.uk/exchange_rates/view/2026-12",
+  "month": "2026-12",
+  "per_gbp": {
+    "USD": 1.3158,
+    "EUR": 1.2003,
+    "GBP": 1,
+    "KES": 171.095,
+    "BWP": 18.5103,
+    "ZAR": 22.6158,
+    "NGN": 1776.8402,
+    "GHS": 15.4584,
+    "UGX": 5493.6973,
+    "TZS": 3489.1633,
+    "JPY": 209.7266,
+    "CAD": 1.8828,
+    "AUD": 1.9556,
+    "CHF": 1.109,
+    "SEK": 13.3671,
+    "NOK": 12.7389,
+    "DKK": 8.9719,
+    "XOF": 787.3573,
+    "XAF": 787.3573,
+    "ETB": 215.9121,
+    "RWF": 1945.7689,
+    "ZMW": 27.1451,
+    "MAD": 13.1191,
+    "EGP": 70.821
+  }
+}

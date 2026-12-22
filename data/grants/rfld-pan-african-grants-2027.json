@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.1",
+  "id": "rfld-pan-african-grants-2027",
+  "category": "grant",
+  "title": "Pan-African grants for women-led organisations 2027",
+  "summary": "Flexible grants for organisations led by and serving women and girls, vulnerable groups or people with disabilities. Core support can pay for overheads and staff wellbeing.",
+  "funder": {
+    "name": "Réseau des Femmes Leaders pour le Développement (RFLD)",
+    "website": "https://rflgd.org/"
+  },
+  "official_url": "https://rflgd.org/africa-grant-portfolio",
+  "application_url": "https://rflgd.org/africa-grant-portfolio",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 25000,
+    "amount_max": 500000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "opens in January 2027, exact day not announced"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "There are five grant sizes. Groups that receive the larger ones must send audited reports each year. Check the final rules when the call opens."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "fr",
+      "en",
+      "pt"
+    ]
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Community groups & CBOs"
+  ],
+  "funding_type": [
+    "Core & unrestricted funding",
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Women & girls-led",
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [
+    "Women-led"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://rflgd.org/africa-grant-portfolio",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  },
+  "listing_state": "paused"
+}

@@ -1,0 +1,137 @@
+name: Update and publish
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # Away from the top of the hour, when GitHub may drop jobs.
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["data/**", "docs/**", "config/**", "schema/**", "scripts/**"]
+    # Pushes made by this workflow use the built-in token, which never starts another run.
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  # Until the website is switched on in Settings > Pages, stop here without an error.
+  ready:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: read
+    outputs:
+      pages: ${{ steps.check.outputs.pages }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type)" = "workflow" ]; then
+            echo "pages=on" >> "$GITHUB_OUTPUT"
+          else
+            echo "pages=off" >> "$GITHUB_OUTPUT"
+            echo "::notice::Nothing was published. In Settings > Pages, set the source to GitHub Actions, then run this workflow again."
+          fi
+
+  update:
+    needs: ready
+    if: needs.ready.outputs.pages == 'on'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      issues: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+      - run: pip install -r requirements.txt
+
+      - name: Check every grant record
+        run: python scripts/validate.py
+
+      - name: Look for new candidates
+        if: github.event_name != 'push'
+        run: python scripts/fetch_candidates.py || echo "::warning::The feed could not be read. Existing grants are not affected."
+
+      - name: Archive closed grants
+        run: python scripts/archive.py
+
+      - name: Check links
+        if: github.event_name != 'push'
+        run: python scripts/check_links.py
+
+      - name: Find the site address
+        id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+        run: python scripts/validate_and_build.py --repo "$GITHUB_REPOSITORY" --site-url "$SITE_URL"
+
+      - name: Save the results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data dist pending
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Daily update"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+      - name: Make sure the labels exist
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh label create submission --color 2B6777 --description "A grant someone sent in" --force
+          gh label create accepted --color 0E8A16 --description "Checked against the funder's page. Creates a pull request" --force
+          gh label create correction --color F5A623 --description "A problem with a listing" --force
+          gh label create dead-link --color B60205 --description "Links that no longer work" --force
+
+      - name: Report dead links
+        if: github.event_name != 'push'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python - > dead.md <<'PY'
+          import json
+          rows = json.load(open("dist/link-report.json"))["links"]
+          for row in rows:
+              if row["result"] == "dead":
+                  print(f"- {', '.join(row['grants'])}: {row['url']} ({row['http_status']})")
+          PY
+          number=$(gh issue list --label dead-link --state open --limit 1 --json number --jq '.[0].number // empty')
+          if [ -s dead.md ] && [ -z "$number" ]; then
+            gh issue create --title "Dead links to check" --label dead-link --body-file dead.md
+          elif [ -s dead.md ]; then
+            gh issue edit "$number" --body-file dead.md
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "All of these links work again or were removed."
+          fi
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v5

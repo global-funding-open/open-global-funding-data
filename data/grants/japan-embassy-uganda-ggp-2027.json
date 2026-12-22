@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "id": "japan-embassy-uganda-ggp-2027",
+  "category": "grant",
+  "title": "Japan grassroots project grant: Uganda",
+  "summary": "Grants for non-profit groups, schools and health facilities in Uganda to carry out projects that meet basic needs in their community.",
+  "funder": {
+    "name": "Embassy of Japan in Uganda",
+    "website": "https://www.ug.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
+  "application_url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 100000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-15"
+  },
+  "geography": {
+    "countries": [
+      "UG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "min_years_operating": 2,
+    "note": "You need two years of annual and financial reports and one full-time paid worker. The project itself must be audited. Running costs, training on its own, land and private schools are not covered. A second round closes on 15 June."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

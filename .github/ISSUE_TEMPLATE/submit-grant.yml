@@ -1,0 +1,315 @@
+name: Submit a grant
+description: Tell us about a grant that African grassroots groups can apply for.
+title: '[Grant]: '
+labels:
+- submission
+body:
+- type: markdown
+  attributes:
+    value: 'Thank you for sharing a grant. You need the funder''s own page open. If the page does not
+      say something, choose "Not stated" or leave the box empty. Please do not guess.
+
+
+      This form is public. Do not include phone numbers, private emails or passwords.
+
+      '
+- type: input
+  id: title
+  attributes:
+    label: Grant name
+    placeholder: 'Example: Community Seed Grant 2027'
+  validations:
+    required: true
+- type: input
+  id: funder
+  attributes:
+    label: Funder name
+    description: The organisation giving the money, not the website where you saw it.
+  validations:
+    required: true
+- type: input
+  id: official_url
+  attributes:
+    label: Link to the funder's own page
+    description: Links to grant listing sites cannot be accepted.
+    placeholder: https://
+  validations:
+    required: true
+- type: input
+  id: application_url
+  attributes:
+    label: Link to apply
+    description: Leave empty if it is the same page.
+    placeholder: https://
+  validations:
+    required: false
+- type: textarea
+  id: summary
+  attributes:
+    label: What does it fund?
+    description: One or two sentences in your own words. Please do not copy text from the funder.
+  validations:
+    required: true
+- type: dropdown
+  id: access
+  attributes:
+    label: Can groups apply directly?
+    options:
+    - Yes, open call
+    - Yes, starting with an expression of interest
+    - No, by nomination or invitation only
+  validations:
+    required: true
+- type: dropdown
+  id: method
+  attributes:
+    label: How do you apply?
+    options:
+    - Online form
+    - Email
+    - Post or by hand
+    - Phone or messaging app
+    - Nomination
+  validations:
+    required: true
+- type: dropdown
+  id: deadline_type
+  attributes:
+    label: Deadline type
+    options:
+    - Fixed closing date
+    - Rolling (apply at any time)
+  validations:
+    required: true
+- type: input
+  id: closes_on
+  attributes:
+    label: Closing date
+    description: Year-month-day. Required for a fixed closing date.
+    placeholder: '2027-05-31'
+  validations:
+    required: false
+- type: input
+  id: currency
+  attributes:
+    label: Currency
+    description: Three letters. Leave empty if no amount is stated.
+    placeholder: USD
+  validations:
+    required: false
+- type: input
+  id: amount_min
+  attributes:
+    label: Smallest grant
+    description: Numbers only.
+    placeholder: '1000'
+  validations:
+    required: false
+- type: input
+  id: amount_max
+  attributes:
+    label: Largest grant
+    description: Numbers only.
+    placeholder: '5000'
+  validations:
+    required: false
+- type: dropdown
+  id: countries
+  attributes:
+    label: Where must the applicant be based?
+    description: You can choose more than one.
+    multiple: true
+    options:
+    - All of Africa
+    - Anywhere in the world
+    - North Africa
+    - West Africa
+    - Central Africa
+    - East Africa
+    - Southern Africa
+    - Algeria
+    - Angola
+    - Benin
+    - Botswana
+    - Burkina Faso
+    - Burundi
+    - Cabo Verde
+    - Cameroon
+    - Central African Republic
+    - Chad
+    - Comoros
+    - Congo
+    - Côte d'Ivoire
+    - Democratic Republic of the Congo
+    - Djibouti
+    - Egypt
+    - Equatorial Guinea
+    - Eritrea
+    - Eswatini
+    - Ethiopia
+    - Gabon
+    - Gambia
+    - Ghana
+    - Guinea
+    - Guinea-Bissau
+    - Kenya
+    - Lesotho
+    - Liberia
+    - Libya
+    - Madagascar
+    - Malawi
+    - Mali
+    - Mauritania
+    - Mauritius
+    - Morocco
+    - Mozambique
+    - Namibia
+    - Niger
+    - Nigeria
+    - Rwanda
+    - São Tomé and Príncipe
+    - Senegal
+    - Seychelles
+    - Sierra Leone
+    - Somalia
+    - South Africa
+    - South Sudan
+    - Sudan
+    - Tanzania
+    - Togo
+    - Tunisia
+    - Uganda
+    - Zambia
+    - Zimbabwe
+  validations:
+    required: true
+- type: dropdown
+  id: registration
+  attributes:
+    label: Must the group be legally registered?
+    options:
+    - No, unregistered groups can apply
+    - Yes, registration is required
+    - Not stated
+  validations:
+    required: true
+- type: dropdown
+  id: audited_accounts
+  attributes:
+    label: Must applicants send audited accounts?
+    description: Choose No only if the funder lists what applicants must send and audited accounts are not on the list.
+    options:
+    - 'Yes'
+    - 'No'
+    - Not stated
+  validations:
+    required: true
+- type: dropdown
+  id: fiscal_sponsor
+  attributes:
+    label: Can an unregistered group apply through a registered partner (fiscal sponsor)?
+    options:
+    - 'Yes'
+    - 'No'
+    - Not stated
+  validations:
+    required: true
+- type: dropdown
+  id: applicant_type
+  attributes:
+    label: Who can apply?
+    description: You can choose more than one.
+    multiple: true
+    options:
+    - Community groups & CBOs
+    - Unregistered groups / Individuals
+    - Registered NGOs & Non-profits
+    - Social enterprises
+    - SMEs & Small businesses
+    - Startups & Early-stage ventures
+    - Schools, clinics & local institutions
+  validations:
+    required: true
+- type: dropdown
+  id: focus_area
+  attributes:
+    label: Focus area
+    description: Choose up to six. If the grant pays for any kind of work, choose "Open to all focus areas".
+    multiple: true
+    options:
+    - Agriculture & food security
+    - Arts, culture & media
+    - Climate, energy & environment
+    - Community & civic development
+    - Education & skills training
+    - Gender & women's rights
+    - Health & wellbeing
+    - Human rights & justice
+    - Livelihoods & economic inclusion
+    - Technology & digital innovation
+    - Water, sanitation & infrastructure
+    - Open to all focus areas
+  validations:
+    required: true
+- type: dropdown
+  id: funding_type
+  attributes:
+    label: How does the money work?
+    description: Choose up to three.
+    multiple: true
+    options:
+    - Project & activity grants
+    - Core & unrestricted funding
+    - Seed & micro-grants
+    - Rapid response & emergency grants
+    - Equipment & infrastructure grants
+    - Matching / co-funded grants
+  validations:
+    required: true
+- type: dropdown
+  id: led_by
+  attributes:
+    label: Must the group be led by certain people?
+    description: Choose "Open to all" unless the funder requires it.
+    multiple: true
+    options:
+    - Open to all
+    - Women & girls-led
+    - Youth-led
+    - Marginalised & minority groups
+    - Rural & underserved communities
+  validations:
+    required: true
+- type: dropdown
+  id: languages
+  attributes:
+    label: Languages the funder accepts
+    description: You can choose more than one. Leave empty if not stated.
+    multiple: true
+    options:
+    - English
+    - French
+    - Portuguese
+    - Arabic
+    - Swahili
+    - Spanish
+  validations:
+    required: false
+- type: textarea
+  id: notes
+  attributes:
+    label: Anything else applicants should know?
+    description: For example a budget limit, or a rule about who leads the group.
+  validations:
+    required: false
+- type: checkboxes
+  id: confirm
+  attributes:
+    label: Before you submit
+    options:
+    - label: I took these facts from the funder's own page.
+      required: true
+    - label: I wrote the summary in my own words.
+      required: true
+    - label: I agree that this entry can be published under the project's open data licence.
+      required: true

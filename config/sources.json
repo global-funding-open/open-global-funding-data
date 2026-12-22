@@ -1,0 +1,21 @@
+{
+  "automated": [
+    {
+      "id": "find-a-grant",
+      "name": "GOV.UK Find a Grant",
+      "url": "https://www.find-government-grants.service.gov.uk/grants",
+      "licence": "OGL-UK-3.0",
+      "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
+    }
+  ],
+  "blocked_domains": [
+    "fundsforngos.org",
+    "developmentaid.org",
+    "opportunitiesforyouth.org",
+    "opportunitydesk.org",
+    "instrumentl.com",
+    "terravivagrants.org",
+    "ungm.org",
+    "procurement-notices.undp.org"
+  ]
+}

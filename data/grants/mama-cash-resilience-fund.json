@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.1",
+  "id": "mama-cash-resilience-fund",
+  "category": "grant",
+  "title": "Resilience Fund",
+  "summary": "Long-term, flexible core funding for feminist groups led by women, girls, trans or intersex people. Regions for 2027 are still to be announced, and the last round for new groups left out Africa, so check before you prepare.",
+  "funder": {
+    "name": "Mama Cash",
+    "website": "https://www.mamacash.org/"
+  },
+  "official_url": "https://www.mamacash.org/funds/resilience-fund/",
+  "application_url": "https://www.mamacash.org/funds/resilience-fund/",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 5000,
+    "amount_max": 50000
+  },
+  "deadline": {
+    "type": "rolling",
+    "opens_on": "2027-02-17",
+    "note": "open for about a month"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "not_stated",
+    "note": "Amounts are per year. The last round for new groups covered the Americas, Europe and parts of Asia. Groups with a yearly budget under 200,000 come first."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Unregistered groups / Individuals",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Core & unrestricted funding"
+  ],
+  "led_by": [
+    "Women & girls-led"
+  ],
+  "eligibility_tags": [
+    "No registration needed",
+    "Women-led"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.mamacash.org/funds/resilience-fund/",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

@@ -1,0 +1,99 @@
+import csv
+import io
+import json
+import re
+import urllib.error
+import xml.etree.ElementTree as ET
+
+import pytest
+
+from build import build
+from check_links import build_report, check
+from common import read_json, write_json
+from fetch_candidates import fetch_all, parse_listing, save_new
+
+FIXTURE = "tests/fixtures/find-a-grant.html"
+SOURCE = {"id": "find-a-grant", "url": "https://example.gov.uk/grants", "licence": "OGL-UK-3.0"}
+
+
+def test_build_writes_every_output(repo, make, now):
+    write_json(repo / "data/grants/a-first.json", make(id="a-first", title="=HYPERLINK(1) & <b>"))
+    write_json(repo / "data/grants/b-gone.json", make(id="b-gone", listing_state="withdrawn"))
+    build(repo, repo="owner/name", site_url="https://example.org/x", now=now)
+
+    api = json.loads((repo / "dist/active-grants.json").read_text())
+    assert api["count"] == 1 and api["grants"][0]["computed"]["status"] == "upcoming"
+    row = next(csv.DictReader(io.StringIO((repo / "dist/active-grants.csv").read_text(encoding="utf-8-sig"))))
+    assert row["title"].startswith("'=")
+    feed = ET.parse(repo / "dist/feed.xml")
+    assert feed.findtext(".//item/link") == "https://example.org/x/#a-first"
+    page = (repo / "_site/index.html").read_text()
+    assert '"repo": "owner/name"' in page and "__TITLE__" not in page
+    for name in ("subsidies", "vouchers", "prizes", "tenders"):  # Tabs in the one page, not pages of their own.
+        assert f'data-panel="{name}"' in page and f'href="#{name}"' in page
+    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "404.html"}
+    for path in (repo / "_site").glob("*.html"):
+        assert not re.search(r"__[A-Z_]+__", path.read_text())
+    assert not list((repo / "_site").glob("_*"))
+    assert sum((repo / "_site" / f).stat().st_size for f in ("index.html", "style.css", "theme.js", "logo.svg")) < 100_000
+    assert "https://github.com/owner/name/issues/new?template=submit-grant.yml" in page
+
+
+def test_link_results():
+    def failing(code):
+        def opener(request, timeout):
+            raise urllib.error.HTTPError(request.full_url, code, "", {}, None)
+        return opener
+
+    def broken(request, timeout):
+        raise TimeoutError
+
+    assert check("https://example.org", failing(404)) == ("dead", 404)
+    assert check("https://example.org", failing(403)) == ("could_not_check", 403)
+    assert check("https://example.org", broken) == ("could_not_check", None)
+
+
+def test_dead_link_reaches_the_api(repo, make, now):
+    write_json(repo / "data/grants/a-first.json", make(id="a-first"))
+    write_json(repo / "dist/link-report.json", build_report(repo, lambda url: ("dead", 404)))
+    assert build(repo, now=now)[0]["computed"]["dead_link"] is True
+
+
+def test_feed_is_parsed_filtered_and_remembered(repo):
+    page = open(FIXTURE, encoding="utf-8").read()
+    grants = parse_listing(page, SOURCE["url"])
+    assert [g["title"] for g in grants] == ["School links", "Local trees"]
+    assert grants[0]["amount"] == "From £1,000 to £5,000"
+    assert save_new(grants, SOURCE, repo) == ["school-links-1"]
+    saved = repo / "pending/school-links-1.json"
+    assert "Description text." not in saved.read_text()
+    assert read_json(saved)["source_licence"] == "OGL-UK-3.0"
+    saved.unlink()  # rejected by a maintainer
+    assert save_new(grants, SOURCE, repo) == []
+
+
+def test_feed_stops_on_repeated_page_and_fails_on_empty():
+    page = open(FIXTURE, encoding="utf-8").read()
+    assert len(fetch_all(SOURCE, lambda url: page, pause=0)) == 2
+    with pytest.raises(RuntimeError):
+        fetch_all(SOURCE, lambda url: "<html></html>", pause=0)
+
+
+def test_alerts_appear_once_configured(repo, make, now):
+    closing = {"type": "fixed", "closes_on": "2027-01-31", "closes_at": "17:00", "timezone": "Africa/Nairobi"}
+    write_json(repo / "data/grants/a-first.json", make(id="a-first", deadline=closing))
+    site = json.loads((repo / "config/site.json").read_text())
+    write_json(repo / "config/site.json", {**site, "brevo_form_url": ""})
+    assert build(repo, now=now)[0]["computed"]["closes_utc"] == "2027-01-31T14:00:00Z"
+    assert all("sibforms" not in p.read_text() for p in (repo / "_site").glob("*.html"))
+
+    write_json(repo / "config/site.json", {**site, "brevo_form_url": "https://abc.sibforms.com/serve/XYZ_1-2==", "contact_email": "hello@example.org"})
+    build(repo, site_url="https://example.org/x", now=now)
+    assert 'action="https://abc.sibforms.com/serve/XYZ_1-2=="' in (repo / "_site/index.html").read_text()
+    for page in ("index", "about"):
+        assert 'content="https://example.org/x/banner.png"' in (repo / f"_site/{page}.html").read_text()
+    assert 'content="https://example.org/x/about.html"' in (repo / "_site/about.html").read_text()
+    assert "mailto:hello@example.org" in (repo / "_site/about.html").read_text()
+    write_json(repo / "config/site.json", {**site, "brevo_form_url": "https://sibforms.com"})
+    with pytest.raises(ValueError):
+        build(repo, now=now)

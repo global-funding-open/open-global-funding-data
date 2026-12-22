@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.1",
+  "id": "german-embassy-senegal-microprojects",
+  "category": "grant",
+  "title": "German Embassy microproject grant: Senegal",
+  "summary": "Small grants for associations in Senegal working on health, education, social support, the environment or farming, with disadvantaged people first.",
+  "funder": {
+    "name": "German Embassy Dakar",
+    "website": "https://dakar.diplo.de/"
+  },
+  "official_url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
+  "application_url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "XOF",
+    "amount_min": 5000000,
+    "amount_max": 8000000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "last call closed 30 Nov 2026, runs every year"
+  },
+  "geography": {
+    "countries": [
+      "SN"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "audited_accounts_required": false,
+    "note": "Projects last up to 6 months. You need proof of registration and two quotations for each item. Loans, business start-ups and private companies are not covered."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Education & skills training",
+    "Community & civic development",
+    "Climate, energy & environment",
+    "Agriculture & food security"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants",
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  },
+  "listing_state": "paused"
+}

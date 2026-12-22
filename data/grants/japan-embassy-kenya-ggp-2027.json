@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.0",
+  "id": "japan-embassy-kenya-ggp-2027",
+  "category": "grant",
+  "title": "Japan grassroots project grant: Kenya",
+  "summary": "Pays for buildings, renovation and equipment for schools, health care, water and farming projects in Kenya. Running costs are not covered. The limit is an approximate figure per project.",
+  "funder": {
+    "name": "Embassy of Japan in Kenya",
+    "website": "https://www.ke.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+  "application_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "KES",
+    "amount_max": 15000000
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-08-01",
+    "closes_on": "2027-01-31"
+  },
+  "geography": {
+    "countries": [
+      "KE"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "min_years_operating": 2,
+    "note": "Proof that the applicant owns the land, or has approval to use it, is needed. Borehole drilling and personal computers are not covered."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Agriculture & food security"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Community groups & CBOs",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  },
+  "series_id": "japan-embassy-kenya-ggp"
+}

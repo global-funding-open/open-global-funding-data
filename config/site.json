@@ -1,0 +1,34 @@
+{
+  "title": "Open Global Funding Data",
+  "short_name": "OpGFD",
+  "publisher": "SowCo",
+  "tagline": "Making non‑dilutive funding discoverable for builders and changemakers everywhere.",
+  "intro": "Funding you don't repay or give up ownership for. Free to use, and checked against each funder's page.",
+  "scope_note": "Currently featuring grants for African grassroots organisations. Some are open worldwide. More regions coming soon.",
+  "description": "Free, checked information on grants and non-dilutive funding.",
+  "site_url": "",
+  "contact_email": "",
+  "brevo_form_url": "https://dc8c4c7a.sibforms.com/serve/MUIFAJqNv3D2q2YDp9ylb0AHmHliBwF-Hzro6q8jFJtRYIlsGVI3evlYs9jRKWJhDmzXaE09xkhE80XX7f9YEztVwdbpfFAUK6kJBZUeaCcsGTRXdJxsWcwH9xFEVr7jPPWPF1pfDxn_l0fhSpn2Afa-F1icRE9cJDH6SK3OuWYFz3TD8B0KAcqGWxgHv16fXfqDgCc8U5P1AHmiWQ==",
+  "coming_soon": [
+    {
+      "page": "subsidies",
+      "name": "Subsidies",
+      "what": "A subsidy lowers the cost of something specific, such as energy, equipment or wages. It usually comes from a government."
+    },
+    {
+      "page": "vouchers",
+      "name": "Vouchers",
+      "what": "A voucher is credit to spend on approved services, such as training, expert advice or digital tools."
+    },
+    {
+      "page": "prizes",
+      "name": "Prizes",
+      "what": "A prize rewards the best answer to a challenge or an outstanding achievement. Some prizes also include training or mentoring."
+    },
+    {
+      "page": "tenders",
+      "name": "Tenders",
+      "what": "A tender is a contract that organisations bid for. Public bodies use tenders to buy goods and services, and pay whoever wins to deliver them."
+    }
+  ]
+}

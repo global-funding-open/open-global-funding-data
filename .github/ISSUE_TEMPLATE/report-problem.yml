@@ -1,0 +1,33 @@
+name: Report a problem with a listing
+description: A dead link, a wrong date, or a grant that has closed.
+title: '[Problem]: '
+labels:
+- correction
+body:
+- type: input
+  id: grant
+  attributes:
+    label: Which grant?
+    description: Paste the link from our site, or type the grant name.
+  validations:
+    required: true
+- type: dropdown
+  id: problem
+  attributes:
+    label: What is wrong?
+    options:
+    - The link does not work
+    - The deadline is wrong or has passed
+    - The amount is wrong
+    - The eligibility is wrong
+    - This looks like a scam
+    - Something else
+  validations:
+    required: true
+- type: textarea
+  id: details
+  attributes:
+    label: What should it say?
+    description: Please add a link to the funder's page if you can.
+  validations:
+    required: false

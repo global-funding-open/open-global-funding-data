@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "id": "awesome-foundation-disability-micro-grant",
+  "category": "grant",
+  "title": "Awesome Foundation disability micro-grant",
+  "summary": "Small one-off grants for projects that benefit disabled people, such as accessibility, technology, arts and community building. Personal living costs are not covered.",
+  "funder": {
+    "name": "The Awesome Foundation",
+    "website": "https://www.awesomefoundation.org/"
+  },
+  "official_url": "https://www.awesomefoundation.org/en/chapters/disability",
+  "application_url": "https://www.awesomefoundation.org/en/submissions/new?chapter=disability",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 1000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "open on the 1st to 10th of each month"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "audited_accounts_required": false,
+    "note": "Projects led by disabled people come first. Other projects need disabled people in real leadership roles."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Community & civic development",
+    "Technology & digital innovation",
+    "Arts, culture & media",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Seed & micro-grants"
+  ],
+  "led_by": [
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.awesomefoundation.org/en/chapters/disability",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

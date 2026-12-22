@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.0",
+  "id": "pollination-project-seed-grant",
+  "category": "grant",
+  "title": "Pollination Project seed grant",
+  "summary": "Small seed grants for volunteer-led community projects that have already started. Informal groups and individuals can apply, as long as they have not had a seed grant from this funder before.",
+  "funder": {
+    "name": "The Pollination Project",
+    "website": "https://thepollinationproject.org/"
+  },
+  "official_url": "https://thepollinationproject.org/apply/",
+  "application_url": "https://thepollinationproject.org/apply/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "currency": "USD"
+  },
+  "deadline": {
+    "type": "rolling",
+    "opens_on": "2027-01-01",
+    "closes_on": "2027-11-30",
+    "closes_at": "23:59",
+    "timezone": "America/New_York"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "not_stated",
+    "max_annual_budget": 50000,
+    "max_project_budget": 10000,
+    "note": "The budget limits are alternatives: a project under 10,000 or an organisation under 50,000."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ],
+    "decision_weeks_max": 12
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Seed & micro-grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "No registration needed",
+    "Individuals can apply",
+    "Volunteer-led",
+    "New applicants only"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://thepollinationproject.org/apply/",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

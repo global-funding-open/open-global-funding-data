@@ -1,0 +1,412 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Funding opportunity",
+  "description": "One non-dilutive funding opportunity per file. Phase 1 uses category 'grant'. The file name must be the id plus .json.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "category",
+    "title",
+    "summary",
+    "funder",
+    "official_url",
+    "access",
+    "funding",
+    "deadline",
+    "geography",
+    "eligibility",
+    "application",
+    "focus_area",
+    "applicant_type",
+    "funding_type",
+    "led_by",
+    "eligibility_tags",
+    "provenance"
+  ],
+  "properties": {
+    "$schema": { "type": "string", "description": "Optional path to this file, so editors can autocomplete." },
+    "schema_version": {
+      "type": "string",
+      "pattern": "^2\\.[0-9]+$",
+      "description": "Schema version the record was written against, as major.minor."
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "minLength": 5,
+      "maxLength": 80,
+      "description": "Permanent slug: funder, programme, and year for a fixed round. Never reused or renamed, because shared links and saved grants depend on it."
+    },
+    "series_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$",
+      "maxLength": 80,
+      "description": "Links yearly rounds of the same programme."
+    },
+    "category": {
+      "enum": ["grant", "subsidy", "voucher", "prize", "tender"],
+      "description": "What kind of funding this is."
+    },
+    "title": { "type": "string", "minLength": 5, "maxLength": 120 },
+    "summary": { "type": "string", "minLength": 40, "maxLength": 400, "description": "Written in our own words. Never pasted from the funder." },
+    "translations": {
+      "type": "object",
+      "description": "Optional translated title and summary, keyed by ISO 639-1 language code.",
+      "propertyNames": {
+        "pattern": "^[a-z]{2}$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["title", "summary"],
+        "properties": {
+          "title": { "type": "string", "minLength": 5, "maxLength": 160 },
+          "summary": { "type": "string", "minLength": 40, "maxLength": 500 }
+        }
+      }
+    },
+    "funder": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "website"],
+      "properties": {
+        "name": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "website": { "$ref": "#/$defs/web_url" },
+        "org_id": { "type": "string", "maxLength": 80, "description": "Public registry identifier in org-id.guide form, such as GB-CHC-1234567." }
+      }
+    },
+    "official_url": { "$ref": "#/$defs/web_url", "description": "The funder's own page about this opportunity." },
+    "application_url": { "$ref": "#/$defs/web_url", "description": "Where to apply. May equal official_url. Left out only when access is nomination_only." },
+    "access": {
+      "enum": ["open_call", "expression_of_interest", "nomination_only"],
+      "description": "Whether a group can apply directly."
+    },
+    "funding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["amount_status"],
+      "properties": {
+        "amount_status": {
+          "enum": ["stated", "not_stated"],
+          "description": "Whether the funder publishes a figure. Never guess one."
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$",
+          "description": "ISO 4217 code for every amount in this record."
+        },
+        "amount_min": { "$ref": "#/$defs/amount" },
+        "amount_max": { "$ref": "#/$defs/amount", "description": "Largest award to one applicant." },
+        "total_pool": { "$ref": "#/$defs/amount", "description": "Total available to all applicants." },
+        "max_percent_of_income": { "type": "number", "exclusiveMinimum": 0, "maximum": 100, "description": "Cap set as a share of the applicant's annual income." },
+        "match_funding_percent": { "type": "number", "minimum": 0, "maximum": 100, "description": "Share of the cost the applicant must cover. 0 means none is needed." }
+      },
+      "if": {
+        "properties": {
+          "amount_status": { "const": "stated" }
+        }
+      },
+      "then": {
+        "required": ["currency"],
+        "anyOf": [
+          {
+            "required": ["amount_min"]
+          },
+          {
+            "required": ["amount_max"]
+          }
+        ]
+      },
+      "else": {
+        "not": {
+          "anyOf": [
+            {
+              "required": ["amount_min"]
+            },
+            {
+              "required": ["amount_max"]
+            }
+          ]
+        }
+      }
+    },
+    "deadline": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type"],
+      "properties": {
+        "type": {
+          "enum": ["rolling", "fixed"],
+          "description": "rolling: reviewed as they arrive. fixed: one closing date."
+        },
+        "opens_on": { "type": "string", "format": "date" },
+        "closes_on": { "type": "string", "format": "date", "description": "Required when fixed. Allowed when rolling, for funders that pause each year." },
+        "closes_at": {
+          "type": "string",
+          "pattern": "^([01][0-9]|2[0-3]):[0-5][0-9]$",
+          "description": "Local closing time, 24-hour."
+        },
+        "timezone": {
+          "type": "string",
+          "pattern": "^(UTC|[A-Z][A-Za-z_]+(/[A-Za-z_+-]+)+)$",
+          "description": "IANA name, such as Africa/Lagos."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "For rolling deadlines with a pattern, such as 'open on the 1st to 10th of each month'. When the listing is paused, it says when the grant is due to reopen."
+        }
+      },
+      "if": {
+        "properties": {
+          "type": { "const": "fixed" }
+        }
+      },
+      "then": {
+        "required": ["closes_on"]
+      },
+      "dependentRequired": {
+        "closes_at": ["closes_on", "timezone"]
+      }
+    },
+    "geography": {
+      "type": "object",
+      "additionalProperties": false,
+      "description": "Where the applicant must be based.",
+      "anyOf": [
+        {
+          "required": ["regions"]
+        },
+        {
+          "required": ["countries"]
+        }
+      ],
+      "properties": {
+        "regions": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "enum": [
+              "global",
+              "africa",
+              "north-africa",
+              "west-africa",
+              "central-africa",
+              "east-africa",
+              "southern-africa",
+              "asia",
+              "europe",
+              "north-america",
+              "latin-america-caribbean",
+              "oceania"
+            ]
+          }
+        },
+        "countries": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/country" }
+        },
+        "excluded_countries": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/country" },
+          "description": "Countries inside the regions above that the funder cannot fund or pay."
+        },
+        "note": { "type": "string", "maxLength": 200 }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["registration_required", "fiscal_sponsor"],
+      "properties": {
+        "registration_required": {
+          "enum": ["yes", "no", "not_stated"]
+        },
+        "fiscal_sponsor": {
+          "enum": ["accepted", "not_accepted", "not_stated"],
+          "description": "Whether an unregistered group can receive funds through a registered partner."
+        },
+        "audited_accounts_required": {
+          "type": "boolean",
+          "description": "true: the funder asks applicants for audited or certified accounts. false: the funder says what applicants must send, and audited accounts are not part of it. Leave out when the funder does not say."
+        },
+        "min_years_operating": { "type": "number", "minimum": 0 },
+        "max_annual_budget": { "$ref": "#/$defs/amount", "description": "In funding.currency." },
+        "max_project_budget": { "$ref": "#/$defs/amount", "description": "In funding.currency." },
+        "note": { "type": "string", "maxLength": 300, "description": "Any other hard rule, in our own words." }
+      }
+    },
+    "application": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["method", "languages"],
+      "properties": {
+        "method": {
+          "enum": ["online_form", "email", "post", "phone_or_messaging", "nomination"]
+        },
+        "languages": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z]{2,3}$"
+          },
+          "description": "ISO 639 codes the funder accepts. Empty if not stated."
+        },
+        "decision_weeks_max": { "type": "integer", "minimum": 0, "description": "Longest wait for a decision that the funder states." }
+      }
+    },
+    "focus_area": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "Agriculture & food security",
+          "Arts, culture & media",
+          "Climate, energy & environment",
+          "Community & civic development",
+          "Education & skills training",
+          "Gender & women's rights",
+          "Health & wellbeing",
+          "Human rights & justice",
+          "Livelihoods & economic inclusion",
+          "Technology & digital innovation",
+          "Water, sanitation & infrastructure",
+          "Open to all focus areas"
+        ]
+      },
+      "description": "What the money is for. Use 'Open to all focus areas' when the funder accepts any kind of work. Areas the funder names can be added next to it.",
+      "maxItems": 6
+    },
+    "applicant_type": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "Community groups & CBOs",
+          "Unregistered groups / Individuals",
+          "Registered NGOs & Non-profits",
+          "Social enterprises",
+          "SMEs & Small businesses",
+          "Startups & Early-stage ventures",
+          "Schools, clinics & local institutions"
+        ]
+      },
+      "description": "Everyone the funder says can apply."
+    },
+    "funding_type": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "Project & activity grants",
+          "Core & unrestricted funding",
+          "Seed & micro-grants",
+          "Rapid response & emergency grants",
+          "Equipment & infrastructure grants",
+          "Matching / co-funded grants",
+          "Vouchers & fee waivers",
+          "Subsidies & rebates",
+          "Challenge prizes & awards",
+          "Public tenders & contracts"
+        ]
+      },
+      "description": "How the money works.",
+      "maxItems": 3
+    },
+    "led_by": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["Open to all", "Women & girls-led", "Youth-led", "Marginalised & minority groups", "Rural & underserved communities"]
+      },
+      "description": "Who must lead the applicant, only when the funder requires it. Otherwise 'Open to all', on its own."
+    },
+    "eligibility_tags": {
+      "type": "array",
+      "minItems": 0,
+      "uniqueItems": true,
+      "items": {
+        "enum": [
+          "No registration needed",
+          "Registration required",
+          "Fiscal sponsor accepted",
+          "Individuals can apply",
+          "Women-led",
+          "Youth-led",
+          "Volunteer-led",
+          "New applicants only",
+          "Small budgets only",
+          "Past experience required"
+        ]
+      },
+      "description": "Short badges on the card. Only facts the funder states.",
+      "maxItems": 4
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["source_type", "source_url", "first_listed_on", "last_verified_on"],
+      "properties": {
+        "source_type": {
+          "enum": ["primary_funder", "open_data_feed", "community_submission"]
+        },
+        "source_url": { "$ref": "#/$defs/web_url", "description": "The page or feed the facts were taken from." },
+        "source_licence": { "type": "string", "maxLength": 60, "description": "SPDX id, such as OGL-UK-3.0. Required for open_data_feed." },
+        "first_listed_on": { "type": "string", "format": "date" },
+        "last_verified_on": { "type": "string", "format": "date", "description": "Last day a person checked the facts against source_url." }
+      },
+      "if": {
+        "properties": {
+          "source_type": { "const": "open_data_feed" }
+        }
+      },
+      "then": {
+        "required": ["source_licence"]
+      }
+    },
+    "listing_state": {
+      "enum": ["active", "paused", "withdrawn"],
+      "default": "active",
+      "description": "Set by a maintainer. Open, upcoming and closed are worked out from the dates and never stored."
+    }
+  },
+  "if": {
+    "properties": {
+      "access": { "const": "nomination_only" }
+    }
+  },
+  "then": {
+    "not": {
+      "required": ["application_url"]
+    }
+  },
+  "else": {
+    "required": ["application_url"]
+  },
+  "$defs": {
+    "web_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https?://[^\\s]+$",
+      "maxLength": 500
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$",
+      "description": "ISO 3166-1 alpha-2 code."
+    },
+    "amount": { "type": "number", "minimum": 0 }
+  }
+}

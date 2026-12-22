@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1",
+  "id": "fid-innovation-pilot-grant",
+  "category": "grant",
+  "title": "Innovation pilot grant",
+  "summary": "Grants to test a new way of reducing poverty or inequality, in any sector including health, education and farming. Larger grants are available later for ideas that work.",
+  "funder": {
+    "name": "Fund for Innovation in Development",
+    "website": "https://fundinnovation.dev/"
+  },
+  "official_url": "https://fundinnovation.dev/en/launch-project",
+  "application_url": "https://fundinnovation.dev/en/launch-project",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_max": 200000
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "BF",
+      "ML",
+      "NE",
+      "SC"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "The amount shown is for the pilot stage. Also open to low and middle income countries outside Africa. Emergency aid and projects that only build infrastructure are not covered."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Social enterprises",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://fundinnovation.dev/en/launch-project",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

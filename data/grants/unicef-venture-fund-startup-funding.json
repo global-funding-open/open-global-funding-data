@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.1",
+  "id": "unicef-venture-fund-startup-funding",
+  "category": "grant",
+  "title": "UNICEF Venture Fund startup funding",
+  "summary": "Equity-free funding and a year of mentoring for young technology companies whose open source product could help vulnerable children.",
+  "funder": {
+    "name": "UNICEF Venture Fund",
+    "website": "https://www.unicefventurefund.org/"
+  },
+  "official_url": "https://www.unicefventurefund.org/apply-funding",
+  "application_url": "https://www.unicefventurefund.org/apply-funding",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 100000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "no closing date given"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "The company must be registered in a UNICEF programme country and have a working prototype with early results. Also open to programme countries outside Africa. Charities and individuals cannot apply."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Seed & micro-grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.unicefventurefund.org/apply-funding",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}
