@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "sa-emia-export-marketing",
+  "category": "subsidy",
+  "title": "Export marketing support: South Africa",
+  "summary": "Pays back part of what it costs a South African business to find buyers abroad, such as exhibitions, market research and bringing buyers to visit.",
+  "funder": {
+    "name": "Department of Trade, Industry and Competition (the dtic)",
+    "website": "https://www.thedtic.gov.za/"
+  },
+  "official_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/export-marketing-and-investment-assistance/",
+  "application_url": "https://oisportal.thedtic.gov.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Part of your costs is paid back"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For current and future exporters that make goods or offer services in priority sectors. All applications go through the department's online portal. The page does not give limits for each cost, so check before you spend."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/export-marketing-and-investment-assistance/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

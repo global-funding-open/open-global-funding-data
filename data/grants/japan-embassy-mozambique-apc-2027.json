@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "japan-embassy-mozambique-apc-2027",
+  "category": "grant",
+  "title": "Japan community project grant: Mozambique",
+  "summary": "Grants for non-profit groups, schools and local councils in Mozambique to meet basic community needs. You start with a short concept note.",
+  "funder": {
+    "name": "Embassy of Japan in Mozambique",
+    "website": "https://www.mz.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.mz.emb-japan.go.jp/itprtop_pt/00_000280.html",
+  "application_url": "https://www.mz.emb-japan.go.jp/itprtop_pt/00_000280.html",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "JPY",
+    "amount_max": 10000000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31"
+  },
+  "geography": {
+    "countries": [
+      "MZ"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Send the concept note with a copy of your registration. Five years of project work in Mozambique helps. Grants over 3 million yen need an outside audit, which the budget can include. Salaries, running costs, VAT, land and scholarships are not covered."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "pt",
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.mz.emb-japan.go.jp/itprtop_pt/00_000280.html",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

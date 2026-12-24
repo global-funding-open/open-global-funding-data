@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "ethiopia-revenues-computers-2027",
+  "category": "tender",
+  "title": "Desktop and laptop computers: Ethiopia",
+  "summary": "The Ministry of Revenues wants to buy desktop and laptop computers, delivered to its head office in Addis Ababa.",
+  "funder": {
+    "name": "Ministry of Revenues, Ethiopia",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-14",
+    "closes_at": "10:00",
+    "timezone": "Africa/Addis_Ababa"
+  },
+  "geography": {
+    "countries": [
+      "ET"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Hand in a sealed paper bid in Addis Ababa. Online bids are not accepted. You need a bid guarantee of ETB 500,000. The documents cost ETB 3,000, which is not paid back."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

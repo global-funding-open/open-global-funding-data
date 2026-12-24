@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.1",
+  "id": "developpp-ventures-2026-q4",
+  "category": "grant",
+  "title": "develoPPP Ventures growth grant",
+  "summary": "Growth money for young companies with first sales and a business idea that is new to their country and good for its development.",
+  "funder": {
+    "name": "develoPPP (German development ministry programme)",
+    "website": "https://www.developpp.de/en/"
+  },
+  "official_url": "https://www.developpp.de/en/application/ventures/",
+  "application_url": "https://www.developpp.de/en/application/ventures/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_max": 100000,
+    "match_funding_percent": 50
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-11-15",
+    "closes_on": "2026-12-31"
+  },
+  "geography": {
+    "countries": [
+      "EG",
+      "KE",
+      "NG",
+      "RW",
+      "ZA",
+      "TZ"
+    ]
+  },
+  "eligibility": {
+    "fiscal_sponsor": "not_stated",
+    "registration_required": "yes",
+    "note": "You must raise at least the same amount from other investors. You need first sales, one year of accounts and no more than €2 million raised so far. The company must be registered in the country, or be registered there before funding starts."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.developpp.de/en/application/ventures/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

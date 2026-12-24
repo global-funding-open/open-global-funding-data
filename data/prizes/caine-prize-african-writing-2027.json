@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "caine-prize-african-writing-2027",
+  "category": "prize",
+  "title": "Caine Prize for a published African short story",
+  "summary": "A yearly prize for a short story in English by an African writer. The winner gets £10,000 and each shortlisted writer gets £500.",
+  "funder": {
+    "name": "The Caine Prize for African Writing",
+    "website": "https://www.caineprize.com/"
+  },
+  "official_url": "https://www.caineprize.com/submissions",
+  "access": "nomination_only",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 500,
+    "amount_max": 10000
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-11-23",
+    "closes_on": "2027-01-25",
+    "closes_at": "12:00",
+    "timezone": "Europe/London"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "African writers, wherever they live"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Your publisher must send the story, so ask them. It must be 3,000 to 10,000 words and published between 24 October 2023 and 24 October 2026. Self-published stories and AI writing are not accepted. Writers must be over 18."
+  },
+  "application": {
+    "method": "nomination",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.caineprize.com/submissions",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

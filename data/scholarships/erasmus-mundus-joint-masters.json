@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "erasmus-mundus-joint-masters",
+  "category": "scholarship",
+  "title": "Erasmus Mundus joint master's scholarships",
+  "summary": "Study for a master's degree taught by several universities in different countries. Top-ranked students get a scholarship that covers the course and helps with travel, visa and living costs.",
+  "funder": {
+    "name": "European Commission (Erasmus+)",
+    "website": "https://erasmus-plus.ec.europa.eu/"
+  },
+  "official_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+  "application_url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_max": 1400,
+    "note": "a month"
+  },
+  "deadline": {
+    "type": "rolling",
+    "closes_on": "2027-01-31",
+    "note": "each course sets its own date"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a bachelor's degree, or be in your last year. Choose a course in the catalogue and apply to it directly. Each course sets its own closing date, usually between October and January. You cannot have had this scholarship before."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Master's degree"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

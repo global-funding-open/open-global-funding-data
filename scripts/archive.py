@@ -1,13 +1,13 @@
-"""Move fixed-deadline grants that have closed into data/archive/<closing year>/."""
+"""Move fixed-deadline listings that have closed into data/archive/<closing year>/."""
 from datetime import datetime, timezone
 
-from common import ROOT, load_records, status
+from common import ROOT, load_live, status
 
 
 def archive_closed(root=ROOT, now=None):
     now = now or datetime.now(timezone.utc)
     moved = []
-    for path, record in load_records(root / "data" / "grants").items():
+    for path, record in load_live(root).items():
         if status(record, now) != "closed":
             continue
         target = root / "data" / "archive" / record["deadline"]["closes_on"][:4] / path.name

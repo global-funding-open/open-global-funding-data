@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "sa-spii-product-process-development",
+  "category": "subsidy",
+  "title": "SPII product development support: South Africa",
+  "summary": "Pays part of the cost of developing a new product or process, up to the first working prototype. For small and very small businesses in South Africa.",
+  "funder": {
+    "name": "Department of Trade, Industry and Competition (the dtic)",
+    "website": "https://www.thedtic.gov.za/"
+  },
+  "official_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/support-programme-for-industrial-innovation-spii/",
+  "application_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/support-programme-for-industrial-innovation-spii/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "ZAR",
+    "amount_max": 2000000,
+    "match_funding_percent": 15
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "ask if it is taking applications"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "It covers 50% to 85% of the cost, depending on who owns the business. You need fewer than 50 staff, and turnover under R13 million. Costs from before you apply do not count. The page does not say if applications are open, so ask first."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/support-programme-for-industrial-innovation-spii/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

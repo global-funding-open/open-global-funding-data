@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.2",
+  "id": "lms-mathematics-in-africa-2027-01",
+  "category": "grant",
+  "title": "Grant for maths events and research visits in Africa",
+  "summary": "Part of the cost of a maths conference, workshop or research visit held in Africa, such as travel, rooms, meals and visas.",
+  "funder": {
+    "name": "London Mathematical Society",
+    "website": "https://www.lms.ac.uk/"
+  },
+  "official_url": "https://www.lms.ac.uk/grants/mathematics-in-africa",
+  "application_url": "https://www.lms.ac.uk/grants/mathematics-in-africa",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_max": 2000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-22"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ],
+    "note": "Worldwide, for events in Africa"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For mathematicians, but not PhD students. Download the form from the page. The January round is for activities from June. The money goes to a university or institution: half first, half after your report. Later rounds close on 15 May and 15 September."
+  },
+  "application": {
+    "method": "other",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.lms.ac.uk/grants/mathematics-in-africa",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

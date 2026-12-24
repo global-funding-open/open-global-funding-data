@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.2",
+  "id": "japan-embassy-cameroon-ggp-2027",
+  "category": "grant",
+  "title": "Japan grassroots project grant: Cameroon",
+  "summary": "Grants to build or repair schools, clinics, water points and small bridges, or to buy lasting equipment for them. Projects must finish within a year.",
+  "funder": {
+    "name": "Embassy of Japan in Cameroon",
+    "website": "https://www.cmr.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
+  "application_url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "JPY",
+    "amount_max": 20000000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2026-12-28",
+    "closes_at": "16:00",
+    "timezone": "Africa/Douala"
+  },
+  "geography": {
+    "countries": [
+      "CM"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "min_years_operating": 5,
+    "note": "Five years of work in the same field in Cameroon, three years of activity and financial reports, an office and a bank account there. Salaries, rent, medicines, scholarships and software are not covered. Individuals and companies cannot apply."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr",
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

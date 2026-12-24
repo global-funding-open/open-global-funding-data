@@ -19,4 +19,4 @@ if __name__ == "__main__":
     if problems:
         sys.exit(f"{len(problems)} problems found. Nothing was built.")
     grants = build(repo=args.repo, site_url=args.site_url)
-    print(f"{count} records checked. {len(grants)} grants published.")
+    print(f"{count} records checked. {len(grants)} listings published.")

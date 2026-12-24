@@ -61,11 +61,14 @@ def test_blank_body():
 
 def test_every_form_option_is_understood():
     fields = {i["id"]: i["attributes"].get("options", []) for i in yaml.safe_load(FORM.read_text())["body"] if "id" in i}
-    names = set(config("regions")["countries"].values())
+    regions = config("regions")  # The form covers Africa. Other countries are added by maintainers.
+    names = {regions["countries"][code] for code in regions["regions"]["africa"]}
     for field, options in fields.items():
         if field == "countries":
             assert set(options) == names | set(CHOICES["regions"])
         elif field == "funding_type":  # The form is for grants only.
             assert set(options) == set(CHOICES[field]) - set(FUNDING_CATEGORY)
+        elif field == "applicant_type":
+            assert set(options) == set(CHOICES[field]) - {"Students & researchers"}
         elif field in CHOICES:
             assert set(options) == set(CHOICES[field])

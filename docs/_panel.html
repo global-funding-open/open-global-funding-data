@@ -1,8 +1,41 @@
-<section class="wrap panel" data-panel="__PAGE_ID__" hidden>
-<p class="tag">Coming soon</p>
-<h2>__NAME__</h2>
-<p>__WHAT__</p>
-<p>We are preparing this section for small and medium enterprises (SMEs), small organisations and startups.</p>
-<div class="actions"><!--alerts--><button type="button" class="primary" data-waitlist="__NAME__">Join the waitlist</button><!--/alerts-->
-<a class="btn" href="#grants">Browse open grants</a></div>
+<div class="wrap page">
+<div class="intro">
+<p id="scope"></p>
+<div class="actions"><a class="btn" id="submitlink" href="contribute.html#submit">Submit funding</a><a class="btn" id="reportlink" href="contribute.html#report">Report a mistake</a></div>
+</div>
+<form class="search" id="searchform" role="search">
+<input id="q" type="search" aria-label="Search" autocomplete="off">
+<select id="country" aria-label="Country / Region"></select>
+<button type="button" id="toggle" aria-controls="filters" aria-expanded="false">Filters</button>
+</form>
+<div class="quick" id="chips" role="group" aria-label="Quick start"></div>
+<input type="hidden" id="quick">
+<form class="filters" id="filters" aria-label="Filters">
+<div><label for="level">Level of study</label><select id="level"></select></div>
+<div><label for="focus">Focus area</label><select id="focus"></select></div>
+<div><label for="who">Who can apply</label><select id="who"></select></div>
+<div><label for="type">Funding type</label><select id="type"></select></div>
+<div><label for="led">Led by / Priority group</label><select id="led"></select></div>
+</form>
+<section aria-label="Results">
+<div class="bar">
+<p id="count" role="status">Loading…</p>
+<div class="tools">
+<button type="button" id="clear" class="plain" hidden>Clear all</button>
+<a class="btn" id="sharesaved" target="_blank" rel="noopener" hidden>Share list<span class="wide">on WhatsApp</span></a>
+<button type="button" id="saved" aria-pressed="false">★ Saved</button>
+<div class="sort"><label for="sort">Sort</label><select id="sort" aria-label="Sort"><option value="">Closing soonest</option><option value="new">Newest</option><option value="big">Largest amount</option></select></div>
+</div>
+</div>
+<p class="note" id="hint" hidden></p>
+<ul id="list"></ul>
+<button type="button" id="show" hidden>Show more</button>
+<noscript><p>This page needs JavaScript. You can <a href="dist/active-grants.csv">download the full list</a> instead.</p></noscript>
+<div id="more" hidden>
+<h2 id="morehead"></h2>
+<p class="note">These are not an exact match, but you may still qualify.</p>
+<ul id="extra"></ul>
+</div>
+<!--alerts--><p class="nudge" id="nudge" hidden><span id="nudgetext"></span> <button type="button" class="plain" data-waitlist="Grants">Get alerts by email</button></p><!--/alerts-->
 </section>
+</div>

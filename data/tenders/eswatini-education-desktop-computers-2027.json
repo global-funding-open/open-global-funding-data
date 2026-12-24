@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "eswatini-education-desktop-computers-2027",
+  "category": "tender",
+  "title": "160 desktop computers for schools: Eswatini",
+  "summary": "The education ministry wants to buy 160 desktop computers for schools that are taking part in a teaching programme.",
+  "funder": {
+    "name": "Ministry of Education and Training, Eswatini",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487375",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487375",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-29",
+    "closes_at": "09:00",
+    "timezone": "Africa/Mbabane"
+  },
+  "geography": {
+    "countries": [
+      "SZ"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Hand in a sealed paper bid at the ministry in Mbabane. You need a bank guarantee of E100,000. The documents cost E1,000, which is not paid back."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487375",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

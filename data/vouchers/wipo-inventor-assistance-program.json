@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "wipo-inventor-assistance-program",
+  "category": "voucher",
+  "title": "Free patent lawyer help for inventors",
+  "summary": "Matches inventors and small businesses who cannot afford a patent lawyer with a volunteer who drafts and files the patent application for free.",
+  "funder": {
+    "name": "World Intellectual Property Organization (WIPO)",
+    "website": "https://www.wipo.int/"
+  },
+  "official_url": "https://www.wipo.int/en/web/inventor-assistance-program/beneficiaries",
+  "application_url": "https://iap.wipo.int/iap/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Free legal help, no cash"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "KE",
+      "MA",
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must live in the country, meet its income limit and finish a free online course first. You still pay official patent office fees and translation. Some countries outside Africa take part too."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Vouchers & fee waivers"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.wipo.int/en/web/inventor-assistance-program/beneficiaries",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

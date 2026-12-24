@@ -4,32 +4,165 @@
   "publisher": "SowCo",
   "tagline": "Making non‑dilutive funding discoverable for builders and changemakers everywhere.",
   "intro": "Funding you don't repay or give up ownership for. Free to use, and checked against each funder's page.",
-  "scope_note": "Currently featuring grants for African grassroots organisations. Some are open worldwide. More regions coming soon.",
-  "description": "Free, checked information on grants and non-dilutive funding.",
+  "description": "Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.",
   "site_url": "",
+  "operator": "Abena Asiedua Buabeng",
   "contact_email": "hello@sowco.co.uk",
   "form_key": "2f5f0db1-3092-4448-b5b4-39d4dbaa0ba2",
   "brevo_form_url": "https://dc8c4c7a.sibforms.com/serve/MUIFAJqNv3D2q2YDp9ylb0AHmHliBwF-Hzro6q8jFJtRYIlsGVI3evlYs9jRKWJhDmzXaE09xkhE80XX7f9YEztVwdbpfFAUK6kJBZUeaCcsGTRXdJxsWcwH9xFEVr7jPPWPF1pfDxn_l0fhSpn2Afa-F1icRE9cJDH6SK3OuWYFz3TD8B0KAcqGWxgHv16fXfqDgCc8U5P1AHmiWQ==",
-  "coming_soon": [
+  "sections": [
+    {
+      "page": "grants",
+      "category": "grant",
+      "name": "Grants",
+      "one": "grant",
+      "many": "grants",
+      "what": "A grant pays for a project or an organisation's work.",
+      "note": "Currently featuring grants for African grassroots organisations. Some are open worldwide.",
+      "placeholder": "Try food, solar or Kenya"
+    },
     {
       "page": "subsidies",
+      "category": "subsidy",
       "name": "Subsidies",
-      "what": "A subsidy lowers the cost of something specific, such as energy, equipment or wages. It usually comes from a government."
+      "one": "subsidy",
+      "many": "subsidies",
+      "what": "A subsidy lowers the cost of something specific, such as energy, equipment or wages. It usually comes from a government.",
+      "note": "Government money that lowers a cost, such as energy, wages or equipment. Starting with South Africa and the UK.",
+      "placeholder": "Try energy, export or UK"
     },
     {
       "page": "vouchers",
+      "category": "voucher",
       "name": "Vouchers",
-      "what": "A voucher is credit to spend on approved services, such as training, expert advice or digital tools."
+      "one": "voucher",
+      "many": "vouchers",
+      "what": "A voucher is credit to spend on approved services, such as training, expert advice or digital tools. Fee discounts are listed here too.",
+      "note": "Credit or fee discounts for services, such as advertising, research or patents.",
+      "placeholder": "Try patent, research or Kenya"
     },
     {
       "page": "prizes",
+      "category": "prize",
       "name": "Prizes",
-      "what": "A prize rewards the best answer to a challenge or an outstanding achievement. Some prizes also include training or mentoring."
+      "one": "prize",
+      "many": "prizes",
+      "what": "A prize rewards the best answer to a challenge or an outstanding achievement. Some prizes also include training or mentoring.",
+      "note": "Awards for strong ideas and results, from journalism to startups.",
+      "placeholder": "Try women, climate or startup"
     },
     {
       "page": "tenders",
+      "category": "tender",
       "name": "Tenders",
-      "what": "A tender is a contract that organisations bid for. Public bodies use tenders to buy goods and services, and pay whoever wins to deliver them."
+      "one": "tender",
+      "many": "tenders",
+      "what": "A tender is a contract that organisations bid for. Public bodies use tenders to buy goods and services, and pay whoever wins to deliver them.",
+      "note": "Paid contracts that businesses and organisations can bid for. Starting with African countries.",
+      "placeholder": "Try computers, health or Ethiopia"
+    },
+    {
+      "page": "scholarships",
+      "category": "scholarship",
+      "name": "Scholarships",
+      "one": "scholarship",
+      "many": "scholarships",
+      "what": "A scholarship helps a student pay for study, such as tuition fees, travel or living costs. It goes to a person, not an organisation.",
+      "note": "Money for study at any level, such as tuition, travel and living costs. For students, not organisations.",
+      "placeholder": "Try masters, computer or Ghana"
+    }
+  ],
+  "lists": [
+    {
+      "page": "grants-for-ngos-in-kenya",
+      "title": "Grants for NGOs and community groups in Kenya",
+      "intro": "Open grants that organisations in Kenya can apply for, including some open across Africa or worldwide.",
+      "match": {
+        "category": [
+          "grant"
+        ],
+        "country": "KE",
+        "applicant_type": [
+          "Registered NGOs & Non-profits",
+          "Community groups & CBOs"
+        ]
+      },
+      "link": "?country=KE"
+    },
+    {
+      "page": "grants-for-women-led-groups-in-africa",
+      "title": "Grants for women-led groups in Africa",
+      "intro": "Open grants for organisations led by women and girls, or for work on women's rights, in African countries.",
+      "match": {
+        "category": [
+          "grant"
+        ],
+        "any": {
+          "led_by": [
+            "Women & girls-led"
+          ],
+          "focus_area": [
+            "Gender & women's rights"
+          ]
+        }
+      },
+      "link": "?quick=women"
+    },
+    {
+      "page": "climate-and-environment-grants-in-africa",
+      "title": "Climate and environment grants in Africa",
+      "intro": "Open grants for climate, clean energy, conservation and environmental work in African countries.",
+      "match": {
+        "category": [
+          "grant"
+        ],
+        "focus_area": [
+          "Climate, energy & environment"
+        ]
+      },
+      "link": "?quick=climate"
+    },
+    {
+      "page": "funding-for-startups-in-africa",
+      "title": "Grants, prizes and other funding for startups in Africa",
+      "intro": "Funding that startups in African countries can apply for without giving up shares.",
+      "match": {
+        "category": [
+          "grant",
+          "prize",
+          "voucher",
+          "subsidy"
+        ],
+        "region": "africa",
+        "applicant_type": [
+          "Startups & Early-stage ventures"
+        ]
+      },
+      "link": "?who=Startups+%26+Early-stage+ventures"
+    },
+    {
+      "page": "scholarships-for-african-students",
+      "title": "Scholarships for African students",
+      "intro": "Open scholarships and fellowships that students from African countries can apply for.",
+      "match": {
+        "category": [
+          "scholarship"
+        ],
+        "region": "africa"
+      },
+      "link": "#scholarships"
+    },
+    {
+      "page": "tenders-in-africa",
+      "title": "Open tenders in African countries",
+      "intro": "Public contracts in African countries that businesses and organisations can bid for.",
+      "match": {
+        "category": [
+          "tender"
+        ],
+        "region": "africa"
+      },
+      "link": "#tenders"
     }
   ]
 }

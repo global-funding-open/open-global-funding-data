@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.2",
+  "id": "sadc-media-awards-2027",
+  "category": "prize",
+  "title": "SADC Media Awards for journalists",
+  "summary": "Awards for photo, print, television and radio journalism in Southern Africa. Each category has a first prize and a prize for the runner-up.",
+  "funder": {
+    "name": "Southern African Development Community (SADC)",
+    "website": "https://www.sadc.int/"
+  },
+  "official_url": "https://www.sadc.int/node/6732",
+  "application_url": "https://www.sadc.int/node/6732",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 1000,
+    "amount_max": 2500
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-28"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "BW",
+      "KM",
+      "CD",
+      "SZ",
+      "LS",
+      "MG",
+      "MW",
+      "MU",
+      "MZ",
+      "NA",
+      "SC",
+      "ZA",
+      "TZ",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For journalists from SADC member states. Send the entry form to the SADC media coordinator in your country, who must have it by the closing date. The rules are in a separate document on the same page."
+  },
+  "application": {
+    "method": "email",
+    "languages": []
+  },
+  "focus_area": [
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.sadc.int/node/6732",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

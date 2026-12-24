@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 
 import pytest
 
-from common import ROOT, read_json
+from common import FOLDERS, ROOT, read_json
 
 NOW = datetime(2026, 12, 22, 12, 0, tzinfo=timezone.utc)
 
@@ -33,9 +33,9 @@ def make():
 
 @pytest.fixture
 def repo(tmp_path):
-    """A copy of the repository with no grants in it."""
+    """A copy of the repository with no listings in it."""
     for name in ("config", "schema", "docs"):
         shutil.copytree(ROOT / name, tmp_path / name)
-    for name in ("data/grants", "data/archive", "pending", "dist"):
+    for name in (*(f"data/{folder}" for folder in FOLDERS.values()), "data/archive", "pending", "dist"):
         (tmp_path / name).mkdir(parents=True)
     return tmp_path

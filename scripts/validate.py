@@ -1,4 +1,4 @@
-"""Check every grant record against the schema and the rules a schema cannot express.
+"""Check every record against the schema and the rules a schema cannot express.
 
 Usage: python scripts/validate.py
 """
@@ -9,8 +9,9 @@ from zoneinfo import ZoneInfo
 
 from jsonschema import Draft202012Validator
 
-from common import ROOT, config, expand_countries, load_records, read_json
+from common import FOLDERS, ROOT, config, expand_countries, load_live, load_records, read_json
 
+STARTUPS = "Startups & Early-stage ventures"
 INFORMAL = "Unregistered groups / Individuals"
 # Every other funding type is a kind of grant.
 FUNDING_CATEGORY = {
@@ -18,6 +19,7 @@ FUNDING_CATEGORY = {
     "Subsidies & rebates": "subsidy",
     "Challenge prizes & awards": "prize",
     "Public tenders & contracts": "tender",
+    "Scholarships & fellowships": "scholarship",
 }
 
 
@@ -39,6 +41,10 @@ def check_categories(record):
     for kind in kinds:
         if FUNDING_CATEGORY.get(kind, "grant") != category:
             errors.append(f"funding_type: '{kind}' does not fit the category '{category}'")
+    if category == "scholarship" and STARTUPS in record["applicant_type"]:
+        errors.append("applicant_type: scholarships are for students, not startups")
+    if (category == "scholarship") != ("education_level" in record):
+        errors.append("education_level: every scholarship needs it, and no other category has it")
     if "Open to all" in led_by and len(led_by) > 1:
         errors.append("led_by: use 'Open to all' on its own")
     # A wrong badge would send people to a grant they cannot get.
@@ -124,10 +130,14 @@ def validate_all(root=ROOT, today=None):
     today = today or datetime.now(timezone.utc).date()
     validator, settings = schema_validator(root), load_settings(root)
     problems, seen = [], {}
-    records = {**load_records(root / "data" / "grants"), **load_records(root / "data" / "archive")}
+    live = load_live(root)
+    records = {**live, **load_records(root / "data" / "archive")}
     for path, record in records.items():
         name = path.relative_to(root)
         problems += [f"{name}: {e}" for e in check_record(record, validator, settings, today)]
+        folder = FOLDERS.get(record.get("category"))
+        if path in live and folder and path.relative_to(root / "data").parts[0] != folder:
+            problems.append(f"{name}: a {record['category']} belongs in data/{folder}/")
         if record.get("id") != path.stem:
             problems.append(f"{name}: id must match the file name")
         if path.stem in seen:

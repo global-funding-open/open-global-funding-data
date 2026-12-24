@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "Funding opportunity",
-  "description": "One non-dilutive funding opportunity per file. Phase 1 uses category 'grant'. The file name must be the id plus .json.",
+  "description": "One non-dilutive funding opportunity per file. The category decides the folder below data/. The file name must be the id plus .json.",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -46,7 +46,7 @@
       "description": "Links yearly rounds of the same programme."
     },
     "category": {
-      "enum": ["grant", "subsidy", "voucher", "prize", "tender"],
+      "enum": ["grant", "subsidy", "voucher", "prize", "tender", "scholarship"],
       "description": "What kind of funding this is."
     },
     "title": { "type": "string", "minLength": 5, "maxLength": 120 },
@@ -91,6 +91,11 @@
         "amount_status": {
           "enum": ["stated", "not_stated"],
           "description": "Whether the funder publishes a figure. Never guess one."
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 60,
+          "description": "A few words shown with the amount, such as 'a month in advertising credit', or in its place when no figure is stated."
         },
         "currency": {
           "type": "string",
@@ -249,7 +254,8 @@
       "required": ["method", "languages"],
       "properties": {
         "method": {
-          "enum": ["online_form", "email", "post", "phone_or_messaging", "nomination"]
+          "enum": ["online_form", "email", "post", "phone_or_messaging", "nomination", "other"],
+          "description": "Use other when none of these fit, and explain it in eligibility.note."
         },
         "languages": {
           "type": "array",
@@ -298,7 +304,8 @@
           "Social enterprises",
           "SMEs & Small businesses",
           "Startups & Early-stage ventures",
-          "Schools, clinics & local institutions"
+          "Schools, clinics & local institutions",
+          "Students & researchers"
         ]
       },
       "description": "Everyone the funder says can apply."
@@ -318,7 +325,8 @@
           "Vouchers & fee waivers",
           "Subsidies & rebates",
           "Challenge prizes & awards",
-          "Public tenders & contracts"
+          "Public tenders & contracts",
+          "Scholarships & fellowships"
         ]
       },
       "description": "How the money works.",
@@ -332,6 +340,15 @@
         "enum": ["Open to all", "Women & girls-led", "Youth-led", "Marginalised & minority groups", "Rural & underserved communities"]
       },
       "description": "Who must lead the applicant, only when the funder requires it. Otherwise 'Open to all', on its own."
+    },
+    "education_level": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "enum": ["Primary & secondary school", "Vocational & short courses", "Bachelor's degree", "Master's degree", "PhD / Doctorate", "Postdoctoral & research"]
+      },
+      "description": "Every level of study a scholarship pays for. Needed for scholarships, and left out for everything else."
     },
     "eligibility_tags": {
       "type": "array",

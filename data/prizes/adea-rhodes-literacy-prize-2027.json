@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "adea-rhodes-literacy-prize-2027",
+  "category": "prize",
+  "title": "Rebecca Rhodes African Inclusive Literacy Research Prize",
+  "summary": "A research award for African citizens studying how children and young people with disabilities learn to read and write. New and ongoing projects can enter.",
+  "funder": {
+    "name": "Association for the Development of Education in Africa (ADEA)",
+    "website": "https://www.adeanet.org/"
+  },
+  "official_url": "https://www.adeanet.org/en/call-applications/call-applications-4th-rebecca-rhodes-african-inclusive-literacy-research-prize",
+  "application_url": "https://www.adeanet.org/en/call-applications/call-applications-4th-rebecca-rhodes-african-inclusive-literacy-research-prize",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 5000,
+    "amount_max": 5000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-14"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The research must be about people aged up to 21 with disabilities or special education needs. New researchers, practitioners and people with disabilities are encouraged to enter. The guidelines list the residency rules."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.adeanet.org/en/call-applications/call-applications-4th-rebecca-rhodes-african-inclusive-literacy-research-prize",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

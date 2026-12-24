@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "gijn-global-shining-light-award-2027",
+  "category": "prize",
+  "title": "Global Shining Light Award for investigative journalism",
+  "summary": "For investigative reports from developing countries that were published despite threats, violence or arrest. Small and large news outlets compete separately.",
+  "funder": {
+    "name": "Global Investigative Journalism Network (GIJN)",
+    "website": "https://gijn.org/"
+  },
+  "official_url": "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards",
+  "application_url": "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 2500,
+    "amount_max": 2500,
+    "note": "plus a conference trip"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-28"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The work must have been published or broadcast between January 2025 and December 2026. Work in other languages needs a detailed English summary or transcript. Also open to developing countries outside Africa."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Arts, culture & media",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

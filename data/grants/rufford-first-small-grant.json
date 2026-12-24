@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.1",
+  "id": "rufford-first-small-grant",
+  "category": "grant",
+  "title": "Rufford first small grant for nature conservation",
+  "summary": "Pays the fieldwork costs of small conservation projects run by people early in their conservation career.",
+  "funder": {
+    "name": "The Rufford Foundation",
+    "website": "https://www.rufford.org/"
+  },
+  "official_url": "https://apply.ruffordsmallgrants.org/help/criteria",
+  "application_url": "https://apply.ruffordsmallgrants.org/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_max": 7000
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "SD",
+      "SS"
+    ]
+  },
+  "eligibility": {
+    "fiscal_sponsor": "not_stated",
+    "registration_required": "not_stated",
+    "note": "Priority goes to master's and PhD students and people who finished within the last three years. Undergraduates cannot apply. Species projects must be about threatened species. Also open to many countries outside Africa."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://apply.ruffordsmallgrants.org/help/criteria",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

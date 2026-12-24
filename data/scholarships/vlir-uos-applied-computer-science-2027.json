@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.2",
+  "id": "vlir-uos-applied-computer-science-2027",
+  "category": "scholarship",
+  "title": "Bachelor of Applied Computer Science in Belgium",
+  "summary": "A full scholarship to study applied computer science in Belgium from September 2027. It pays for tuition, travel, insurance and living costs.",
+  "funder": {
+    "name": "VLIR-UOS",
+    "website": "https://www.vliruos.be/"
+  },
+  "official_url": "https://www.vliruos.be/get-funded/bachelor-applied-computer-science",
+  "application_url": "https://www.vliruos.be/get-funded/bachelor-applied-computer-science",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Tuition, travel, insurance and living costs"
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-10-30",
+    "closes_on": "2027-01-15"
+  },
+  "geography": {
+    "countries": [
+      "BJ",
+      "BF",
+      "BI",
+      "CM",
+      "CD",
+      "ET",
+      "GN",
+      "KE",
+      "MG",
+      "MZ",
+      "NE",
+      "SN",
+      "ZA",
+      "TZ",
+      "UG",
+      "ZW",
+      "MA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be 19 to 35 on 1 January 2027, and be a citizen of, and live in, a country on the list. You can ask for only one VLIR-UOS scholarship a year. People working in universities, government or civil society come first. Eight countries outside Africa can also apply."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Bachelor's degree"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.vliruos.be/get-funded/bachelor-applied-computer-science",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "lms-marm-partnership-grant-2027",
+  "category": "grant",
+  "title": "Maths research partnership grant: Africa and Europe",
+  "summary": "Two-year grants that pair a maths department in Africa with one in the UK or Europe. Past partners used them for visits, workshops and joint PhD supervision.",
+  "funder": {
+    "name": "London Mathematical Society",
+    "website": "https://www.lms.ac.uk/"
+  },
+  "official_url": "https://www.lms.ac.uk/grants/marm",
+  "application_url": "https://www.lms.ac.uk/grants/marm",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_max": 4000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-18",
+    "closes_at": "23:59",
+    "timezone": "Europe/London"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Africa, with UK and European partners"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For university maths departments. There are four grants. The page has a separate guide and form for applicants in Africa. The second year depends on a progress report."
+  },
+  "application": {
+    "method": "other",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.lms.ac.uk/grants/marm",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

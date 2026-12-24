@@ -1,6 +1,6 @@
 # Open Global Funding Data (OpGFD)
 
-By SowCo. Free, open data on funding that does not have to be repaid, starting with grants for African grassroots groups and community organisations. Each grant is one JSON file. A daily GitHub workflow checks the files and publishes a website, a JSON API, a CSV file and an RSS feed. There is no server.
+By SowCo. Free, open data on funding that does not have to be repaid, in six sections: grants, subsidies, vouchers, prizes, tenders and scholarships. It starts with Africa. Each listing is one JSON file. A daily GitHub workflow checks the files and publishes a website, a JSON API, a CSV file and an RSS feed. There is no server.
 
 ## Use the data
 
@@ -8,7 +8,7 @@ After the first deployment, these files are on the website:
 
 | File | Use |
 | --- | --- |
-| `dist/active-grants.json` | JSON API. Ignore any field or list value you do not recognise, because new ones may be added. |
+| `dist/active-grants.json` | JSON API with every open listing, not only grants. `category` says which kind it is. Ignore any field or list value you do not recognise, because new ones may be added. |
 | `dist/active-grants.csv` | Excel and Google Sheets |
 | `dist/feed.xml` | RSS |
 | `schema/opportunity.schema.json` | The format of each record |
@@ -24,7 +24,7 @@ If `main` is a protected branch, the daily workflow must be allowed to push to i
 
 ### Turn on email alerts
 
-1. In [Brevo](https://www.brevo.com), create two multiple-choice contact attributes: `INTERESTS` with the options Grants, Subsidies, Vouchers, Prizes and Tenders, and `REGION` with the options Africa, Asia, UK & Europe, America and Global.
+1. In [Brevo](https://www.brevo.com), create two multiple-choice contact attributes: `INTERESTS` with the options Grants, Subsidies, Vouchers, Prizes, Tenders and Scholarships, and `REGION` with the options Africa, Asia, UK & Europe, America and Global.
 2. Create a sign-up form with an email field and both of these fields. Choose **Double confirmation email**.
 3. In the **Share** step, copy the form's address. It looks like `https://....sibforms.com/serve/...`.
 4. In `config/site.json`, paste it into `brevo_form_url` and put a public address in `contact_email`.
@@ -49,13 +49,29 @@ python -m http.server -d _site
 
 ## Change the website
 
-- The name, tagline, scope note and coming soon tabs are in `config/site.json`. Update `scope_note` when you add a region.
+- The name, tagline, sections and topic pages are in `config/site.json`. `note` is the line under each section's tab, so update it when you cover a new region.
+- `lists` in the same file makes a plain page for search engines, such as `tenders-in-africa.html`. A page appears only while it has three or more listings. `sitemap.xml` and `robots.txt` are made at each build.
 - `docs/banner.png` is the preview picture that WhatsApp, LinkedIn and X show. Replace it if the name or tagline changes.
 - Colours and text sizes are in `docs/style.css`.
 - Files in `docs/` that start with an underscore are shared parts, such as the header.
-- The allowed values for `category`, `focus_area`, `applicant_type`, `funding_type`, `led_by` and `eligibility_tags` are listed once, in `schema/opportunity.schema.json`. The filters read them from there. `eligibility.audited_accounts_required` is `true` or `false` only when the funder says so, and is left out otherwise. If you change one of the lists, also change it in the submission form and in `docs/index.html`, where the quick-start chips are defined. The tests check that the form matches.
-- Filters and quick-start chips only appear when at least one live grant matches them.
+- The allowed values for `category`, `focus_area`, `applicant_type`, `funding_type`, `led_by`, `education_level` and `eligibility_tags` are listed once, in `schema/opportunity.schema.json`. The filters read them from there. `eligibility.audited_accounts_required` is `true` or `false` only when the funder says so, and is left out otherwise. If you change one of the lists, also change it in the submission form and in `docs/index.html`, where the quick-start chips are defined. The tests check that the form matches.
+- Filters and quick-start chips only appear when at least one live listing in that section matches them.
 - Extra search words, such as "solar" for climate, are in `config/search-terms.json`.
+
+## Where each kind of listing goes
+
+| `category` | Folder | `funding_type` |
+| --- | --- | --- |
+| `grant` | `data/grants/` | any of the grant types |
+| `subsidy` | `data/subsidies/` | Subsidies & rebates |
+| `voucher` | `data/vouchers/` | Vouchers & fee waivers |
+| `prize` | `data/prizes/` | Challenge prizes & awards |
+| `tender` | `data/tenders/` | Public tenders & contracts |
+| `scholarship` | `data/scholarships/` | Scholarships & fellowships |
+
+Every scholarship also needs `education_level`, with each level of study it pays for.
+
+Adding a listing never needs a code change. Add the file to its folder and the site updates by itself. Closed listings move to `data/archive/` the next day. `config/regions.json` has the countries and `config/exchange-rates.json` the currencies a record can use.
 
 ## Regular maintenance
 
@@ -69,4 +85,4 @@ python -m http.server -d _site
 
 Code is under the [MIT licence](LICENSE). Everything in `data/` and `dist/` is under [CC BY 4.0](data/LICENSE). Please credit "Open Global Funding Data (OpGFD) by SowCo". The SowCo logo is not covered by either licence.
 
-Contains public sector information licensed under the Open Government Licence v3.0.
+Contains public sector information licensed under the Open Government Licence v3.0. Tender notices come from World Bank Procurement Notices, The World Bank, under CC BY 4.0. `credits` in `config/sources.json` keeps this list for the website.

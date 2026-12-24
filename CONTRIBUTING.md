@@ -1,10 +1,10 @@
-# Add or correct a grant
+# Add or correct a listing
 
-**Without a GitHub account:** use the **Submit a grant** and **Report a mistake** page on the website.
+**Without a GitHub account:** use the **Submit** and **Report a mistake** buttons on the website.
 
-**With a GitHub account:** open a new issue and choose **Submit a grant** or **Report a problem with a listing**. A script checks your answers and replies. A maintainer then compares them with the funder's page.
+**With a GitHub account:** open a new issue and choose **Submit a grant** (grants only) or **Report a problem with a listing**. A script checks your answers and replies. A maintainer then compares them with the funder's page.
 
-**With Git:** add a file to `data/grants/`, run `python scripts/validate.py`, and open a pull request. The file name must match the `id`.
+**With Git:** add a file to the folder for its category, such as `data/prizes/`, run `python scripts/validate.py`, and open a pull request. The file name must match the `id`.
 
 ## Rules for every record
 

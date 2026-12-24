@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.2",
+  "id": "stipendium-hungaricum-2027",
+  "category": "scholarship",
+  "title": "Stipendium Hungaricum: study in Hungary",
+  "summary": "Study at a Hungarian university without paying tuition. It covers bachelor's, master's and doctoral degrees and adds a monthly allowance, a dormitory place or rent support, and medical insurance.",
+  "funder": {
+    "name": "Tempus Public Foundation (Hungary)",
+    "website": "https://stipendiumhungaricum.hu/"
+  },
+  "official_url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+  "application_url": "https://apply.stipendiumhungaricum.hu/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "HUF",
+    "amount_max": 43700,
+    "note": "a month, plus free tuition"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "14:00",
+    "timezone": "Europe/Budapest"
+  },
+  "geography": {
+    "countries": [
+      "DZ",
+      "AO",
+      "BW",
+      "BF",
+      "BI",
+      "CV",
+      "TD",
+      "CD",
+      "EG",
+      "GQ",
+      "ER",
+      "ET",
+      "GM",
+      "GH",
+      "GW",
+      "KE",
+      "LR",
+      "LY",
+      "MG",
+      "ML",
+      "MU",
+      "MA",
+      "MZ",
+      "NA",
+      "NG",
+      "RW",
+      "ST",
+      "SC",
+      "SL",
+      "ZA",
+      "SD",
+      "TZ",
+      "TN",
+      "UG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Your own country's partner office must also nominate you, so check its rules and dates too. You must be 18 or over. The amount shown is for bachelor's and master's students. Many countries outside Africa can apply as well."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Bachelor's degree",
+    "Master's degree",
+    "PhD / Doctorate"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

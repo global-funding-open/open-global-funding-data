@@ -1,37 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<title>Submit a grant or report a mistake | __TITLE__</title>
+<title>Submit funding or report a mistake | __TITLE__</title>
 __HEAD__
 </head>
 <body>
 __HEADER__
 <main class="wrap prose">
 <h1>Help keep this list right</h1>
-<p>Tell us about a grant we are missing, or something that is wrong. We check everything against the funder's own page before we change the list.</p>
+<p>Tell us about funding we are missing, or something that is wrong. We check everything against the official page before we change the list.</p>
 <!--form-->
 <nav class="types" aria-label="What would you like to do?" hidden>
 <ul>
-<li><a href="#submit">Submit a grant</a></li>
+<li><a href="#submit">Submit funding</a></li>
 <li><a href="#report">Report a mistake</a></li>
 </ul>
 </nav>
 <section data-form="submit" aria-labelledby="submit-heading">
-<h2 id="submit-heading">Submit a grant</h2>
+<h2 id="submit-heading">Submit funding</h2>
 <form class="send" method="post" action="https://api.web3forms.com/submit">
 <input type="hidden" name="access_key" value="__FORM_KEY__">
-<input type="hidden" name="subject" value="New grant sent to __SHORT_NAME__">
+<input type="hidden" name="subject" value="New funding sent to __SHORT_NAME__">
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-<label>Grant name <input name="Grant name" required maxlength="200"></label>
-<label>Funder <small>The organisation giving the money</small><input name="Funder" required maxlength="200"></label>
-<label>Link to the funder's page <input name="Link" inputmode="url" autocapitalize="off" spellcheck="false" required maxlength="500"></label>
+<label>Type of funding <select name="Type of funding" id="kind" required>
+__TYPE_OPTIONS__
+<option value="Not sure">Not sure</option>
+</select></label>
+<label>Name <small>What the grant, prize or other funding is called</small><input name="Name of the funding" required maxlength="200"></label>
+<label>Who offers it <small>The organisation giving the money</small><input name="Funder" required maxlength="200"></label>
+<label>Link to the official page <input name="Link" inputmode="url" autocapitalize="off" spellcheck="false" required maxlength="500"></label>
 <label>Deadline <small>Optional. For example, 31 March 2027 or open all year</small><input name="Deadline" maxlength="100"></label>
-<label>Anything else we should know <small>Optional. For example, which countries or groups can apply</small><textarea name="Notes" rows="3" maxlength="2000"></textarea></label>
+<label>Anything else we should know <small>Optional. For example, which countries or people can apply</small><textarea name="Notes" rows="3" maxlength="2000"></textarea></label>
 <label>Your email <small>Optional. Only if you would like a reply</small><input type="email" name="email" autocomplete="email" maxlength="200"></label>
-<button class="primary">Send grant</button>
+<button class="primary">Send</button>
 <p class="note" role="status">Please do not include bank details, passwords or private information about other people.</p>
 </form>
-<p><a data-repo="/issues/new?template=submit-grant.yml" hidden>Have a GitHub account? Use the detailed form instead</a></p>
+<p><a data-repo="/issues/new?template=submit-grant.yml" hidden>Have a GitHub account? There is a detailed form for grants</a></p>
 </section>
 <section data-form="report" aria-labelledby="report-heading">
 <h2 id="report-heading">Report a mistake</h2>
@@ -39,7 +43,7 @@ __HEADER__
 <input type="hidden" name="access_key" value="__FORM_KEY__">
 <input type="hidden" name="subject" value="Mistake reported to __SHORT_NAME__">
 <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
-<label>Which grant? <input name="Grant" id="which" required maxlength="300"></label>
+<label>Which listing? <small>Its name on our site</small><input name="Listing" id="which" required maxlength="300"></label>
 <label>What is wrong? <select name="Problem" required>
 <option value="">Choose one</option>
 <option>The link does not work</option>
@@ -50,7 +54,7 @@ __HEADER__
 <option>I am the funder and want this changed or removed</option>
 <option>Something else</option>
 </select></label>
-<label>What should it say? <small>Optional. A link to the funder's page helps us check</small><textarea name="Details" rows="3" maxlength="2000"></textarea></label>
+<label>What should it say? <small>Optional. A link to the official page helps us check</small><textarea name="Details" rows="3" maxlength="2000"></textarea></label>
 <label>Your email <small>Optional. Only if you would like a reply</small><input type="email" name="email" autocomplete="email" maxlength="200"></label>
 <button class="primary">Send report</button>
 <p class="note" role="status">Please do not include bank details, passwords or private information about other people.</p>
@@ -61,7 +65,7 @@ __HEADER__
 <!--noform-->
 <p>Both forms are on GitHub. You need a free GitHub account, and what you write there is public.</p>
 <div class="actions">
-<a class="btn primary" data-repo="/issues/new?template=submit-grant.yml" hidden>Submit a grant</a>
+<a class="btn primary" data-repo="/issues/new?template=submit-grant.yml" hidden>Submit funding</a>
 <a class="btn" data-repo="/issues/new?template=report-problem.yml" hidden>Report a mistake</a>
 </div>
 <!--/noform-->
@@ -82,8 +86,10 @@ __FOOTER__
   tabs.hidden = false;
   addEventListener("hashchange", view);
   view();
-  // A grant's "Report a problem" link says which grant it was.
-  document.getElementById("which").value = (new URLSearchParams(location.search).get("grant") || "").slice(0, 300);
+  // The section's Submit button says which type of funding, and a "Report a problem" link says which listing.
+  var asked = new URLSearchParams(location.search), kind = document.getElementById("kind");
+  [].forEach.call(kind.options, function (o) { o.defaultSelected = o.value === asked.get("type"); });
+  document.getElementById("which").value = (asked.get("listing") || "").slice(0, 300);
 
   document.querySelectorAll(".send").forEach(function (form) {
     var status = form.querySelector("[role=status]"), button = form.querySelector("button");
@@ -100,7 +106,7 @@ __FOOTER__
         .then(function (answer) {
           if (!answer.success) throw new Error();
           form.reset();
-          say("Thank you. We have it, and we will check it against the funder's page.", "done");
+          say("Thank you. We have it, and we will check it against the official page.", "done");
         })
         .catch(function () { say("That did not send. What you wrote is still here, so please try again in a few minutes.", "soon"); })
         .then(function () { clearTimeout(timer); button.disabled = false; });

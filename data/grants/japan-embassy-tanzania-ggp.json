@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.1",
+  "id": "japan-embassy-tanzania-ggp",
+  "category": "grant",
+  "title": "Japan grassroots project grant: Tanzania",
+  "summary": "Helps non-profit groups, schools and hospitals in Tanzania carry out projects that meet basic community needs, such as buildings and equipment.",
+  "funder": {
+    "name": "Embassy of Japan in Tanzania",
+    "website": "https://www.tz.emb-japan.go.jp/"
+  },
+  "official_url": "https://www.tz.emb-japan.go.jp/e_bilateral/kusanone_en.htm",
+  "application_url": "https://www.tz.emb-japan.go.jp/e_bilateral/kusanone_en.htm",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "JPY",
+    "amount_max": 10000000
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "TZ"
+    ]
+  },
+  "eligibility": {
+    "fiscal_sponsor": "not_stated",
+    "registration_required": "yes",
+    "note": "The community must put in money or work. Running costs, land, general vehicles, office supplies and training fees are not covered. Individuals and private companies cannot apply.",
+    "min_years_operating": 2
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Equipment & infrastructure grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.tz.emb-japan.go.jp/e_bilateral/kusanone_en.htm",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

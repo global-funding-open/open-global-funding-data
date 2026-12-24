@@ -14,7 +14,7 @@ from urllib.parse import urlsplit
 
 import yaml
 
-from common import ROOT, allowed_values, config, load_records, read_json, write_json
+from common import ROOT, allowed_values, config, load_live, load_records, read_json, write_json
 from validate import check_record, load_settings, schema_validator
 
 FORM = ROOT / ".github" / "ISSUE_TEMPLATE" / "submit-grant.yml"
@@ -166,12 +166,13 @@ def to_record(answers, regions, today):
 
 
 def find_duplicate(record, root=ROOT):
-    for folder in ("grants", "archive"):
-        for other in load_records(root / "data" / folder).values():
-            if other["id"] == record["id"]:
-                return other["id"]
-            if folder == "grants" and other["official_url"].rstrip("/") == record["official_url"].rstrip("/"):
-                return other["id"]
+    live = load_live(root).values()
+    for other in live:
+        if other["official_url"].rstrip("/") == record["official_url"].rstrip("/"):
+            return other["id"]
+    for other in [*live, *load_records(root / "data" / "archive").values()]:
+        if other["id"] == record["id"]:
+            return other["id"]
     return None
 
 

@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "sa-agro-processing-support-scheme",
+  "category": "subsidy",
+  "title": "Agro-Processing Support Scheme: South Africa",
+  "summary": "Pays back part of the cost of machinery and other investment for businesses that turn farm and forest products into food, furniture, fibre, feed, fertiliser or essential oils.",
+  "funder": {
+    "name": "Department of Trade, Industry and Competition (the dtic)",
+    "website": "https://www.thedtic.gov.za/"
+  },
+  "official_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/agro-processing-support-scheme/",
+  "application_url": "https://oisportal.thedtic.gov.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "ZAR",
+    "amount_max": 20000000,
+    "match_funding_percent": 70
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "ask when the next window opens"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "It covers 20% to 30% of the cost. Applications are taken only in set windows, and the page does not give the next one. Apply before you buy or start anything. You need a three-year business plan and must keep your number of jobs."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/agro-processing-support-scheme/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

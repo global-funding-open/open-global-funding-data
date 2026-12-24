@@ -9,7 +9,7 @@ import pytest
 
 from build import build
 from check_links import build_report, check
-from common import read_json, write_json
+from common import FOLDERS, ROOT, read_json, write_json
 from fetch_candidates import fetch_all, parse_listing, save_new
 
 FIXTURE = "tests/fixtures/find-a-grant.html"
@@ -29,8 +29,9 @@ def test_build_writes_every_output(repo, make, now):
     assert feed.findtext(".//item/link") == "https://example.org/x/#a-first"
     page = (repo / "_site/index.html").read_text()
     assert '"repo": "owner/name"' in page and "__TITLE__" not in page
-    for name in ("subsidies", "vouchers", "prizes", "tenders"):  # Tabs in the one page, not pages of their own.
-        assert f'data-panel="{name}"' in page and f'href="#{name}"' in page
+    for name in ("grants", "subsidies", "vouchers", "prizes", "tenders", "scholarships"):  # Tabs in the one page.
+        assert f'href="#{name}"' in page
+    assert "oming soon" not in page and "robots.txt" in {p.name for p in (repo / "_site").iterdir()}
     assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "contribute.html", "404.html"}
     for path in (repo / "_site").glob("*.html"):
         assert not re.search(r"__[A-Z_]+__", path.read_text())
@@ -39,12 +40,32 @@ def test_build_writes_every_output(repo, make, now):
     assert "https://github.com/owner/name/issues/new?template=submit-grant.yml" in (repo / "_site/contribute.html").read_text()
 
 
+def test_every_category_is_published_with_its_own_pages(repo, make, now):
+    kinds = {"prize": ("prizes", "Challenge prizes & awards"), "tender": ("tenders", "Public tenders & contracts")}
+    for category, (folder, kind) in kinds.items():
+        for n in range(3):
+            name = f"{category}-{n}"
+            write_json(repo / f"data/{folder}/{name}.json", make(id=name, category=category, funding_type=[kind], geography={"countries": ["KE"]}))
+    assert {g["category"] for g in build(repo, site_url="https://example.org", now=now)} == set(kinds)
+    page = (repo / "_site/tenders-in-africa.html").read_text()
+    assert page.count('href="./#tender-') == 3 and "prize-0" not in page and 'rel="canonical" href="https://example.org/tenders-in-africa.html"' in page
+    assert "https://example.org/tenders-in-africa.html" in (repo / "_site/sitemap.xml").read_text()
+    assert "tenders-in-africa.html" in (repo / "_site/about.html").read_text()
+    assert not (repo / "_site/scholarships-for-african-students.html").exists()  # Too few listings for a page.
+    assert not re.search(r"__[A-Z_]+__", page)
+
+
+def test_section_settings_match_the_schema():
+    sections = read_json(ROOT / "config/site.json")["sections"]
+    assert {s["category"]: s["page"] for s in sections} == FOLDERS
+
+
 def test_forms_replace_github_once_configured(repo, now):
     site = json.loads((repo / "config/site.json").read_text())
     write_json(repo / "config/site.json", {**site, "form_key": ""})
     build(repo, now=now)
     page = (repo / "_site/contribute.html").read_text()
-    assert "web3forms" not in page and "Both forms are on GitHub" in page
+    assert "form action" not in page and "access_key" not in page and "Both forms are on GitHub" in page
 
     key = "00000000-0000-4000-8000-000000000000"
     write_json(repo / "config/site.json", {**site, "form_key": key})

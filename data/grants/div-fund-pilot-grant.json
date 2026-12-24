@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.1",
+  "id": "div-fund-pilot-grant",
+  "category": "grant",
+  "title": "DIV Fund pilot grant",
+  "summary": "Grants to test, prove or expand a low-cost solution to a problem faced by people in poorer countries. Any sector can apply.",
+  "funder": {
+    "name": "DIV Fund",
+    "website": "https://www.div.fund/"
+  },
+  "official_url": "https://www.div.fund/apply",
+  "application_url": "https://www.div.fund/apply",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 300000
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "fiscal_sponsor": "not_stated",
+    "registration_required": "not_stated",
+    "note": "The amount shown is for the pilot stage. Larger grants of up to $1 million and $4 million are for ideas with stronger proof. Ideas still on paper are too early, and individuals cannot apply. The work must take place in a low or middle income country."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Startups & Early-stage ventures",
+    "Social enterprises",
+    "SMEs & Small businesses",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.div.fund/apply",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "vivatech-africatech-prize-2027",
+  "category": "prize",
+  "title": "AfricaTech Prize for African startups",
+  "summary": "A startup competition linked to the VivaTech event in Paris. The six finalists get media coverage, event passes, a stand and help with travel. There is no cash prize.",
+  "funder": {
+    "name": "VivaTech",
+    "website": "https://vivatech.com/"
+  },
+  "official_url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
+  "application_url": "https://contesthub.vivatech.com/apply/africatech-prize",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "No cash: visibility, event passes and travel help"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-10"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Your head office must be in an African country. The company must have started in 2017 or later, have fewer than 100 staff, already sell in Africa and have raised more than $100,000. Travel help is up to €1,500 for each finalist."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Open to all focus areas",
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

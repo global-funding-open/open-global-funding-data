@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "interface-standard-innovation-voucher",
+  "category": "voucher",
+  "title": "Standard Innovation Voucher: Scotland",
+  "summary": "Pays a Scottish university or college to work with your organisation for the first time on a new product, service or process.",
+  "funder": {
+    "name": "Interface",
+    "website": "https://interface-online.org.uk/"
+  },
+  "official_url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
+  "application_url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 1000,
+    "amount_max": 7500,
+    "match_funding_percent": 50
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "GB"
+    ],
+    "note": "Scotland only"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Only for organisations in Scotland. You match the voucher in cash, staff time or materials. The money goes to the university or college, which sends in the form with you. Interface can help you find a partner. The page also gives £5,000 as the top amount in one place, so check."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Social enterprises",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Vouchers & fee waivers"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "wipo-pct-fee-reduction",
+  "category": "voucher",
+  "title": "90% off international patent filing fees",
+  "summary": "Inventors in most African countries pay only a tenth of the main fees when they file an international patent application. In the least developed countries, companies get the discount too.",
+  "funder": {
+    "name": "World Intellectual Property Organization (WIPO)",
+    "website": "https://www.wipo.int/"
+  },
+  "official_url": "https://www.wipo.int/export/sites/www/pct/en/fees/fee_reduction.pdf",
+  "application_url": "https://www.wipo.int/export/sites/www/pct/en/fees/fee_reduction.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "90% off the international filing fee"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "People must be citizens of, and live in, a country on the list. Companies qualify only in the least developed countries. Every applicant on the form must qualify, and at least one must be from a country in the patent treaty. Local office fees still apply."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr",
+      "ar"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Vouchers & fee waivers"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.wipo.int/export/sites/www/pct/en/fees/fee_reduction.pdf",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

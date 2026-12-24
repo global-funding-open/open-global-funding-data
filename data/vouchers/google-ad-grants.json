@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "google-ad-grants",
+  "category": "voucher",
+  "title": "Google Ad Grants for non-profits",
+  "summary": "Free advertising on Google Search for registered charities and non-profits. The credit pays for adverts that bring people to your website.",
+  "funder": {
+    "name": "Google for Nonprofits",
+    "website": "https://www.google.com/nonprofits/"
+  },
+  "official_url": "https://www.google.com/intl/en-GB_us/nonprofits/offerings/google-ad-grants/",
+  "application_url": "https://support.google.com/nonprofits/answer/3367631",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 10000,
+    "note": "a month in advertising credit"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "SD",
+      "SS"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Google's partner checks that you are a registered charity, usually in 2 to 14 business days. Government bodies, hospitals, schools and universities cannot apply, but their charitable arms can. Many countries outside Africa are included."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Community groups & CBOs",
+    "Social enterprises"
+  ],
+  "funding_type": [
+    "Vouchers & fee waivers"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.google.com/intl/en-GB_us/nonprofits/offerings/google-ad-grants/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

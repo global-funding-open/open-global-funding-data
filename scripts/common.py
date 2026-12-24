@@ -5,6 +5,9 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
+# Each category has its own folder below data/.
+FOLDERS = {"grant": "grants", "subsidy": "subsidies", "voucher": "vouchers", "prize": "prizes",
+           "tender": "tenders", "scholarship": "scholarships"}
 TIERS = ("micro", "small", "large")
 SMALL_FROM_USD = 5_000
 LARGE_ABOVE_USD = 25_000
@@ -33,6 +36,11 @@ def allowed_values(field, root=ROOT):
 def load_records(folder):
     """Return {path: record} for every JSON file below a folder."""
     return {p: read_json(p) for p in sorted(Path(folder).rglob("*.json"))}
+
+
+def load_live(root=ROOT):
+    """Every record that is not archived, from all the category folders."""
+    return {path: record for folder in FOLDERS.values() for path, record in load_records(root / "data" / folder).items()}
 
 
 def closing_moment(deadline):

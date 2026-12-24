@@ -8,6 +8,9 @@
       "attribution": "Contains public sector information licensed under the Open Government Licence v3.0."
     }
   ],
+  "credits": [
+    "Tender notices: World Bank Procurement Notices, The World Bank, licensed under CC BY 4.0. Summarised by us."
+  ],
   "blocked_domains": [
     "fundsforngos.org",
     "developmentaid.org",
@@ -16,6 +19,11 @@
     "instrumentl.com",
     "terravivagrants.org",
     "ungm.org",
-    "procurement-notices.undp.org"
+    "procurement-notices.undp.org",
+    "opportunitiesforafricans.com",
+    "msmeafricaonline.com",
+    "scholarshipsads.com",
+    "usechombo.com",
+    "ngofundraising.africa"
   ]
 }

@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "beit-trust-scholarship-2027",
+  "category": "scholarship",
+  "title": "Beit Trust master's scholarships",
+  "summary": "Full scholarships for people from Zambia, Zimbabwe or Malawi to study for a master's degree at chosen universities in the UK or South Africa.",
+  "funder": {
+    "name": "The Beit Trust",
+    "website": "https://beittrust.org.uk/"
+  },
+  "official_url": "https://beittrust.org.uk/beit-trust-scholarships/",
+  "application_url": "https://beittrust.org.uk/beit-trust-scholarships/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Tuition, living costs, flights and visa"
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-12-01",
+    "closes_on": "2027-02-12"
+  },
+  "geography": {
+    "countries": [
+      "ZM",
+      "ZW",
+      "MW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be a citizen or permanent resident of one of the three countries and plan to return. For the UK, get a university offer before you apply. Three years of work experience helps. No MBAs, and people who already have a postgraduate degree are rarely considered."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Master's degree"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://beittrust.org.uk/beit-trust-scholarships/",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

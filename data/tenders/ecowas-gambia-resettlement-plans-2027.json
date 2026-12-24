@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.2",
+  "id": "ecowas-gambia-resettlement-plans-2027",
+  "category": "tender",
+  "title": "Resettlement plans for power projects: The Gambia",
+  "summary": "The West African regional body ECOWAS is looking for a firm to write two plans that protect people who have to move because of new power lines.",
+  "funder": {
+    "name": "ECOWAS Commission",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-22",
+    "closes_at": "16:00",
+    "timezone": "UTC"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "GM"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For firms with at least 15 years in environmental and social studies and three similar jobs in the last 10 years. Firms can join together. Send your expression of interest by email.",
+    "min_years_operating": 15
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

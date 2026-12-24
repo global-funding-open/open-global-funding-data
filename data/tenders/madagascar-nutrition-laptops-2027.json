@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "madagascar-nutrition-laptops-2027",
+  "category": "tender",
+  "title": "184 laptops for nutrition staff: Madagascar",
+  "summary": "The national nutrition office wants to buy 184 laptop computers for its community programme.",
+  "funder": {
+    "name": "National Community Nutrition Programme (UPNNC), Madagascar",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487124",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487124",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-27",
+    "closes_at": "10:00",
+    "timezone": "Indian/Antananarivo"
+  },
+  "geography": {
+    "countries": [
+      "MG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Hand in a paper bid in Antananarivo. Online bids are not accepted. You need a bid guarantee of 16 million ariary. An 8% tax is taken off each invoice, so include it in your price. The documents are free, by email."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Health & wellbeing"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487124",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

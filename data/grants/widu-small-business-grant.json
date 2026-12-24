@@ -1,0 +1,74 @@
+{
+  "schema_version": "2.1",
+  "id": "widu-small-business-grant",
+  "category": "grant",
+  "title": "WIDU small business grant",
+  "summary": "Money and free coaching to start or grow a small business. A relative or friend in Europe puts in part of the cost, you put in part, and WIDU matches the total.",
+  "funder": {
+    "name": "WIDU.africa (run by GIZ)",
+    "website": "https://widu.africa/"
+  },
+  "official_url": "https://widu.africa/original-widu-grant",
+  "application_url": "https://widu.africa/original-widu-grant",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_max": 3000,
+    "match_funding_percent": 50
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "no closing date given"
+  },
+  "geography": {
+    "countries": [
+      "CM",
+      "CI",
+      "ET",
+      "GH",
+      "KE",
+      "ML",
+      "SN",
+      "TG",
+      "GM",
+      "TN"
+    ]
+  },
+  "eligibility": {
+    "fiscal_sponsor": "not_stated",
+    "registration_required": "not_stated",
+    "note": "You need a partner who lives in, or is a citizen of, an EU country, Switzerland or Norway. Each of you can put in up to €1,500. Both must be 18 or over, and the business can have up to 20 staff. The amount shown is for a first grant."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Seed & micro-grants",
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://widu.africa/original-widu-grant",
+    "first_listed_on": "2026-12-22",
+    "last_verified_on": "2026-12-22"
+  }
+}

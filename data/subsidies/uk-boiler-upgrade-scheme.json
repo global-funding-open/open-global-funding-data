@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.2",
+  "id": "uk-boiler-upgrade-scheme",
+  "category": "subsidy",
+  "title": "Boiler Upgrade Scheme: England and Wales",
+  "summary": "Money off a heat pump or biomass boiler when you replace oil, gas, LPG or electric heating in a home or a building used for your business.",
+  "funder": {
+    "name": "UK Government (GOV.UK)",
+    "website": "https://www.gov.uk/"
+  },
+  "official_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+  "application_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 2500,
+    "amount_max": 7500,
+    "note": "off the cost"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "GB"
+    ],
+    "note": "England and Wales only"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Ask an MCS-certified installer for a quote. The installer applies for you. You must own the property. Most new buildings and social housing do not qualify. The system must be installed within 120 days of the application. Until March 2027, some homes on oil or LPG can get £1,500 more."
+  },
+  "application": {
+    "method": "other",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Registered NGOs & Non-profits",
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+    "source_licence": "OGL-UK-3.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.2",
+  "id": "chad-farmer-organisations-support-2027",
+  "category": "tender",
+  "title": "Support for farmers' organisations: Chad",
+  "summary": "The agriculture ministry is looking for a firm or NGO to help farmers' organisations get better organised over three years.",
+  "funder": {
+    "name": "Ministry of Agricultural Production, Chad (ProAGRI project)",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487980",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487980",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-08",
+    "closes_at": "15:00",
+    "timezone": "Africa/Ndjamena"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ],
+    "countries": [
+      "TD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "National and international NGOs and consulting firms can apply. Individuals cannot. This is the first step: you send a letter of interest that shows your experience, by email or on paper."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487980",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  }
+}
