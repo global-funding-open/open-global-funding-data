@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "african-stars-training-fellowship-2027",
+  "category": "scholarship",
+  "title": "African STARS training in genomics and vaccines",
+  "summary": "Four to six months of hands-on training in genomics, diagnostics or vaccine making, in South Africa or Senegal. It pays for travel, housing, visa support and a monthly stipend.",
+  "funder": {
+    "name": "African STARS Fellowship",
+    "website": "https://www.starsfellows.africa/"
+  },
+  "official_url": "https://www.starsfellows.africa/applyattypp/",
+  "application_url": "https://www.starsfellows.africa/applyattypp/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Travel, housing and a monthly stipend"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-15",
+    "closes_at": "23:59",
+    "timezone": "Africa/Johannesburg"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be 35 or younger, born or living in Africa, with a master's degree by July 2027 and three years of research, innovation or industry work. You need a recommendation letter and a video of up to two minutes. The South Africa training is in English only."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Vocational & short courses"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.starsfellows.africa/applyattypp/",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

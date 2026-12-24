@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "afox-oxford-mba-scholarship-2027",
+  "category": "scholarship",
+  "title": "AfOx scholarship for an MBA at Oxford",
+  "summary": "Pays all course fees and living costs for a one-year MBA at the University of Oxford, with leadership training and support. Up to three people are chosen.",
+  "funder": {
+    "name": "Saïd Business School, University of Oxford",
+    "website": "https://www.sbs.ox.ac.uk/"
+  },
+  "official_url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+  "application_url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 21805,
+    "note": "for living costs, plus all course fees"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-06"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be an African citizen who normally lives in Africa and does not have a master's degree yet. There is no separate form: send your MBA application by the deadline and you are considered. The page gives no closing time, so apply early."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "education_level": [
+    "Master's degree"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}
