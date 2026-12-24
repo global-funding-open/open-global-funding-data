@@ -1,6 +1,14 @@
 {
-  "checked_on": "2026-12-23",
+  "checked_on": "2026-12-24",
   "links": [
+    {
+      "url": "https://bayerfoundation-grants.impactintel.com/",
+      "grants": [
+        "bayer-women-entrepreneurs-award-2027"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
     {
       "url": "https://rflgd.org/africa-grant-portfolio",
       "grants": [
@@ -10,9 +18,65 @@
       "http_status": 404
     },
     {
+      "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+      "grants": [
+        "stipendium-hungaricum-2027"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://apply.ruffordsmallgrants.org/",
+      "grants": [
+        "rufford-first-small-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://apply.ruffordsmallgrants.org/help/criteria",
+      "grants": [
+        "rufford-first-small-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://apply.stipendiumhungaricum.hu/",
+      "grants": [
+        "stipendium-hungaricum-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://bayerfoundation-wea.com/",
+      "grants": [
+        "bayer-women-entrepreneurs-award-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://beittrust.org.uk/beit-trust-grants/",
       "grants": [
         "beit-trust-grant-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://beittrust.org.uk/beit-trust-scholarships/",
+      "grants": [
+        "beit-trust-scholarship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
+      "grants": [
+        "vivatech-africatech-prize-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -26,12 +90,28 @@
       "http_status": 307
     },
     {
+      "url": "https://contesthub.vivatech.com/apply/africatech-prize",
+      "grants": [
+        "vivatech-africatech-prize-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://dakar.diplo.de/sn-fr/deutschland-und-senegal/weitere-themen/wz-fr-klp-1990908",
       "grants": [
         "german-embassy-senegal-microprojects"
       ],
       "result": "could_not_check",
       "http_status": 400
+    },
+    {
+      "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
+      "grants": [
+        "erasmus-mundus-joint-masters"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://fundinnovation.dev/en/launch-project",
@@ -42,12 +122,52 @@
       "http_status": 200
     },
     {
+      "url": "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards",
+      "grants": [
+        "gijn-global-shining-light-award-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://gycaf.org/grant-focus/grant-guidelines/",
       "grants": [
         "gycaf-youth-climate-microgrant-2026"
       ],
       "result": "could_not_check",
       "http_status": null
+    },
+    {
+      "url": "https://iap.wipo.int/iap/",
+      "grants": [
+        "wipo-inventor-assistance-program"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ideawild.org/application-guidelines/",
+      "grants": [
+        "idea-wild-equipment-grant"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://ideawild.org/application/",
+      "grants": [
+        "idea-wild-equipment-grant"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
+      "grants": [
+        "interface-standard-innovation-voucher"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://lilongwe.diplo.de/mw-en/germany-and-malawi/weitere-themen/2699854-2699854",
@@ -58,6 +178,103 @@
       "http_status": 400
     },
     {
+      "url": "https://oisportal.thedtic.gov.za/",
+      "grants": [
+        "sa-agro-processing-support-scheme",
+        "sa-emia-export-marketing"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486380",
+      "grants": [
+        "nigeria-irrigation-water-users-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487066",
+      "grants": [
+        "lesotho-cybersecurity-equipment-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487092",
+      "grants": [
+        "ecowas-gambia-resettlement-plans-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487120",
+      "grants": [
+        "madagascar-health-centres-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487124",
+      "grants": [
+        "madagascar-nutrition-laptops-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487193",
+      "grants": [
+        "ecowas-togo-environment-studies-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487375",
+      "grants": [
+        "eswatini-education-desktop-computers-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487387",
+      "grants": [
+        "eswatini-education-touchscreens-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487725",
+      "grants": [
+        "ethiopia-revenues-computers-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487922",
+      "grants": [
+        "eswatini-education-maths-materials-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487980",
+      "grants": [
+        "chad-farmer-organisations-support-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://rflgd.org/waff-fund/",
       "grants": [
         "rfld-waff-urgent-action"
@@ -66,9 +283,65 @@
       "http_status": 200
     },
     {
+      "url": "https://rswr.org/womens-groups/further-criteria-and-application-forms/",
+      "grants": [
+        "rswr-kenya-womens-groups-2026"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://support.google.com/nonprofits/answer/3367631",
+      "grants": [
+        "google-ad-grants"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://thepollinationproject.org/apply/",
       "grants": [
         "pollination-project-seed-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://unu.edu/ias/postdoctoral-fellowship-programme",
+      "grants": [
+        "jsps-unu-postdoctoral-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://widu.africa/original-widu-grant",
+      "grants": [
+        "widu-small-business-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.adeanet.org/en/call-applications/call-applications-4th-rebecca-rhodes-african-inclusive-literacy-research-prize",
+      "grants": [
+        "adea-rhodes-literacy-prize-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.angola.emb-japan.go.jp/itpr_pt/apc.html",
+      "grants": [
+        "japan-embassy-angola-apc-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.apprenticeships.gov.uk/employers/funding-an-apprenticeship-non-levy",
+      "grants": [
+        "uk-apprenticeship-training-funding"
       ],
       "result": "ok",
       "http_status": 200
@@ -122,6 +395,62 @@
       "http_status": 403
     },
     {
+      "url": "https://www.caineprize.com/submissions",
+      "grants": [
+        "caine-prize-african-writing-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cassavatechnologies.com/africa-aipreneur-competition/",
+      "grants": [
+        "africa-aipreneur-prize-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
+      "grants": [
+        "japan-embassy-cameroon-ggp-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.developpp.de/en/application/ventures/",
+      "grants": [
+        "developpp-ventures-2026-q4"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.div.fund/apply",
+      "grants": [
+        "div-fund-pilot-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
+      "grants": [
+        "erasmus-mundus-joint-masters"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enterprise-ireland.com/en/supports/innovation-voucher",
+      "grants": [
+        "enterprise-ireland-innovation-voucher"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.frontlinedefenders.org/en/programme/protection-grants",
       "grants": [
         "front-line-defenders-protection-grant"
@@ -138,12 +467,76 @@
       "http_status": 200
     },
     {
+      "url": "https://www.google.com/intl/en-GB_us/nonprofits/offerings/google-ad-grants/",
+      "grants": [
+        "google-ad-grants"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gov.uk/apply-boiler-upgrade-scheme",
+      "grants": [
+        "uk-boiler-upgrade-scheme"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gov.uk/claim-employment-allowance",
+      "grants": [
+        "uk-employment-allowance"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gov.uk/employing-an-apprentice/get-funding",
+      "grants": [
+        "uk-apprenticeship-training-funding"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.grantinterface.com/Home/Logon?urlkey=hfg",
+      "grants": [
+        "hfg-african-fellows-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.hfg.org/african-fellows/",
+      "grants": [
+        "hfg-african-fellows-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
       "grants": [
         "japan-embassy-kenya-ggp-2027"
       ],
       "result": "could_not_check",
       "http_status": 403
+    },
+    {
+      "url": "https://www.lms.ac.uk/grants/marm",
+      "grants": [
+        "lms-marm-partnership-grant-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.lms.ac.uk/grants/mathematics-in-africa",
+      "grants": [
+        "lms-mathematics-in-africa-2027-01"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.mamacash.org/funds/resilience-fund/",
@@ -154,9 +547,89 @@
       "http_status": 200
     },
     {
+      "url": "https://www.mz.emb-japan.go.jp/itprtop_pt/00_000280.html",
+      "grants": [
+        "japan-embassy-mozambique-apc-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.na.emb-japan.go.jp/itpr_ja/11_000001_00658.html",
+      "grants": [
+        "japan-embassy-namibia-ggp"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.rdc.emb-japan.go.jp/files/100855807.pdf",
+      "grants": [
+        "japan-embassy-drc-congo-apl-2027-01"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.rdc.emb-japan.go.jp/itprtop_fr/index.html",
+      "grants": [
+        "japan-embassy-drc-congo-apl-2027-01"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://www.reecefoundation.charity/get-involved/apply",
       "grants": [
         "reece-foundation-water-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.rw.emb-japan.go.jp/itpr_en/00_000024.html",
+      "grants": [
+        "japan-embassy-rwanda-ggp"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.sadc.int/node/6732",
+      "grants": [
+        "sadc-media-awards-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/agro-processing-support-scheme/",
+      "grants": [
+        "sa-agro-processing-support-scheme"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/export-marketing-and-investment-assistance/",
+      "grants": [
+        "sa-emia-export-marketing"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/support-programme-for-industrial-innovation-spii/",
+      "grants": [
+        "sa-spii-product-process-development"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.theearthprize.org/competition",
+      "grants": [
+        "earth-prize-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -170,6 +643,30 @@
       "http_status": 200
     },
     {
+      "url": "https://www.turkiyeburslari.gov.tr/calendar",
+      "grants": [
+        "turkiye-scholarships-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.turkiyeburslari.gov.tr/sayfa/how-to-apply-for-turkiye-scholarships-for-international-students-96",
+      "grants": [
+        "turkiye-scholarships-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.tz.emb-japan.go.jp/e_bilateral/kusanone_en.htm",
+      "grants": [
+        "japan-embassy-tanzania-ggp"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
       "grants": [
         "japan-embassy-uganda-ggp-2027"
@@ -181,6 +678,30 @@
       "url": "https://www.unicefventurefund.org/apply-funding",
       "grants": [
         "unicef-venture-fund-startup-funding"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.vliruos.be/get-funded/bachelor-applied-computer-science",
+      "grants": [
+        "vlir-uos-applied-computer-science-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.wipo.int/en/web/inventor-assistance-program/beneficiaries",
+      "grants": [
+        "wipo-inventor-assistance-program"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.wipo.int/export/sites/www/pct/en/fees/fee_reduction.pdf",
+      "grants": [
+        "wipo-pct-fee-reduction"
       ],
       "result": "ok",
       "http_status": 200
