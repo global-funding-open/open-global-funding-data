@@ -8,7 +8,7 @@
     "name": "Tempus Public Foundation (Hungary)",
     "website": "https://stipendiumhungaricum.hu/"
   },
-  "official_url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+  "official_url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
   "application_url": "https://apply.stipendiumhungaricum.hu/",
   "access": "open_call",
   "funding": {
@@ -19,7 +19,7 @@
   },
   "deadline": {
     "type": "fixed",
-    "closes_on": "2027-01-15",
+    "closes_on": "2027-02-01",
     "closes_at": "14:00",
     "timezone": "Europe/Budapest"
   },
@@ -90,8 +90,8 @@
   "eligibility_tags": [],
   "provenance": {
     "source_type": "primary_funder",
-    "source_url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+    "source_url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
     "first_listed_on": "2026-12-23",
-    "last_verified_on": "2026-12-23"
+    "last_verified_on": "2026-12-24"
   }
 }
