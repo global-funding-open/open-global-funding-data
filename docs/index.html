@@ -21,23 +21,15 @@ __PANEL__
 <section class="wrap" aria-labelledby="alerts-heading"><div class="alerts">
 <div>
 <h2 id="alerts-heading" tabindex="-1">Get weekly funding alerts</h2>
-<p>New verified funding sent to your inbox every week. Free, no spam.</p>
+<p>New verified funding for Africa, sent to your inbox every week. Free, no spam.</p>
 </div>
 <form id="alerts" method="post" target="brevo_hidden_target" action="__BREVO_FORM_URL__">
 <fieldset>
 <legend>Funding types you want</legend>
 __CHOICES__
 </fieldset>
-<fieldset>
-<legend>Regions (leave empty for all)</legend>
-<label><input type="checkbox" data-region value="Africa"> Africa</label>
-<label><input type="checkbox" data-region value="Asia"> Asia</label>
-<label><input type="checkbox" data-region value="UK &amp; Europe"> UK &amp; Europe</label>
-<label><input type="checkbox" data-region value="America"> America</label>
-<label><input type="checkbox" data-region value="Global"> Global</label>
-</fieldset>
 <input type="hidden" name="INTERESTS[]" id="interests" value='["Grants"]'>
-<input type="hidden" name="REGION[]" id="regions" value='["Global"]'>
+<input type="hidden" name="REGION[]" value='["Africa"]'>
 <input type="text" name="email_address_check" value="" hidden tabindex="-1" autocomplete="off">
 <input type="hidden" name="locale" value="en">
 <div class="row"><input type="email" name="EMAIL" id="email" aria-label="Email address" placeholder="Email address" required autocomplete="email"><button class="primary">Get alerts</button></div>
@@ -366,7 +358,7 @@ async function load(){
 
 // The sign-up form posts to Brevo inside a hidden frame, so nobody leaves the page.
 function alerts(){
-  const form=$("alerts"),status=$("alertstatus"),boxes=[...form.querySelectorAll("[type=checkbox]:not([data-region])")],regions=[...form.querySelectorAll("[data-region]")];
+  const form=$("alerts"),status=$("alertstatus"),boxes=[...form.querySelectorAll("[type=checkbox]")];
   let waiting,touched=false;
   form.onchange=e=>{if(boxes.includes(e.target))touched=true};
   // Opening a tab ticks that funding type only, unless the visitor has already chosen.
@@ -374,9 +366,8 @@ function alerts(){
   const say=(text,cls)=>{clearTimeout(waiting);waiting=0;status.textContent=text;status.className=cls};
   form.onsubmit=e=>{
     if(!navigator.onLine){e.preventDefault();return say("You seem to be offline. Please try again when you are connected.","soon")}
-    const ticked=(list,none)=>{const on=list.filter(b=>b.checked).map(b=>b.value);return JSON.stringify(on.length?on:[none])};
-    $("interests").value=ticked(boxes,"Grants");
-    $("regions").value=ticked(regions,"Global");
+    const on=boxes.filter(b=>b.checked).map(b=>b.value);
+    $("interests").value=JSON.stringify(on.length?on:["Grants"]);
     say("Sending…","");
     waiting=setTimeout(()=>say("This is taking too long. Please check your connection and try again.","soon"),30000)};
   // Brevo does not let this page read its answer, so the message must not promise that it worked.
