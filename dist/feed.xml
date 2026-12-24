@@ -4,7 +4,7 @@
     <title>Open Global Funding Data</title>
     <link>https://funding.sowco.co.uk/</link>
     <description>Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 12:44:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 15:39:12 +0000</lastBuildDate>
     <item>
       <title>Yale Young African Scholars summer programme (Yale University)</title>
       <link>https://funding.sowco.co.uk/#yale-young-african-scholars-2027</link>
@@ -14,12 +14,60 @@
       <guid isPermaLink="false">yale-young-african-scholars-2027</guid>
     </item>
     <item>
+      <title>Rapid response grants for women's rights in Africa (Urgent Action Fund-Africa)</title>
+      <link>https://funding.sowco.co.uk/#uaf-africa-rapid-response</link>
+      <description>Fast support for people and groups defending women's and girls' rights when something unexpected happens, plus grants for advocacy and for staying safe.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">uaf-africa-rapid-response</guid>
+    </item>
+    <item>
+      <title>Swiss small projects grant: Cameroon (Embassy of Switzerland in Cameroon)</title>
+      <link>https://funding.sowco.co.uk/#swiss-embassy-cameroon-small-projects-2027</link>
+      <description>Support for local projects in Cameroon on job training, bringing young people and women into work, or building the skills of local groups. Projects must finish by 30 September 2027.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">swiss-embassy-cameroon-small-projects-2027</guid>
+    </item>
+    <item>
+      <title>Community development grant for macadamia areas (Macadamias South Africa (SAMAC))</title>
+      <link>https://funding.sowco.co.uk/#samac-community-development-2027</link>
+      <description>Funding for community projects in parts of South Africa where macadamia farmers and farm workers live. Any of the nine provinces can apply.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">samac-community-development-2027</guid>
+    </item>
+    <item>
+      <title>Dutch culture grant: South Africa 2027 (Embassy of the Netherlands in South Africa)</title>
+      <link>https://funding.sowco.co.uk/#netherlands-embassy-south-africa-culture-2027</link>
+      <description>Part-funding for arts, film, archive and heritage projects that South African and Dutch partners do together between March 2027 and February 2028.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">netherlands-embassy-south-africa-culture-2027</guid>
+    </item>
+    <item>
+      <title>Democracy and human rights grant (National Endowment for Democracy (NED))</title>
+      <link>https://funding.sowco.co.uk/#ned-democracy-grant-2027-01</link>
+      <description>Grants for civic groups, associations and independent media working on democracy, human rights and accountable government.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">ned-democracy-grant-2027-01</guid>
+    </item>
+    <item>
       <title>Postdoctoral fellowship in Japan (JSPS and United Nations University)</title>
       <link>https://funding.sowco.co.uk/#jsps-unu-postdoctoral-fellowship-2027</link>
       <description>Two years of paid research in Japan for people who recently finished a doctorate. It also covers flights, travel insurance and a settling-in payment.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>scholarship</category>
       <guid isPermaLink="false">jsps-unu-postdoctoral-fellowship-2027</guid>
+    </item>
+    <item>
+      <title>Research grants on African universities 2027 (CODESRIA)</title>
+      <link>https://funding.sowco.co.uk/#codesria-university-ecosystems-2027</link>
+      <description>Grants for researchers studying how African universities work and change. Support lasts 15 months, for one person or a team of three to five.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">codesria-university-ecosystems-2027</guid>
     </item>
     <item>
       <title>Caine Prize for a published African short story (The Caine Prize for African Writing)</title>
@@ -356,54 +404,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>prize</category>
       <guid isPermaLink="false">earth-prize-2027</guid>
-    </item>
-    <item>
-      <title>DIV Fund pilot grant (DIV Fund)</title>
-      <link>https://funding.sowco.co.uk/#div-fund-pilot-grant</link>
-      <description>Grants to test, prove or expand a low-cost solution to a problem faced by people in poorer countries. Any sector can apply.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>grant</category>
-      <guid isPermaLink="false">div-fund-pilot-grant</guid>
-    </item>
-    <item>
-      <title>develoPPP Ventures growth grant (develoPPP (German development ministry programme))</title>
-      <link>https://funding.sowco.co.uk/#developpp-ventures-2026-q4</link>
-      <description>Growth money for young companies with first sales and a business idea that is new to their country and good for its development.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>grant</category>
-      <guid isPermaLink="false">developpp-ventures-2026-q4</guid>
-    </item>
-    <item>
-      <title>Support for farmers' organisations: Chad (Ministry of Agricultural Production, Chad (ProAGRI project))</title>
-      <link>https://funding.sowco.co.uk/#chad-farmer-organisations-support-2027</link>
-      <description>The agriculture ministry is looking for a firm or NGO to help farmers' organisations get better organised over three years.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tender</category>
-      <guid isPermaLink="false">chad-farmer-organisations-support-2027</guid>
-    </item>
-    <item>
-      <title>Beit Trust master's scholarships (The Beit Trust)</title>
-      <link>https://funding.sowco.co.uk/#beit-trust-scholarship-2027</link>
-      <description>Full scholarships for people from Zambia, Zimbabwe or Malawi to study for a master's degree at chosen universities in the UK or South Africa.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>scholarship</category>
-      <guid isPermaLink="false">beit-trust-scholarship-2027</guid>
-    </item>
-    <item>
-      <title>Bayer Foundation Women Entrepreneurs Award (Bayer Foundation)</title>
-      <link>https://funding.sowco.co.uk/#bayer-women-entrepreneurs-award-2027</link>
-      <description>For women who lead young companies working on health or food security. Fifteen winners, five in each region, get prize money that does not have to be repaid.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>prize</category>
-      <guid isPermaLink="false">bayer-women-entrepreneurs-award-2027</guid>
-    </item>
-    <item>
-      <title>Rebecca Rhodes African Inclusive Literacy Research Prize (Association for the Development of Education in Africa (ADEA))</title>
-      <link>https://funding.sowco.co.uk/#adea-rhodes-literacy-prize-2027</link>
-      <description>A research award for African citizens studying how children and young people with disabilities learn to read and write. New and ongoing projects can enter.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>prize</category>
-      <guid isPermaLink="false">adea-rhodes-literacy-prize-2027</guid>
     </item>
   </channel>
 </rss>
