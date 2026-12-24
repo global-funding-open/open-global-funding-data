@@ -9,7 +9,7 @@
     "website": "https://bayerfoundation-wea.com/"
   },
   "official_url": "https://bayerfoundation-wea.com/",
-  "application_url": "https://bayerfoundation-grants.impactintel.com/",
+  "application_url": "https://bayerfoundation-wea.com/",
   "access": "open_call",
   "funding": {
     "amount_status": "stated",
@@ -61,6 +61,6 @@
     "source_type": "primary_funder",
     "source_url": "https://bayerfoundation-wea.com/",
     "first_listed_on": "2026-12-23",
-    "last_verified_on": "2026-12-23"
+    "last_verified_on": "2026-12-24"
   }
 }
