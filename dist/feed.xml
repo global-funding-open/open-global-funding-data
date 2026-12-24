@@ -4,7 +4,15 @@
     <title>Open Global Funding Data</title>
     <link>https://funding.sowco.co.uk/</link>
     <description>Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 11:47:38 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:55:33 +0000</lastBuildDate>
+    <item>
+      <title>Yale Young African Scholars summer programme (Yale University)</title>
+      <link>https://funding.sowco.co.uk/#yale-young-african-scholars-2027</link>
+      <description>Free summer programmes that help secondary school students get ready for university: six days online, or nine days living on a campus in Rwanda with meals and housing paid.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">yale-young-african-scholars-2027</guid>
+    </item>
     <item>
       <title>Postdoctoral fellowship in Japan (JSPS and United Nations University)</title>
       <link>https://funding.sowco.co.uk/#jsps-unu-postdoctoral-fellowship-2027</link>
@@ -22,12 +30,28 @@
       <guid isPermaLink="false">caine-prize-african-writing-2027</guid>
     </item>
     <item>
+      <title>African STARS training in genomics and vaccines (African STARS Fellowship)</title>
+      <link>https://funding.sowco.co.uk/#african-stars-training-fellowship-2027</link>
+      <description>Four to six months of hands-on training in genomics, diagnostics or vaccine making, in South Africa or Senegal. It pays for travel, housing, visa support and a monthly stipend.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">african-stars-training-fellowship-2027</guid>
+    </item>
+    <item>
       <title>Africa AiPreneur Prize for AI companies (Cassava Technologies and AISCA Foundation)</title>
       <link>https://funding.sowco.co.uk/#africa-aipreneur-prize-2027</link>
       <description>For African companies whose product is built around artificial intelligence. The top prize is $200,000, second place gets $50,000 and eight finalists get $10,000 each, all with computing credits.</description>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>prize</category>
       <guid isPermaLink="false">africa-aipreneur-prize-2027</guid>
+    </item>
+    <item>
+      <title>AfOx scholarship for an MBA at Oxford (Saïd Business School, University of Oxford)</title>
+      <link>https://funding.sowco.co.uk/#afox-oxford-mba-scholarship-2027</link>
+      <description>Pays all course fees and living costs for a one-year MBA at the University of Oxford, with leadership training and support. Up to three people are chosen.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">afox-oxford-mba-scholarship-2027</guid>
     </item>
     <item>
       <title>90% off international patent filing fees (World Intellectual Property Organization (WIPO))</title>
@@ -380,30 +404,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>prize</category>
       <guid isPermaLink="false">adea-rhodes-literacy-prize-2027</guid>
-    </item>
-    <item>
-      <title>WIDU small business grant (WIDU.africa (run by GIZ))</title>
-      <link>https://funding.sowco.co.uk/#widu-small-business-grant</link>
-      <description>Money and free coaching to start or grow a small business. A relative or friend in Europe puts in part of the cost, you put in part, and WIDU matches the total.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>grant</category>
-      <guid isPermaLink="false">widu-small-business-grant</guid>
-    </item>
-    <item>
-      <title>UNICEF Venture Fund startup funding (UNICEF Venture Fund)</title>
-      <link>https://funding.sowco.co.uk/#unicef-venture-fund-startup-funding</link>
-      <description>Equity-free funding and a year of mentoring for young technology companies whose open source product could help vulnerable children.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>grant</category>
-      <guid isPermaLink="false">unicef-venture-fund-startup-funding</guid>
-    </item>
-    <item>
-      <title>Tony Elumelu Entrepreneurship Programme 2027 (Tony Elumelu Foundation)</title>
-      <link>https://funding.sowco.co.uk/#tony-elumelu-entrepreneurship-programme-2027</link>
-      <description>Seed money, training and a mentor for Africans with a business idea or a young business. The money does not have to be paid back.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>grant</category>
-      <guid isPermaLink="false">tony-elumelu-entrepreneurship-programme-2027</guid>
     </item>
   </channel>
 </rss>
