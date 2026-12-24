@@ -4,7 +4,7 @@
     <title>Open Global Funding Data</title>
     <link>https://funding.sowco.co.uk/</link>
     <description>Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 16:59:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:01:59 +0000</lastBuildDate>
     <item>
       <title>Yale Young African Scholars summer programme (Yale University)</title>
       <link>https://funding.sowco.co.uk/#yale-young-african-scholars-2027</link>
@@ -60,6 +60,14 @@
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
       <category>scholarship</category>
       <guid isPermaLink="false">jsps-unu-postdoctoral-fellowship-2027</guid>
+    </item>
+    <item>
+      <title>Free training week for journalists in Southern Africa (South African National Editors' Forum (SANEF) and partners)</title>
+      <link>https://funding.sowco.co.uk/#create-journalist-training-2027</link>
+      <description>A week of training in Johannesburg, 29 March to 2 April 2027, that helps journalists stay safe and keep working under pressure. Travel, a place to stay and meals are paid.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">create-journalist-training-2027</guid>
     </item>
     <item>
       <title>Research grants on African universities 2027 (CODESRIA)</title>
@@ -396,14 +404,6 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>tender</category>
       <guid isPermaLink="false">ecowas-togo-environment-studies-2027</guid>
-    </item>
-    <item>
-      <title>Resettlement plans for power projects: The Gambia (ECOWAS Commission)</title>
-      <link>https://funding.sowco.co.uk/#ecowas-gambia-resettlement-plans-2027</link>
-      <description>The West African regional body ECOWAS is looking for a firm to write two plans that protect people who have to move because of new power lines.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>tender</category>
-      <guid isPermaLink="false">ecowas-gambia-resettlement-plans-2027</guid>
     </item>
   </channel>
 </rss>
