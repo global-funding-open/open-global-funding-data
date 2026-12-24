@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "codesria-university-ecosystems-2027",
+  "category": "grant",
+  "title": "Research grants on African universities 2027",
+  "summary": "Grants for researchers studying how African universities work and change. Support lasts 15 months, for one person or a team of three to five.",
+  "funder": {
+    "name": "CODESRIA",
+    "website": "https://codesria.org/"
+  },
+  "official_url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+  "application_url": "https://apply.codesria.org/grants-subventions/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 5000,
+    "amount_max": 15000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-16"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must belong to a recognised higher education or research institution in Africa and send a letter from it. Teams from several countries are encouraged."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers",
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

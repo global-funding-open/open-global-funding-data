@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "swiss-embassy-cameroon-small-projects-2027",
+  "category": "grant",
+  "title": "Swiss small projects grant: Cameroon",
+  "summary": "Support for local projects in Cameroon on job training, bringing young people and women into work, or building the skills of local groups. Projects must finish by 30 September 2027.",
+  "funder": {
+    "name": "Embassy of Switzerland in Cameroon",
+    "website": "https://www.schweiz-kamerun.eda.admin.ch/en"
+  },
+  "official_url": "https://www.schweiz-kamerun.eda.admin.ch/en/small-projects",
+  "application_url": "https://www.schweiz-kamerun.eda.admin.ch/en/small-projects",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15"
+  },
+  "geography": {
+    "countries": [
+      "CM"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Local non-governmental organisations only, one project each a year. You must bring part of the money. Day-to-day running costs, religious or commercial projects and foreign travel are not covered. Groups not funded before get priority."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion",
+    "Gender & women's rights"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants",
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.schweiz-kamerun.eda.admin.ch/en/small-projects",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

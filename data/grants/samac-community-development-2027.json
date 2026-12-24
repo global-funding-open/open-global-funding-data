@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "samac-community-development-2027",
+  "category": "grant",
+  "title": "Community development grant for macadamia areas",
+  "summary": "Funding for community projects in parts of South Africa where macadamia farmers and farm workers live. Any of the nine provinces can apply.",
+  "funder": {
+    "name": "Macadamias South Africa (SAMAC)",
+    "website": "https://samac.org.za/"
+  },
+  "official_url": "https://samac.org.za/socio-economic-development-applications/",
+  "application_url": "https://samac.org.za/socio-economic-development-applications/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-11-01",
+    "closes_on": "2027-01-22"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The group that benefits must support the application. Send the signed form with photos, quotes, letters of support and a bank letter, and also fill in the form on the page."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Community & civic development",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://samac.org.za/socio-economic-development-applications/",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

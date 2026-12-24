@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "ned-democracy-grant-2027-01",
+  "category": "grant",
+  "title": "Democracy and human rights grant",
+  "summary": "Grants for civic groups, associations and independent media working on democracy, human rights and accountable government.",
+  "funder": {
+    "name": "National Endowment for Democracy (NED)",
+    "website": "https://www.ned.org/"
+  },
+  "official_url": "https://www.ned.org/apply-for-grant/en/",
+  "application_url": "https://www.ned.org/apply-for-grant/en/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-27",
+    "note": "next deadline 28 May 2027"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "not_stated",
+    "note": "Unregistered groups must explain why they are not registered. Individuals, government bodies and public universities cannot apply. Projects in established democracies are not funded. Also open outside Africa. NED warns that fraudsters use its name."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr",
+      "pt",
+      "ar"
+    ]
+  },
+  "focus_area": [
+    "Human rights & justice",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "No registration needed"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ned.org/apply-for-grant/en/",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

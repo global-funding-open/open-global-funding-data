@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "netherlands-embassy-south-africa-culture-2027",
+  "category": "grant",
+  "title": "Dutch culture grant: South Africa 2027",
+  "summary": "Part-funding for arts, film, archive and heritage projects that South African and Dutch partners do together between March 2027 and February 2028.",
+  "funder": {
+    "name": "Embassy of the Netherlands in South Africa",
+    "website": "https://www.netherlandsandyou.nl/web/south-africa"
+  },
+  "official_url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+  "application_url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 2000,
+    "match_funding_percent": 50,
+    "note": "to 12,000 for most projects"
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-12-05",
+    "closes_on": "2027-01-20"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Professional organisations only, with a Dutch and a South African partner. It pays half the cost at most. Amateur arts, overheads and equipment are not covered. The culture desk is closed until 6 January and takes questions until 14 January."
+  },
+  "application": {
+    "method": "other",
+    "languages": []
+  },
+  "focus_area": [
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Social enterprises",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Project & activity grants",
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}

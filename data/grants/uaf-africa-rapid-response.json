@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "uaf-africa-rapid-response",
+  "category": "grant",
+  "title": "Rapid response grants for women's rights in Africa",
+  "summary": "Fast support for people and groups defending women's and girls' rights when something unexpected happens, plus grants for advocacy and for staying safe.",
+  "funder": {
+    "name": "Urgent Action Fund-Africa",
+    "website": "https://www.uaf-africa.org/"
+  },
+  "official_url": "https://www.uaf-africa.org/apply-for-a-grant/",
+  "application_url": "https://www.uaf-africa.org/apply-for-a-grant/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "no closing date given"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The need must be sudden and urgent, and others in your field must back the plan. Rapid response work should happen within three months. Advocacy grants run for 6 to 12 months."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr",
+      "pt",
+      "sw",
+      "ar"
+    ]
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Rapid response & emergency grants",
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.uaf-africa.org/apply-for-a-grant/",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}
