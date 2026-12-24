@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.2",
+  "id": "africa-youth-climate-fund-2027",
+  "category": "grant",
+  "title": "Youth-led climate action grants in Africa",
+  "summary": "For youth-led groups tackling climate change through green business, movement-building or research. Choose a grant of $5,000, $10,000 or $20,000. Young people help decide who gets funded.",
+  "funder": {
+    "name": "Africa Youth Climate Fund (AYCF)",
+    "website": "https://aycf.org/"
+  },
+  "official_url": "https://www.aycf.org/funding/6cf80744-a907-406f-92e3-5e94ba46d008",
+  "application_url": "https://aycf1.grantplatform.com/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 5000,
+    "amount_max": 20000
+  },
+  "deadline": {
+    "type": "fixed",
+    "opens_on": "2026-11-10",
+    "closes_on": "2027-01-14",
+    "note": "the page says before 15 January"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "accepted",
+    "note": "Your group must be youth-led and based in Africa. If you are not registered, a registered organisation must hold the grant for you, and the fund can help you find one. If your registration is in progress, you can apply. Applying is free."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Unregistered groups / Individuals",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants",
+    "Seed & micro-grants"
+  ],
+  "led_by": [
+    "Youth-led"
+  ],
+  "eligibility_tags": [
+    "No registration needed",
+    "Fiscal sponsor accepted",
+    "Youth-led"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.aycf.org/funding/6cf80744-a907-406f-92e3-5e94ba46d008",
+    "first_listed_on": "2026-12-24",
+    "last_verified_on": "2026-12-24"
+  }
+}
