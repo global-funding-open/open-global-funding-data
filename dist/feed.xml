@@ -3,13 +3,398 @@
   <channel>
     <title>Open Global Funding Data</title>
     <link>https://funding.sowco.co.uk/</link>
-    <description>Free, checked information on grants and non-dilutive funding.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 11:42:55 +0000</lastBuildDate>
+    <description>Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.</description>
+    <lastBuildDate>Thu, 24 Dec 2026 11:06:24 +0000</lastBuildDate>
+    <item>
+      <title>Postdoctoral fellowship in Japan (JSPS and United Nations University)</title>
+      <link>https://funding.sowco.co.uk/#jsps-unu-postdoctoral-fellowship-2027</link>
+      <description>Two years of paid research in Japan for people who recently finished a doctorate. It also covers flights, travel insurance and a settling-in payment.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">jsps-unu-postdoctoral-fellowship-2027</guid>
+    </item>
+    <item>
+      <title>Caine Prize for a published African short story (The Caine Prize for African Writing)</title>
+      <link>https://funding.sowco.co.uk/#caine-prize-african-writing-2027</link>
+      <description>A yearly prize for a short story in English by an African writer. The winner gets £10,000 and each shortlisted writer gets £500.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">caine-prize-african-writing-2027</guid>
+    </item>
+    <item>
+      <title>Africa AiPreneur Prize for AI companies (Cassava Technologies and AISCA Foundation)</title>
+      <link>https://funding.sowco.co.uk/#africa-aipreneur-prize-2027</link>
+      <description>For African companies whose product is built around artificial intelligence. The top prize is $200,000, second place gets $50,000 and eight finalists get $10,000 each, all with computing credits.</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">africa-aipreneur-prize-2027</guid>
+    </item>
+    <item>
+      <title>90% off international patent filing fees (World Intellectual Property Organization (WIPO))</title>
+      <link>https://funding.sowco.co.uk/#wipo-pct-fee-reduction</link>
+      <description>Inventors in most African countries pay only a tenth of the main fees when they file an international patent application. In the least developed countries, companies get the discount too.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voucher</category>
+      <guid isPermaLink="false">wipo-pct-fee-reduction</guid>
+    </item>
+    <item>
+      <title>Free patent lawyer help for inventors (World Intellectual Property Organization (WIPO))</title>
+      <link>https://funding.sowco.co.uk/#wipo-inventor-assistance-program</link>
+      <description>Matches inventors and small businesses who cannot afford a patent lawyer with a volunteer who drafts and files the patent application for free.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voucher</category>
+      <guid isPermaLink="false">wipo-inventor-assistance-program</guid>
+    </item>
+    <item>
+      <title>Bachelor of Applied Computer Science in Belgium (VLIR-UOS)</title>
+      <link>https://funding.sowco.co.uk/#vlir-uos-applied-computer-science-2027</link>
+      <description>A full scholarship to study applied computer science in Belgium from September 2027. It pays for tuition, travel, insurance and living costs.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">vlir-uos-applied-computer-science-2027</guid>
+    </item>
+    <item>
+      <title>AfricaTech Prize for African startups (VivaTech)</title>
+      <link>https://funding.sowco.co.uk/#vivatech-africatech-prize-2027</link>
+      <description>A startup competition linked to the VivaTech event in Paris. The six finalists get media coverage, event passes, a stand and help with travel. There is no cash prize.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">vivatech-africatech-prize-2027</guid>
+    </item>
+    <item>
+      <title>Employment Allowance: UK (HM Revenue &amp; Customs)</title>
+      <link>https://funding.sowco.co.uk/#uk-employment-allowance</link>
+      <description>Lowers the National Insurance that small employers and charities pay for their staff each tax year.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">uk-employment-allowance</guid>
+    </item>
+    <item>
+      <title>Boiler Upgrade Scheme: England and Wales (UK Government (GOV.UK))</title>
+      <link>https://funding.sowco.co.uk/#uk-boiler-upgrade-scheme</link>
+      <description>Money off a heat pump or biomass boiler when you replace oil, gas, LPG or electric heating in a home or a building used for your business.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">uk-boiler-upgrade-scheme</guid>
+    </item>
+    <item>
+      <title>Apprenticeship training costs: England (UK Government (GOV.UK))</title>
+      <link>https://funding.sowco.co.uk/#uk-apprenticeship-training-funding</link>
+      <description>The government pays most or all of the training and assessment costs when a smaller employer takes on an apprentice.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">uk-apprenticeship-training-funding</guid>
+    </item>
+    <item>
+      <title>Türkiye Scholarships: general programme (Türkiye Scholarships)</title>
+      <link>https://funding.sowco.co.uk/#turkiye-scholarships-2027</link>
+      <description>Study in Türkiye for a bachelor's, master's or doctoral degree. The award covers tuition, a monthly allowance, health insurance and, in most cases, a place to live.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">turkiye-scholarships-2027</guid>
+    </item>
+    <item>
+      <title>Stipendium Hungaricum: study in Hungary (Tempus Public Foundation (Hungary))</title>
+      <link>https://funding.sowco.co.uk/#stipendium-hungaricum-2027</link>
+      <description>Study at a Hungarian university without paying tuition. It covers bachelor's, master's and doctoral degrees and adds a monthly allowance, a dormitory place or rent support, and medical insurance.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">stipendium-hungaricum-2027</guid>
+    </item>
+    <item>
+      <title>SADC Media Awards for journalists (Southern African Development Community (SADC))</title>
+      <link>https://funding.sowco.co.uk/#sadc-media-awards-2027</link>
+      <description>Awards for photo, print, television and radio journalism in Southern Africa. Each category has a first prize and a prize for the runner-up.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">sadc-media-awards-2027</guid>
+    </item>
+    <item>
+      <title>SPII product development support: South Africa (Department of Trade, Industry and Competition (the dtic))</title>
+      <link>https://funding.sowco.co.uk/#sa-spii-product-process-development</link>
+      <description>Pays part of the cost of developing a new product or process, up to the first working prototype. For small and very small businesses in South Africa.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">sa-spii-product-process-development</guid>
+    </item>
+    <item>
+      <title>Export marketing support: South Africa (Department of Trade, Industry and Competition (the dtic))</title>
+      <link>https://funding.sowco.co.uk/#sa-emia-export-marketing</link>
+      <description>Pays back part of what it costs a South African business to find buyers abroad, such as exhibitions, market research and bringing buyers to visit.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">sa-emia-export-marketing</guid>
+    </item>
+    <item>
+      <title>Agro-Processing Support Scheme: South Africa (Department of Trade, Industry and Competition (the dtic))</title>
+      <link>https://funding.sowco.co.uk/#sa-agro-processing-support-scheme</link>
+      <description>Pays back part of the cost of machinery and other investment for businesses that turn farm and forest products into food, furniture, fibre, feed, fertiliser or essential oils.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">sa-agro-processing-support-scheme</guid>
+    </item>
+    <item>
+      <title>Right Sharing women's group loan fund: Kenya (Right Sharing of World Resources)</title>
+      <link>https://funding.sowco.co.uk/#rswr-kenya-womens-groups-2026</link>
+      <description>Free training, then a grant that lets a women's group set up its own shared loan fund for members' small businesses.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">rswr-kenya-womens-groups-2026</guid>
+    </item>
+    <item>
+      <title>Land mapping and water user groups: Nigeria (Federal Ministry of Water Resources and Sanitation, Nigeria)</title>
+      <link>https://funding.sowco.co.uk/#nigeria-irrigation-water-users-2027</link>
+      <description>The water ministry is looking for a consulting firm to map farmland and strengthen the groups that manage irrigation water. The work lasts 36 months.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">nigeria-irrigation-water-users-2027</guid>
+    </item>
+    <item>
+      <title>184 laptops for nutrition staff: Madagascar (National Community Nutrition Programme (UPNNC), Madagascar)</title>
+      <link>https://funding.sowco.co.uk/#madagascar-nutrition-laptops-2027</link>
+      <description>The national nutrition office wants to buy 184 laptop computers for its community programme.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">madagascar-nutrition-laptops-2027</guid>
+    </item>
+    <item>
+      <title>Rebuilding health centres in Toamasina II: Madagascar (National Community Nutrition Programme (UPNNC), Madagascar)</title>
+      <link>https://funding.sowco.co.uk/#madagascar-health-centres-2027</link>
+      <description>The national nutrition office wants builders to construct or rebuild basic health centres. The work is split into nine lots.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">madagascar-health-centres-2027</guid>
+    </item>
+    <item>
+      <title>Grant for maths events and research visits in Africa (London Mathematical Society)</title>
+      <link>https://funding.sowco.co.uk/#lms-mathematics-in-africa-2027-01</link>
+      <description>Part of the cost of a maths conference, workshop or research visit held in Africa, such as travel, rooms, meals and visas.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">lms-mathematics-in-africa-2027-01</guid>
+    </item>
+    <item>
+      <title>Maths research partnership grant: Africa and Europe (London Mathematical Society)</title>
+      <link>https://funding.sowco.co.uk/#lms-marm-partnership-grant-2027</link>
+      <description>Two-year grants that pair a maths department in Africa with one in the UK or Europe. Past partners used them for visits, workshops and joint PhD supervision.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">lms-marm-partnership-grant-2027</guid>
+    </item>
+    <item>
+      <title>Cybersecurity equipment and software: Lesotho (Ministry of Finance and Development Planning, Lesotho)</title>
+      <link>https://funding.sowco.co.uk/#lesotho-cybersecurity-equipment-2027</link>
+      <description>The government wants a supplier to deliver, install and connect equipment and software that detects cyber attacks and helps it recover from them.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">lesotho-cybersecurity-equipment-2027</guid>
+    </item>
+    <item>
+      <title>Japan community project grant: Mozambique (Embassy of Japan in Mozambique)</title>
+      <link>https://funding.sowco.co.uk/#japan-embassy-mozambique-apc-2027</link>
+      <description>Grants for non-profit groups, schools and local councils in Mozambique to meet basic community needs. You start with a short concept note.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">japan-embassy-mozambique-apc-2027</guid>
+    </item>
+    <item>
+      <title>Japan local project grant: DR Congo and Congo (Embassy of Japan in the Democratic Republic of the Congo)</title>
+      <link>https://funding.sowco.co.uk/#japan-embassy-drc-congo-apl-2027-01</link>
+      <description>Grants to build or equip schools, health centres, water points and farm irrigation in DR Congo or the Republic of the Congo. Projects must finish within a year.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">japan-embassy-drc-congo-apl-2027-01</guid>
+    </item>
+    <item>
+      <title>Japan grassroots project grant: Cameroon (Embassy of Japan in Cameroon)</title>
+      <link>https://funding.sowco.co.uk/#japan-embassy-cameroon-ggp-2027</link>
+      <description>Grants to build or repair schools, clinics, water points and small bridges, or to buy lasting equipment for them. Projects must finish within a year.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">japan-embassy-cameroon-ggp-2027</guid>
+    </item>
+    <item>
+      <title>Japan community project grant: Angola (Embassy of Japan in Angola)</title>
+      <link>https://funding.sowco.co.uk/#japan-embassy-angola-apc-2027</link>
+      <description>Grants for non-profit groups, public schools and public health centres in Angola to build or equip something the community needs.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">japan-embassy-angola-apc-2027</guid>
+    </item>
+    <item>
+      <title>Standard Innovation Voucher: Scotland (Interface)</title>
+      <link>https://funding.sowco.co.uk/#interface-standard-innovation-voucher</link>
+      <description>Pays a Scottish university or college to work with your organisation for the first time on a new product, service or process.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voucher</category>
+      <guid isPermaLink="false">interface-standard-innovation-voucher</guid>
+    </item>
+    <item>
+      <title>IDEA WILD conservation equipment grant (IDEA WILD)</title>
+      <link>https://funding.sowco.co.uk/#idea-wild-equipment-grant</link>
+      <description>Field equipment, such as cameras and binoculars, for people protecting wildlife and nature. You receive the items, not cash.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">idea-wild-equipment-grant</guid>
+    </item>
+    <item>
+      <title>African Fellows award for PhD research on violence (The Harry Frank Guggenheim Foundation)</title>
+      <link>https://funding.sowco.co.uk/#hfg-african-fellows-2027</link>
+      <description>Fieldwork money, workshops and mentoring for doctoral students at African universities who study violence and its causes.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">hfg-african-fellows-2027</guid>
+    </item>
+    <item>
+      <title>Google Ad Grants for non-profits (Google for Nonprofits)</title>
+      <link>https://funding.sowco.co.uk/#google-ad-grants</link>
+      <description>Free advertising on Google Search for registered charities and non-profits. The credit pays for adverts that bring people to your website.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voucher</category>
+      <guid isPermaLink="false">google-ad-grants</guid>
+    </item>
+    <item>
+      <title>Global Shining Light Award for investigative journalism (Global Investigative Journalism Network (GIJN))</title>
+      <link>https://funding.sowco.co.uk/#gijn-global-shining-light-award-2027</link>
+      <description>For investigative reports from developing countries that were published despite threats, violence or arrest. Small and large news outlets compete separately.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">gijn-global-shining-light-award-2027</guid>
+    </item>
+    <item>
+      <title>Desktop and laptop computers: Ethiopia (Ministry of Revenues, Ethiopia)</title>
+      <link>https://funding.sowco.co.uk/#ethiopia-revenues-computers-2027</link>
+      <description>The Ministry of Revenues wants to buy desktop and laptop computers, delivered to its head office in Addis Ababa.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">ethiopia-revenues-computers-2027</guid>
+    </item>
+    <item>
+      <title>160 interactive touchscreens for schools: Eswatini (Ministry of Education and Training, Eswatini)</title>
+      <link>https://funding.sowco.co.uk/#eswatini-education-touchscreens-2027</link>
+      <description>The education ministry wants to buy 160 interactive touchscreens for classrooms.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">eswatini-education-touchscreens-2027</guid>
+    </item>
+    <item>
+      <title>Printed maths materials for Grade 1: Eswatini (Ministry of Education and Training, Eswatini)</title>
+      <link>https://funding.sowco.co.uk/#eswatini-education-maths-materials-2027</link>
+      <description>The education ministry wants to buy printed sets of maths support materials for children in their first year of school.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">eswatini-education-maths-materials-2027</guid>
+    </item>
+    <item>
+      <title>160 desktop computers for schools: Eswatini (Ministry of Education and Training, Eswatini)</title>
+      <link>https://funding.sowco.co.uk/#eswatini-education-desktop-computers-2027</link>
+      <description>The education ministry wants to buy 160 desktop computers for schools that are taking part in a teaching programme.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">eswatini-education-desktop-computers-2027</guid>
+    </item>
+    <item>
+      <title>Erasmus Mundus joint master's scholarships (European Commission (Erasmus+))</title>
+      <link>https://funding.sowco.co.uk/#erasmus-mundus-joint-masters</link>
+      <description>Study for a master's degree taught by several universities in different countries. Top-ranked students get a scholarship that covers the course and helps with travel, visa and living costs.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">erasmus-mundus-joint-masters</guid>
+    </item>
+    <item>
+      <title>Innovation Voucher: Ireland (Enterprise Ireland)</title>
+      <link>https://funding.sowco.co.uk/#enterprise-ireland-innovation-voucher</link>
+      <description>A voucher that helps a small business in Ireland get expert help with a new product, service or way of working.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>voucher</category>
+      <guid isPermaLink="false">enterprise-ireland-innovation-voucher</guid>
+    </item>
+    <item>
+      <title>Environmental and social studies for power lines: Togo (ECOWAS Commission)</title>
+      <link>https://funding.sowco.co.uk/#ecowas-togo-environment-studies-2027</link>
+      <description>The West African regional body ECOWAS is looking for a firm to write five environmental and social studies, one for each region of Togo. The work takes about 24 weeks.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">ecowas-togo-environment-studies-2027</guid>
+    </item>
+    <item>
+      <title>Resettlement plans for power projects: The Gambia (ECOWAS Commission)</title>
+      <link>https://funding.sowco.co.uk/#ecowas-gambia-resettlement-plans-2027</link>
+      <description>The West African regional body ECOWAS is looking for a firm to write two plans that protect people who have to move because of new power lines.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">ecowas-gambia-resettlement-plans-2027</guid>
+    </item>
+    <item>
+      <title>The Earth Prize for school students (The Earth Foundation)</title>
+      <link>https://funding.sowco.co.uk/#earth-prize-2027</link>
+      <description>An environmental competition for teenagers. Teams of up to five design an answer to an environmental problem. One team in each of seven regions wins money to carry out its project.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">earth-prize-2027</guid>
+    </item>
+    <item>
+      <title>DIV Fund pilot grant (DIV Fund)</title>
+      <link>https://funding.sowco.co.uk/#div-fund-pilot-grant</link>
+      <description>Grants to test, prove or expand a low-cost solution to a problem faced by people in poorer countries. Any sector can apply.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">div-fund-pilot-grant</guid>
+    </item>
+    <item>
+      <title>develoPPP Ventures growth grant (develoPPP (German development ministry programme))</title>
+      <link>https://funding.sowco.co.uk/#developpp-ventures-2026-q4</link>
+      <description>Growth money for young companies with first sales and a business idea that is new to their country and good for its development.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">developpp-ventures-2026-q4</guid>
+    </item>
+    <item>
+      <title>Support for farmers' organisations: Chad (Ministry of Agricultural Production, Chad (ProAGRI project))</title>
+      <link>https://funding.sowco.co.uk/#chad-farmer-organisations-support-2027</link>
+      <description>The agriculture ministry is looking for a firm or NGO to help farmers' organisations get better organised over three years.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">chad-farmer-organisations-support-2027</guid>
+    </item>
+    <item>
+      <title>Beit Trust master's scholarships (The Beit Trust)</title>
+      <link>https://funding.sowco.co.uk/#beit-trust-scholarship-2027</link>
+      <description>Full scholarships for people from Zambia, Zimbabwe or Malawi to study for a master's degree at chosen universities in the UK or South Africa.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>scholarship</category>
+      <guid isPermaLink="false">beit-trust-scholarship-2027</guid>
+    </item>
+    <item>
+      <title>Bayer Foundation Women Entrepreneurs Award (Bayer Foundation)</title>
+      <link>https://funding.sowco.co.uk/#bayer-women-entrepreneurs-award-2027</link>
+      <description>For women who lead young companies working on health or food security. Fifteen winners, five in each region, get prize money that does not have to be repaid.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">bayer-women-entrepreneurs-award-2027</guid>
+    </item>
+    <item>
+      <title>Rebecca Rhodes African Inclusive Literacy Research Prize (Association for the Development of Education in Africa (ADEA))</title>
+      <link>https://funding.sowco.co.uk/#adea-rhodes-literacy-prize-2027</link>
+      <description>A research award for African citizens studying how children and young people with disabilities learn to read and write. New and ongoing projects can enter.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>prize</category>
+      <guid isPermaLink="false">adea-rhodes-literacy-prize-2027</guid>
+    </item>
+    <item>
+      <title>WIDU small business grant (WIDU.africa (run by GIZ))</title>
+      <link>https://funding.sowco.co.uk/#widu-small-business-grant</link>
+      <description>Money and free coaching to start or grow a small business. A relative or friend in Europe puts in part of the cost, you put in part, and WIDU matches the total.</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">widu-small-business-grant</guid>
+    </item>
     <item>
       <title>UNICEF Venture Fund startup funding (UNICEF Venture Fund)</title>
       <link>https://funding.sowco.co.uk/#unicef-venture-fund-startup-funding</link>
       <description>Equity-free funding and a year of mentoring for young technology companies whose open source product could help vulnerable children.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
       <guid isPermaLink="false">unicef-venture-fund-startup-funding</guid>
     </item>
     <item>
@@ -17,133 +402,8 @@
       <link>https://funding.sowco.co.uk/#tony-elumelu-entrepreneurship-programme-2027</link>
       <description>Seed money, training and a mentor for Africans with a business idea or a young business. The money does not have to be paid back.</description>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
       <guid isPermaLink="false">tony-elumelu-entrepreneurship-programme-2027</guid>
-    </item>
-    <item>
-      <title>West Africa feminist fund: urgent action grant (Réseau des Femmes Leaders pour le Développement (RFLD))</title>
-      <link>https://funding.sowco.co.uk/#rfld-waff-urgent-action</link>
-      <description>Fast, small grants for women-led groups in West Africa that face an urgent threat or a chance to act. The funder aims to decide within five working days.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">rfld-waff-urgent-action</guid>
-    </item>
-    <item>
-      <title>Pan-African grants for women-led organisations 2027 (Réseau des Femmes Leaders pour le Développement (RFLD))</title>
-      <link>https://funding.sowco.co.uk/#rfld-pan-african-grants-2027</link>
-      <description>Flexible grants for organisations led by and serving women and girls, vulnerable groups or people with disabilities. Core support can pay for overheads and staff wellbeing.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">rfld-pan-african-grants-2027</guid>
-    </item>
-    <item>
-      <title>Reece Foundation water and sanitation grant (Reece Foundation)</title>
-      <link>https://funding.sowco.co.uk/#reece-foundation-water-grant</link>
-      <description>Grants for locally led projects that bring clean water, toilets or irrigation for food to communities anywhere in the world.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">reece-foundation-water-grant</guid>
-    </item>
-    <item>
-      <title>Pollination Project seed grant (The Pollination Project)</title>
-      <link>https://funding.sowco.co.uk/#pollination-project-seed-grant</link>
-      <description>Small seed grants for volunteer-led community projects that have already started. Informal groups and individuals can apply, as long as they have not had a seed grant from this funder before.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">pollination-project-seed-grant</guid>
-    </item>
-    <item>
-      <title>Resilience Fund (Mama Cash)</title>
-      <link>https://funding.sowco.co.uk/#mama-cash-resilience-fund</link>
-      <description>Long-term, flexible core funding for feminist groups led by women, girls, trans or intersex people. Regions for 2027 are still to be announced, and the last round for new groups left out Africa, so check before you prepare.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">mama-cash-resilience-fund</guid>
-    </item>
-    <item>
-      <title>Japan grassroots project grant: Uganda (Embassy of Japan in Uganda)</title>
-      <link>https://funding.sowco.co.uk/#japan-embassy-uganda-ggp-2027</link>
-      <description>Grants for non-profit groups, schools and health facilities in Uganda to carry out projects that meet basic needs in their community.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">japan-embassy-uganda-ggp-2027</guid>
-    </item>
-    <item>
-      <title>Japan grassroots project grant: Kenya (Embassy of Japan in Kenya)</title>
-      <link>https://funding.sowco.co.uk/#japan-embassy-kenya-ggp-2027</link>
-      <description>Pays for buildings, renovation and equipment for schools, health care, water and farming projects in Kenya. Running costs are not covered. The limit is an approximate figure per project.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">japan-embassy-kenya-ggp-2027</guid>
-    </item>
-    <item>
-      <title>Japan grassroots project grant: Botswana (Embassy of Japan in Botswana)</title>
-      <link>https://funding.sowco.co.uk/#japan-embassy-botswana-ggp-2027</link>
-      <description>Funds projects in Botswana in education, health, water and energy, farming and the environment. For non-profit bodies, including community organisations, schools, clinics and local authorities.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">japan-embassy-botswana-ggp-2027</guid>
-    </item>
-    <item>
-      <title>Japan grassroots project grant: Benin (Embassy of Japan in Benin)</title>
-      <link>https://funding.sowco.co.uk/#japan-embassy-benin-apl</link>
-      <description>Grants for non-profit groups in Benin to build classrooms, equip health centres, dig wells or meet other basic needs. Projects must finish within a year.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">japan-embassy-benin-apl</guid>
-    </item>
-    <item>
-      <title>Youth climate microgrant 2026 (Global Youth Climate Action Fund)</title>
-      <link>https://funding.sowco.co.uk/#gycaf-youth-climate-microgrant-2026</link>
-      <description>Microgrants for youth-led groups tackling a climate or environmental problem in their community. The money can start a new project or strengthen an existing one.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">gycaf-youth-climate-microgrant-2026</guid>
-    </item>
-    <item>
-      <title>German Embassy microproject grant: Senegal (German Embassy Dakar)</title>
-      <link>https://funding.sowco.co.uk/#german-embassy-senegal-microprojects</link>
-      <description>Small grants for associations in Senegal working on health, education, social support, the environment or farming, with disadvantaged people first.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">german-embassy-senegal-microprojects</guid>
-    </item>
-    <item>
-      <title>German Embassy small project grant: Malawi (German Embassy Lilongwe)</title>
-      <link>https://funding.sowco.co.uk/#german-embassy-malawi-small-projects</link>
-      <description>Small grants for local groups in Malawi. Past examples include irrigation, basic repairs to schools and clinics, and starting an activity that earns income.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">german-embassy-malawi-small-projects</guid>
-    </item>
-    <item>
-      <title>Protection grant for human rights defenders (Front Line Defenders)</title>
-      <link>https://funding.sowco.co.uk/#front-line-defenders-protection-grant</link>
-      <description>Pays for security, legal, medical or family support costs when human rights defenders face danger because of their work. Does not cover salaries, rent or general projects.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">front-line-defenders-protection-grant</guid>
-    </item>
-    <item>
-      <title>Innovation pilot grant (Fund for Innovation in Development)</title>
-      <link>https://funding.sowco.co.uk/#fid-innovation-pilot-grant</link>
-      <description>Grants to test a new way of reducing poverty or inequality, in any sector including health, education and farming. Larger grants are available later for ideas that work.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">fid-innovation-pilot-grant</guid>
-    </item>
-    <item>
-      <title>Crisis Response Fund (CIVICUS)</title>
-      <link>https://funding.sowco.co.uk/#civicus-crisis-response-fund</link>
-      <description>Short grants of three to six months for groups whose freedom to organise, protest or speak out is under threat. Two or more groups applying together can ask for the higher amount.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">civicus-crisis-response-fund</guid>
-    </item>
-    <item>
-      <title>Beit Trust building and equipment grant (The Beit Trust)</title>
-      <link>https://funding.sowco.co.uk/#beit-trust-grant-2027</link>
-      <description>Grants for established, independent secondary schools, hospitals and health centres in Malawi, Zambia and Zimbabwe. Most go to buildings and other lasting improvements. Primary schools are very rarely funded.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">beit-trust-grant-2027</guid>
-    </item>
-    <item>
-      <title>Awesome Foundation disability micro-grant (The Awesome Foundation)</title>
-      <link>https://funding.sowco.co.uk/#awesome-foundation-disability-micro-grant</link>
-      <description>Small one-off grants for projects that benefit disabled people, such as accessibility, technology, arts and community building. Personal living costs are not covered.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">awesome-foundation-disability-micro-grant</guid>
-    </item>
-    <item>
-      <title>Awesome Foundation climate micro-grant (The Awesome Foundation)</title>
-      <link>https://funding.sowco.co.uk/#awesome-foundation-climate-micro-grant</link>
-      <description>Small one-off grants for people or small teams with a practical idea to protect nature or tackle climate change. Salaries, running costs and established projects are not covered.</description>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="false">awesome-foundation-climate-micro-grant</guid>
     </item>
   </channel>
 </rss>
