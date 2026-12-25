@@ -1,14 +1,6 @@
 {
-  "checked_on": "2026-12-24",
+  "checked_on": "2026-12-25",
   "links": [
-    {
-      "url": "https://bayerfoundation-grants.impactintel.com/",
-      "grants": [
-        "bayer-women-entrepreneurs-award-2027"
-      ],
-      "result": "dead",
-      "http_status": 404
-    },
     {
       "url": "https://rflgd.org/africa-grant-portfolio",
       "grants": [
@@ -18,12 +10,28 @@
       "http_status": 404
     },
     {
-      "url": "https://stipendiumhungaricum.hu/news/apply-for-the-2027-2028-stipendium-hungaricum-scholarship-programme/",
+      "url": "https://africanscholars.yale.edu/admissions/how-apply",
       "grants": [
-        "stipendium-hungaricum-2027"
+        "yale-young-african-scholars-2027"
       ],
-      "result": "dead",
-      "http_status": 404
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://africanscholars.yale.edu/overview",
+      "grants": [
+        "yale-young-african-scholars-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://apply.codesria.org/grants-subventions/",
+      "grants": [
+        "codesria-university-ecosystems-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://apply.ruffordsmallgrants.org/",
@@ -48,6 +56,22 @@
       ],
       "result": "ok",
       "http_status": 200
+    },
+    {
+      "url": "https://apply.stipendiumhungaricum.hu/news/new/142-application-deadline-extended-1-february-2027-important-updates-applicants",
+      "grants": [
+        "stipendium-hungaricum-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://aycf1.grantplatform.com/",
+      "grants": [
+        "africa-youth-climate-fund-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://bayerfoundation-wea.com/",
@@ -88,6 +112,14 @@
       ],
       "result": "could_not_check",
       "http_status": 307
+    },
+    {
+      "url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
+      "grants": [
+        "codesria-university-ecosystems-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://contesthub.vivatech.com/apply/africatech-prize",
@@ -291,6 +323,22 @@
       "http_status": 200
     },
     {
+      "url": "https://samac.org.za/socio-economic-development-applications/",
+      "grants": [
+        "samac-community-development-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://sanef.org.za/call-for-applications-create-regional-journalist-resilience-training-2027/",
+      "grants": [
+        "create-journalist-training-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://support.google.com/nonprofits/answer/3367631",
       "grants": [
         "google-ad-grants"
@@ -374,6 +422,14 @@
       "url": "https://www.awesomefoundation.org/en/submissions/new?chapter=disability",
       "grants": [
         "awesome-foundation-disability-micro-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.aycf.org/funding/6cf80744-a907-406f-92e3-5e94ba46d008",
+      "grants": [
+        "africa-youth-climate-fund-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -563,6 +619,22 @@
       "http_status": 403
     },
     {
+      "url": "https://www.ned.org/apply-for-grant/en/",
+      "grants": [
+        "ned-democracy-grant-2027-01"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
+      "grants": [
+        "netherlands-embassy-south-africa-culture-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.rdc.emb-japan.go.jp/files/100855807.pdf",
       "grants": [
         "japan-embassy-drc-congo-apl-2027-01"
@@ -598,6 +670,30 @@
       "url": "https://www.sadc.int/node/6732",
       "grants": [
         "sadc-media-awards-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.sbs.ox.ac.uk/oxford-experience/scholarships-and-funding/afox-graduate-scholarships",
+      "grants": [
+        "afox-oxford-mba-scholarship-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.schweiz-kamerun.eda.admin.ch/en/small-projects",
+      "grants": [
+        "swiss-embassy-cameroon-small-projects-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.starsfellows.africa/applyattypp/",
+      "grants": [
+        "african-stars-training-fellowship-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -665,6 +761,14 @@
       ],
       "result": "could_not_check",
       "http_status": 403
+    },
+    {
+      "url": "https://www.uaf-africa.org/apply-for-a-grant/",
+      "grants": [
+        "uaf-africa-rapid-response"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.ug.emb-japan.go.jp/itpr_en/ggp_en.html",
