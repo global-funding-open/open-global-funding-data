@@ -1,14 +1,6 @@
 {
-  "checked_on": "2026-12-25",
+  "checked_on": "2026-12-26",
   "links": [
-    {
-      "url": "https://rflgd.org/africa-grant-portfolio",
-      "grants": [
-        "rfld-pan-african-grants-2027"
-      ],
-      "result": "dead",
-      "http_status": 404
-    },
     {
       "url": "https://africanscholars.yale.edu/admissions/how-apply",
       "grants": [
@@ -166,8 +158,8 @@
       "grants": [
         "gycaf-youth-climate-microgrant-2026"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://iap.wipo.int/iap/",
@@ -182,16 +174,16 @@
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://ideawild.org/application/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
@@ -302,6 +294,14 @@
       "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487980",
       "grants": [
         "chad-farmer-organisations-support-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://rflgd.org/africa-grant-portfolio",
+      "grants": [
+        "rfld-pan-african-grants-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -463,8 +463,8 @@
       "grants": [
         "africa-aipreneur-prize-2027"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": 502
     },
     {
       "url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
