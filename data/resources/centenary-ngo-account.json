@@ -1,0 +1,34 @@
+{
+  "id": "centenary-ngo-account",
+  "title": "Bank account for NGOs, Uganda",
+  "provider": "Centenary Bank",
+  "need": "bank",
+  "cost": "paid",
+  "price": "UShs 100,000 to open a current account",
+  "summary": "Savings and current accounts for NGOs, in Uganda shillings, dollars, euros or pounds.",
+  "good_to_know": "A savings account opens with UShs 50,000.",
+  "url": "https://www.centenarybank.co.ug/product-details/centengo_account_current__savings/37/sme_corporate_accounts",
+  "bring": [
+    "National ID and two passport photos for each person who signs",
+    "Certificate of registration",
+    "NGO permit",
+    "Certified constitution",
+    "Resolution of the general meeting",
+    "Application letter on headed paper"
+  ],
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

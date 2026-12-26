@@ -1,0 +1,31 @@
+{
+  "id": "kcb-community-account",
+  "title": "Bank account for groups and NGOs, Kenya",
+  "provider": "KCB Bank",
+  "need": "bank",
+  "cost": "paid",
+  "price": "KES 1,000 to open, no monthly fee",
+  "summary": "An account for NGOs, charities and faith groups to keep donations and project money.",
+  "good_to_know": "It follows Islamic banking rules. Withdrawals at the counter and salary payments cost KES 200 each.",
+  "url": "https://ke.kcbgroup.com/products/community-account-kcb-sahl-banking",
+  "bring": [
+    "Proof of registration",
+    "Letter of introduction from the main body or head office"
+  ],
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

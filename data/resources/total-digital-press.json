@@ -1,0 +1,30 @@
+{
+  "id": "total-digital-press",
+  "title": "Order printing online, Nigeria",
+  "provider": "Total Digital Press",
+  "need": "print",
+  "cost": "paid",
+  "price": "From ₦21,000 for A5 flyers",
+  "summary": "Flyers, brochures, business cards, bags and T-shirts, with prices on the website. Delivers across Nigeria.",
+  "url": "https://totaldigitalpress.com/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

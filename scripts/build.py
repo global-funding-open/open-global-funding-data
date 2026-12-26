@@ -11,6 +11,7 @@ import json
 import re
 import shutil
 import xml.etree.ElementTree as ET
+from collections import Counter
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
 
@@ -230,7 +231,7 @@ def resource_blocks(root, site, countries):
 
     def data(item):
         """What the filters look at."""
-        values = {"for": item["for_types"], "stage": item.get("stages", ["before"]), "need": [item["need"]], "country": item.get("countries", []),
+        values = {"for": item["for_types"], "stage": item.get("stages", ["before"]), "need": [item["need"], *item.get("also", [])], "country": item.get("countries", []),
                   "cost": ["free" if item["cost"] == "free" else "paid"]}
         return "data-item " + " ".join(f'data-{k}="{esc("|".join(v))}"' for k, v in values.items() if v)
 
@@ -243,14 +244,15 @@ def resource_blocks(root, site, countries):
                 f'<div class="actions"><a class="btn" {link(item)} aria-label="{action}: {esc(item["title"])}">{action}</a></div></li>')
 
     def row(item):
-        """A provider in the table on the Find help page."""
+        """A provider in the table on the Find providers page."""
         when = item.get("stages", ["before"])
         tip = f' <strong>Good to know:</strong> {esc(item["good_to_know"])}' if "good_to_know" in item else ""
         bring = f'<p>Have ready:</p><ul>{"".join(f"<li>{esc(b)}</li>" for b in item["bring"])}</ul>' if "bring" in item else ""
         takes = f'<p>Time: {esc(item["takes"])}</p>' if "takes" in item else ""
+        services = f'<p>Services: {esc("; ".join(needs[n] for n in [item["need"], *item.get("also", [])]))}</p>'  # The search reads this too.
         checked = f'<p>We checked this on {date.fromisoformat(item["last_verified_on"]).strftime("%-d %B %Y")}.</p>'
-        return (f'<tr id="{item["id"]}" {data(item)}><th scope="row"><a {link(item)}>{esc(item["title"])}</a><span>{esc(item["provider"])}</span></th>'
-                f'<td data-label="What you get">{esc(item["summary"])}<details><summary>More</summary><p>{tip.strip()}</p>{takes}{bring}{checked}</details></td>'
+        return (f'<tr id="{item["id"]}" {data(item)}><th scope="row"><a {link(item)}>{esc(item["provider"])}</a><span>{esc(item["title"])}</span></th>'
+                f'<td data-label="What it does">{esc(item["summary"])}<details><summary>More</summary><p>{tip.strip()}</p>{takes}{bring}{services}{checked}</details></td>'
                 f'<td data-label="When">{esc(stages[when[0]]) if len(when) == 1 else "Before and after"}</td>'
                 f'<td data-label="Where">{esc(", ".join(countries[c] for c in item.get("countries", []))) or "Many countries"}</td>'
                 f'<td data-label="Cost"><strong>{esc(costs[item["cost"]])}</strong>{"<br>" + esc(item["price"]) if "price" in item else ""}</td></tr>')
@@ -281,16 +283,19 @@ def resource_blocks(root, site, countries):
     offered = used | set(config("regions", root)["regions"]["africa"])  # Every African country, so nobody has to guess if theirs is covered.
     own = [i for i in items if not i["url"].startswith("https:") or i["need"] == "more"]
     others = sorted((i for i in items if i not in own), key=lambda i: ("countries" in i, list(costs).index(i["cost"]), list(needs).index(i["need"]), i["title"]))
+    offers = Counter(n for i in others for n in {i["need"], *i.get("also", [])})
+    kinds = [(name, n, offers[n]) for n, name in needs.items() if offers[n]]
     choices = {
         "for": [[c, s["name"]] for c, s in guides.items()],
         "stage": list(stages.items()),
-        "need": [[n, name] for n, name in needs.items() if any(i["need"] == n for i in others)],
+        "need": [[n, name] for n, name in needs.items() if n in offers],
         "country": sorted(([c, countries[c]] for c in offered), key=lambda pair: pair[1]),
         "cost": [["free", "Free"], ["paid", "Paid, or price not stated"]],
     }
     blocks = {
         "ITEMS": grouped(own, card),
         "ROWS": "\n".join(map(row, others)),
+        "KINDS": "\n".join(f'<li><a href="find-help.html?need={n}"><strong>{esc(name)}</strong><span>{count} {"provider" if count == 1 else "providers"}</span></a></li>' for name, n, count in kinds),
         "TEMPLATES_AFTER": grouped([i for i in own if "after" in i.get("stages", [])], line),
         "CHOICES_JSON": json.dumps(choices, ensure_ascii=False).replace("<", "\\u003c"),
         "PAPERS": "\n".join(f'<details class="group" id="{c.lower()}"><summary>{esc(countries[c])}</summary>\n' + "\n".join(map(paper, found)) + "\n</details>" for c, found in papers.items() if found),
@@ -311,7 +316,7 @@ def topic_help(match, sections, countries):
     links = [f'<a href="applying-for-{s["page"]}.html">How to {"bid" if s["category"] == "tender" else "apply"} for {s["name"].lower()}</a>' for s in kinds]
     country = match.get("country")
     asked = "&amp;".join(([f"for={kinds[0]['category']}"] if len(kinds) == 1 else []) + ([f"country={country}"] if country else []))
-    links.append(f'<a href="find-help.html{"?" + asked if asked else ""}">Free and paid help{" for " + html.escape(countries[country]) if country else ""}</a>')
+    links.append(f'<a href="find-help.html{"?" + asked if asked else ""}">Free and paid providers{" for " + html.escape(countries[country]) if country else ""}</a>')
     return "\n".join(f"<li>{link}</li>" for link in links)
 
 

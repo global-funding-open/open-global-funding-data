@@ -1,0 +1,50 @@
+{
+  "id": "aripo-agents",
+  "title": "Find a patent or trademark agent",
+  "provider": "African Regional Intellectual Property Organization",
+  "need": "legal",
+  "cost": "paid",
+  "price": "Each agent sets a price",
+  "summary": "The official list of agents who can file a patent, design or trademark, with a search by country.",
+  "url": "https://www.aripo.org/ip-agents",
+  "for_types": [
+    "voucher",
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits",
+    "Students & researchers"
+  ],
+  "countries": [
+    "BW",
+    "CV",
+    "GH",
+    "KE",
+    "SZ",
+    "LS",
+    "LR",
+    "MW",
+    "MU",
+    "MZ",
+    "NA",
+    "RW",
+    "ST",
+    "SC",
+    "SL",
+    "SO",
+    "SD",
+    "TZ",
+    "GM",
+    "UG",
+    "ZM",
+    "ZW"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

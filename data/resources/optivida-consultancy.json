@@ -3,6 +3,9 @@
   "title": "Proposals, reports and results systems",
   "provider": "Optivida Consultancy",
   "need": "proposal",
+  "also": [
+    "results"
+  ],
   "cost": "ask",
   "summary": "Donor proposals, needs studies, reports and training for NGOs in East Africa.",
   "good_to_know": "Ask for an example of a finished report before you sign.",

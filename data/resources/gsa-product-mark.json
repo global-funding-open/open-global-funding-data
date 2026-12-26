@@ -1,0 +1,33 @@
+{
+  "id": "gsa-product-mark",
+  "title": "Quality mark for a product, Ghana",
+  "provider": "Ghana Standards Authority",
+  "need": "make",
+  "cost": "ask",
+  "summary": "Checks your factory and your product before you may use the mark.",
+  "good_to_know": "There are two fees, and small producers can ask for one lower payment.",
+  "url": "https://www.gsa.gov.gh/wp-content/uploads/2023/07/GENERAL-GUIDELINES-FOR-APPLICANTS-OF-PRODUCT-CERTIFICATION.pdf",
+  "takes": "Up to 60 working days",
+  "bring": [
+    "Application form",
+    "Papers for your premises",
+    "Proof of testing equipment and trained staff"
+  ],
+  "for_types": [
+    "voucher",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

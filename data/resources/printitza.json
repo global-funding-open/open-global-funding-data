@@ -1,0 +1,30 @@
+{
+  "id": "printitza",
+  "title": "Books, manuals and brochures, South Africa",
+  "provider": "Print It ZA",
+  "need": "print",
+  "cost": "ask",
+  "summary": "Prints textbooks, workbooks, booklets, brochures and packaging, and delivers across South Africa.",
+  "good_to_know": "It says booklets take 5 to 7 working days. Send a finished PDF.",
+  "url": "https://printitza.co.za/?p=37509",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

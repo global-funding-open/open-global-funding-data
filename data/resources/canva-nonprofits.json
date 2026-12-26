@@ -1,0 +1,25 @@
+{
+  "id": "canva-nonprofits",
+  "title": "Free design tool for non-profits",
+  "provider": "Canva",
+  "need": "design",
+  "also": [
+    "software"
+  ],
+  "cost": "free",
+  "summary": "The paid version of Canva at no cost, for posters, slides, reports and social media.",
+  "good_to_know": "Canva checks that you are a non-profit first.",
+  "url": "https://www.canva.com/canva-for-nonprofits/",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "sabs-laboratories",
+  "title": "Product testing in South Africa",
+  "provider": "South African Bureau of Standards",
+  "need": "make",
+  "cost": "ask",
+  "summary": "Laboratories that test food, chemicals, electrical goods, building materials, medical devices and more.",
+  "good_to_know": "Contact them for a quote, and name the standard you must meet.",
+  "url": "https://www.sabs.co.za/sabs-laboratory-services",
+  "for_types": [
+    "voucher",
+    "subsidy",
+    "tender",
+    "prize"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

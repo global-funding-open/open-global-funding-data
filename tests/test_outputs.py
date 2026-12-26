@@ -61,7 +61,7 @@ def test_every_category_is_published_with_its_own_pages(repo, make, now):
 
 
 def test_resources_come_from_their_files(repo, make, now):
-    item = {"id": "a-guide", "title": "A guide to <bids>", "provider": "An office", "need": "bids", "cost": "paid", "price": "KSh 100",
+    item = {"id": "a-guide", "title": "A guide to <bids>", "provider": "An office", "need": "bids", "also": ["money"], "cost": "paid", "price": "KSh 100",
             "summary": "What the guide is about.", "url": "https://example.org/guide", "for_types": ["tender"],
             "for_applicants": ["SMEs & Small businesses"], "countries": ["KE"], "last_verified_on": "2026-12-20"}
     write_json(repo / "data/resources/a-guide.json", item)
@@ -70,6 +70,7 @@ def test_resources_come_from_their_files(repo, make, now):
     pages = {p.name: p.read_text() for p in (repo / "_site").glob("*.html")}
     hub, table = pages["resources.html"], pages["find-help.html"]
     assert "A guide to &lt;bids&gt;" in table and 'data-country="KE"' in table and '["KE", "Kenya"]' in table and "KSh 100" in table
+    assert 'data-need="bids|money"' in table and 'href="find-help.html?need=bids"><strong>' in table and "<span>1 provider</span>" in table
     assert "A guide to" not in hub and 'href="find-help.html"' in hub
     assert 'content="Guides, templates' in hub and "<!--description" not in hub
     for name in ("resources.html", "paperwork-by-country.html", "find-help.html", "after-you-win.html", *GUIDES):
@@ -147,7 +148,7 @@ def test_resource_mistakes_are_caught(repo, now):
     good = read_json(ROOT / "data/resources/a4id-legal-help.json")
     write_json(repo / "data/resources/a4id-legal-help.json", good)
     assert check_resources(repo, now.date().replace(day=31)) == []
-    for change in ({"id": "other"}, {"need": "other"}, {"price": "10"}, {"countries": ["XX"]}, {"url": "templates/none.docx"}, {"url": "http://example.org"}, {"extra": 1}):
+    for change in ({"id": "other"}, {"need": "other"}, {"also": ["other"]}, {"price": "10"}, {"countries": ["XX"]}, {"url": "templates/none.docx"}, {"url": "http://example.org"}, {"extra": 1}):
         write_json(repo / "data/resources/a4id-legal-help.json", {**good, **change})
         assert len(check_resources(repo, now.date().replace(day=31))) == 1, change
 

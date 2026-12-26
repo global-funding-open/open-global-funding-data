@@ -1,0 +1,38 @@
+{
+  "id": "balton-farm-supplies",
+  "title": "Seeds, irrigation, greenhouses and generators",
+  "provider": "Balton CP",
+  "need": "equipment",
+  "cost": "ask",
+  "summary": "Seeds, fertiliser, irrigation and greenhouses, and also generators, solar water heating and networks.",
+  "good_to_know": "The link is the Uganda page. It lists the companies in the other countries.",
+  "url": "https://baltoncp.com/uganda/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG",
+    "KE",
+    "TZ",
+    "RW",
+    "ET",
+    "NG",
+    "GH",
+    "ZM"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

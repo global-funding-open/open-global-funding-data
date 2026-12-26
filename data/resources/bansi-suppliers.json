@@ -1,0 +1,31 @@
+{
+  "id": "bansi-suppliers",
+  "title": "Office, cleaning and safety supplies, Kenya",
+  "provider": "Bansi Suppliers",
+  "need": "goods",
+  "cost": "ask",
+  "summary": "Furniture, office and cleaning supplies, and safety gear for companies, schools and NGOs. Delivers across Kenya.",
+  "good_to_know": "You ask for a quotation first, which is also your proof of the price.",
+  "url": "https://bansisuppliers.co.ke/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

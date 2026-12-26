@@ -1,0 +1,33 @@
+{
+  "id": "son-mancap",
+  "title": "Product certificate, Nigeria (MANCAP)",
+  "provider": "Standards Organisation of Nigeria",
+  "need": "make",
+  "cost": "ask",
+  "summary": "The certificate for products made in Nigeria. The state office tells you if yours needs it.",
+  "good_to_know": "Ask your state office for the charges.",
+  "url": "https://son.gov.ng/mancap-faq/",
+  "takes": "About 60 days",
+  "bring": [
+    "CAC certificate",
+    "Test report from an accepted laboratory",
+    "Proof of payment"
+  ],
+  "for_types": [
+    "voucher",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,31 @@
+{
+  "id": "dolphin-stationers",
+  "title": "Stationery and office furniture, Kenya",
+  "provider": "Dolphin",
+  "need": "goods",
+  "cost": "ask",
+  "summary": "Paper, pens, files, printer ink, chairs and desks for companies, NGOs and UN offices, from Nairobi.",
+  "good_to_know": "Ask about delivery outside Nairobi, because the website does not say.",
+  "url": "https://www.mydolphin.co.ke/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

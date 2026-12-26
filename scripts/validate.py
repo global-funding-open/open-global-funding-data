@@ -132,8 +132,7 @@ def check_resources(root=ROOT, today=None):
         if not errors:
             if item["id"] != path.stem:
                 errors.append(f"id: must be the same as the file name, '{path.stem}'")
-            if item["need"] not in needs:
-                errors.append(f"need: '{item['need']}' is not in config/resources.json")
+            errors += [f"need: '{n}' is not in config/resources.json" for n in (item["need"], *item.get("also", [])) if n not in needs]
             if item["cost"] == "free" and "price" in item:
                 errors.append("price: leave it out when the cost is free")
             errors += [f"countries: '{c}' is not in config/regions.json" for c in item.get("countries", []) if c not in countries]

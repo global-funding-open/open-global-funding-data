@@ -1,0 +1,27 @@
+{
+  "id": "dromex",
+  "title": "Safety gear made in South Africa",
+  "provider": "Dromex",
+  "need": "goods",
+  "cost": "ask",
+  "summary": "Makes protective equipment and workwear, and sells through distributors in many countries.",
+  "good_to_know": "Ask for the distributor nearest to you.",
+  "url": "https://www.dromex.co.za/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

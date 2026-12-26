@@ -136,7 +136,7 @@ function card(x){
   const box=el("div",{className:"details",id:x.id+"--more",hidden:!opened.has(x.id)},
     el("div",{className:"fields"},field(x,"next","Next step",{placeholder:"For example, ask for two quotes"}),field(x,"who","Who is doing it"),field(x,"amount","Amount you ask for"),field(x,"closes","Deadline",{type:"date"}),field(x,"answer","Answer expected",{type:"date"}),field(x,"notes","Notes",{rows:3})),
     papers(x),
-    el("p",{className:"help"},el("b",{},"Help: "),el("a",{href:`applying-for-${k.page}.html`},k.one+" guide"),", ",el("a",{href:`resources.html?for=${k.category}`},"templates"),", ",el("a",{href:`find-help.html?for=${k.category}`},"free and paid help"),", ",el("a",{href:"paperwork-by-country.html"},"paperwork by country")),
+    el("p",{className:"help"},el("b",{},"Help: "),el("a",{href:`applying-for-${k.page}.html`},k.one+" guide"),", ",el("a",{href:`resources.html?for=${k.category}`},"templates"),", ",el("a",{href:`find-help.html?for=${k.category}`},"free and paid providers"),", ",el("a",{href:"paperwork-by-country.html"},"paperwork by country")),
     el("div",{className:"actions"},x.closes?el("button",{type:"button",onclick:()=>calendar([x])},"Add deadline to calendar"):"",x.listing?el("a",{className:"btn",href:"./#"+x.id},"See our listing"):""));
   const more=el("button",{type:"button","aria-controls":box.id});
   const open=on=>{box.hidden=!on;on?opened.add(x.id):opened.delete(x.id);more.textContent=on?"Close":"Plan and papers";more.setAttribute("aria-expanded",on)};

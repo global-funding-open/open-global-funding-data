@@ -1,0 +1,26 @@
+{
+  "id": "rhcs-relief-kits",
+  "title": "Relief, hygiene and medical kits, Kenya",
+  "provider": "Revolution Healthcare Solutions",
+  "need": "goods",
+  "cost": "ask",
+  "summary": "Hygiene, shelter, first aid and medical kits, blankets and lanterns for NGOs and health centres.",
+  "good_to_know": "Delivers in Kenya and nearby countries. Installs medical devices and trains staff.",
+  "url": "https://rhcs.co.ke/humanitarian-relief",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

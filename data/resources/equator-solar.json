@@ -1,0 +1,30 @@
+{
+  "id": "equator-solar",
+  "title": "Solar power for NGOs and offices, Uganda",
+  "provider": "Equator Solar",
+  "need": "equipment",
+  "cost": "ask",
+  "summary": "Plans, installs and repairs solar and battery systems for clinics, field offices and public buildings.",
+  "good_to_know": "Ask who looks after the system once your project ends.",
+  "url": "https://equatorsolargroup.com/sectors/institutions-development/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

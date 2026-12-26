@@ -162,7 +162,7 @@ function speaks(g){
 function help(g){
   const k=kindOf(g),picked=$("country").value,own=g.geography.countries||[],c=NAMES[picked]?picked:own.length===1&&!g.geography.regions?own[0]:"";
   return el("p",{className:"help"},el("b",{},k.category==="tender"?"Get ready to bid: ":"Get ready to apply: "),"read the ",el("a",{href:"applying-for-"+k.page+".html"},k.one+" guide"),", or find ",
-    el("a",{href:"find-help.html?for="+k.category+(c?"&country="+c:"")},"free and paid help"+(c?" for "+NAMES[c]:"")),".")}
+    el("a",{href:"find-help.html?for="+k.category+(c?"&country="+c:"")},"free and paid providers"+(c?" for "+NAMES[c]:"")),".")}
 // The tracker page, tracker.html, reads what is stored here. It keeps only what it knows, and adds the papers to collect.
 const tracked=()=>{try{const d=JSON.parse(store.get("tracker"));return d&&Array.isArray(d.items)?d:{items:[],backup:0}}catch{return{items:[],backup:0}}};
 function trackButton(g){

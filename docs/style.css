@@ -173,6 +173,7 @@ button:hover,.btn:hover{border-color:var(--main)}
 .trackinfo{font-size:.875rem;margin-top:8px}
 .prose .actions+.group{margin-top:16px}
 .pick .full{grid-column:1/-1}
+.prose .help-table[hidden],.tiles[hidden]{display:none}
 .help-table{width:100%;border-collapse:collapse;margin:8px 0;scroll-margin-top:12px}
 .help-table th,.help-table td{padding:12px 12px 12px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400;font-size:.9375rem;overflow-wrap:anywhere}
 .help-table thead th{color:var(--mute);font-size:.875rem;font-weight:600;border-top:0}
@@ -202,6 +203,7 @@ button:hover,.btn:hover{border-color:var(--main)}
 .links .wide,.links a:not(.btn),#submitlink{display:none}
 }
 @media(max-width:479px){
+#hublink,#providerlink,#trackerlink{padding-inline:9px}
 .search{flex-wrap:wrap}
 .search input{flex-basis:100%}
 #country{flex:1 1 0}
@@ -248,3 +250,5 @@ button:hover,.btn:hover{border-color:var(--main)}
 .calc .main{font-weight:700}
 .calc .plan dl div{justify-content:flex-start}
 .calc .plan dt{flex:0 0 132px;font-weight:600}
+.links a{white-space:nowrap}
+@media(max-width:719px){.pick{grid-template-columns:1fr 1fr}.pick .full{grid-column:1/-1}.pick select{width:100%;min-width:0}}

@@ -1,0 +1,35 @@
+{
+  "id": "safety-hub-kenya",
+  "title": "Safety gear and uniforms, Kenya",
+  "provider": "Safety Hub",
+  "need": "goods",
+  "cost": "paid",
+  "price": "From KSh 1,700 for safety boots, KSh 150 for helmets",
+  "summary": "Boots, helmets, gloves, fire equipment and first aid kits. Sews uniforms in Nairobi with your logo.",
+  "good_to_know": "Lower prices start at 10 pieces. It accepts purchase orders from companies and schools.",
+  "url": "https://www.safetyhub.co.ke/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE",
+    "UG",
+    "TZ",
+    "RW"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,36 +1,41 @@
 <!doctype html>
 <html lang="en">
 <head>
-<title>Find help with funding, free and paid | __SHORT_NAME__</title>
-<!--description: Free and paid help before you apply and after you win: registration, proposal writing, audits, bid bonds, payroll, translation and more in Africa.-->
+<title>Find providers, free and paid | __SHORT_NAME__</title>
+<!--description: Free and paid services for before you apply and after you win: registration, proposal writing, audits, bid bonds, payroll, translation and more in Africa.-->
 __HEAD__
 </head>
 <body>
 __HEADER__
 <main class="wrap prose">
 <p class="sub"><a href="resources.html">Resources</a></p>
-<h1>Find help, free and paid</h1>
-<p>Services and products for before you apply and after you win. Choose a filter, or type what you need.</p>
+<h1>Find providers, free and paid</h1>
+<p>For before you apply and after you win. Search, filter, or choose a service below.</p>
 <form class="filters pick" id="pick" aria-label="Filters" data-step="15" hidden>
-<div class="full"><label for="search">Search</label><input type="search" id="search" placeholder="Try audit, bid bond or translation" autocomplete="off"></div>
-<div><label for="stage">When</label><select id="stage" data-any="Before or after"></select></div>
-<div><label for="need">Kind of help</label><select id="need" data-any="Any kind"></select></div>
+<div class="full"><label for="search">Search</label><input type="search" id="search" placeholder="Try supplies, audit or translation" autocomplete="off"></div>
+<div><label for="need">Service</label><select id="need" data-any="Any service"></select></div>
 <div><label for="country">Country</label><select id="country" data-any="Any country"></select></div>
 <div><label for="cost">Cost</label><select id="cost" data-any="Free or paid"></select></div>
+<div><label for="stage">When</label><select id="stage" data-any="Before or after"></select></div>
 <div><label for="for">Type of funding</label><select id="for" data-any="Any type"></select></div>
 </form>
 <div class="bar" id="found" hidden><p id="count" role="status"></p><button type="button" id="clear" class="plain">Clear all</button></div>
+<ul class="tiles" id="kinds" hidden>
+__KINDS__
+</ul>
 <table class="help-table" id="find">
-<thead><tr><th scope="col">Service</th><th scope="col">What it does</th><th scope="col">When</th><th scope="col">Where</th><th scope="col">Cost</th></tr></thead>
+<thead><tr><th scope="col">Provider</th><th scope="col">What it does</th><th scope="col">When</th><th scope="col">Where</th><th scope="col">Cost</th></tr></thead>
 <tbody>
 __ROWS__
 </tbody>
 </table>
 <div class="actions"><button type="button" id="more" hidden>Show more</button></div>
+<h2>Need something that is not here?</h2>
+<p>Email <a href="mailto:hello@sowco.co.uk?subject=I%20need%20a%20provider">hello@sowco.co.uk</a> and tell us what you need and in which country. We will try to find someone.</p>
 <h2>Before you pay anyone</h2>
 <p>Read our short guide to <a href="resources.html#pay-for-help">paying someone to help you</a>. Never pay a share of the grant to a writer unless the funder allows it.</p>
-<p>Do you know a service that belongs here? <a href="contribute.html#service">Suggest it</a>. Is something wrong? <a href="contribute.html#report">Tell us</a>.</p>
-<p class="note">We checked each service on its own website. We earn nothing from them, and nobody pays to be listed. Being here is not a recommendation, so compare prices and ask for a written quote. Loans and guarantees cost money and can go wrong, so read the terms first.</p>
+<p>Do you offer a service, or know someone good? <a href="contribute.html#service">Suggest a provider</a>. It is free, and we check each one before we add it. Is something wrong? <a href="contribute.html#report">Tell us</a>.</p>
+<p class="note">We checked each provider on its own website. We earn nothing from them, and nobody pays to be listed. Being here is not a recommendation, so compare prices and ask for a written quote. Loans and guarantees cost money and can go wrong, so read the terms first.</p>
 </main>
 __FOOTER__
 <script type="application/json" id="choices">__CHOICES_JSON__</script>

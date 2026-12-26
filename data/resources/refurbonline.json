@@ -1,0 +1,34 @@
+{
+  "id": "refurbonline",
+  "title": "Used laptops with a discount for non-profits",
+  "provider": "Refurb Online",
+  "need": "equipment",
+  "cost": "paid",
+  "price": "From R7,243.85 for a business laptop",
+  "summary": "Used laptops, desktops and screens with a one-year warranty, sent across South Africa.",
+  "good_to_know": "Registered non-profits and schools get up to 10% off. Ask before you pay.",
+  "url": "https://refurbonline.co.za/",
+  "takes": "2 to 5 working days after sending",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

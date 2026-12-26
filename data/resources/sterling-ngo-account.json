@@ -1,0 +1,32 @@
+{
+  "id": "sterling-ngo-account",
+  "title": "Free bank account for NGOs, Nigeria",
+  "provider": "Sterling Bank",
+  "need": "bank",
+  "cost": "free",
+  "summary": "An account for registered NGOs with no transaction fees and no minimum balance.",
+  "good_to_know": "The page has no date, so confirm at a branch that it is still free.",
+  "url": "https://sterling.ng/?p=91094",
+  "bring": [
+    "Opening form, filled in by the chair and secretary",
+    "Constitution or memorandum and articles",
+    "Certificate of registration",
+    "Sealed resolution that names who can sign",
+    "ID and two passport photos for each person who signs"
+  ],
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

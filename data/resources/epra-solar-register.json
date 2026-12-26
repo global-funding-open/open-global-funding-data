@@ -1,0 +1,29 @@
+{
+  "id": "epra-solar-register",
+  "title": "Registered solar installers, Kenya",
+  "provider": "Energy and Petroleum Regulatory Authority",
+  "need": "equipment",
+  "cost": "paid",
+  "price": "Each installer sets a price",
+  "summary": "The official registers of solar contractors and technicians.",
+  "good_to_know": "Check that a company is on the register before you accept its quotation.",
+  "url": "https://epra.go.ke/renewable-energy-registers",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

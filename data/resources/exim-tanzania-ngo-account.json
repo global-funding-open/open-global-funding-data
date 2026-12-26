@@ -1,0 +1,25 @@
+{
+  "id": "exim-tanzania-ngo-account",
+  "title": "Bank account for NGOs, Tanzania",
+  "provider": "Exim Bank Tanzania",
+  "need": "bank",
+  "cost": "ask",
+  "summary": "A current account for NGOs. Transfers from inside Tanzania come in free.",
+  "good_to_know": "The page names no amounts. Ask about the opening balance and the monthly fee.",
+  "url": "https://eximbank.co.tz/business/transaction-banking/ngo-current-account",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "TZ"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

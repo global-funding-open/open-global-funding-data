@@ -1,0 +1,28 @@
+{
+  "id": "kebs-product-mark",
+  "title": "Quality mark for a product, Kenya",
+  "provider": "Kenya Bureau of Standards",
+  "need": "make",
+  "cost": "paid",
+  "price": "Diamond Mark: KSh 55,000 a year for each product, plus VAT",
+  "summary": "Officers visit your workshop and test your product before they give a mark.",
+  "good_to_know": "The price is for the Diamond Mark. Ask what other permits cost a small business. You also pay for the visit.",
+  "url": "https://kebs.org/?p=2322",
+  "for_types": [
+    "voucher",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

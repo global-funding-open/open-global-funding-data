@@ -1,0 +1,28 @@
+{
+  "id": "balbus-food-machines",
+  "title": "Machines to process food, Nigeria",
+  "provider": "Balbus Nigeria",
+  "need": "equipment",
+  "cost": "ask",
+  "summary": "Machines for cassava, garri, palm oil, rice, flour and fruit.",
+  "good_to_know": "Ask about installation, spare parts and training before you pay.",
+  "url": "https://www.balbusnigeria.com/food-processing-equipment",
+  "for_types": [
+    "subsidy",
+    "voucher",
+    "tender",
+    "grant"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

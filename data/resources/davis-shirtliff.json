@@ -1,0 +1,36 @@
+{
+  "id": "davis-shirtliff",
+  "title": "Water pumps and solar pumping",
+  "provider": "Davis & Shirtliff",
+  "need": "equipment",
+  "cost": "ask",
+  "summary": "Supplies borehole pumps, solar pumps and water equipment. Has worked on projects for aid organisations.",
+  "good_to_know": "Ask who does the repairs near you, and for how long parts are guaranteed.",
+  "url": "https://davisandshirtliff.com/water-pump-projects",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "KE",
+    "UG",
+    "TZ",
+    "ZM",
+    "RW",
+    "SS",
+    "CD",
+    "ZW",
+    "SN",
+    "BI"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

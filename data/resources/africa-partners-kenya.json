@@ -3,6 +3,10 @@
   "title": "Grant writing and project management",
   "provider": "Africa Partners",
   "need": "proposal",
+  "also": [
+    "results",
+    "money"
+  ],
   "cost": "ask",
   "summary": "Nairobi firm that helps with proposals, running projects, evaluation and Kenyan tax returns.",
   "good_to_know": "It has worked in Uganda, Rwanda, South Sudan, Mozambique, Zambia and Gabon too.",

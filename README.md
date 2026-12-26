@@ -55,7 +55,7 @@ Each template, registration or service is one JSON file in `data/resources/`, in
 - Registrations and services show in the table on `find-help.html`, with filters. Both pages share `docs/find.js`.
 - Every item also shows, or is linked, in the long guide for each type of funding in `for_types`. The six long guides are `docs/applying-for-*.html`.
 
-`need` is one of the headings in `config/resources.json`. A heading without items is not offered as a filter, so it can wait there until there is a provider. `stages` says when an item helps: `before` you apply, `after` you win, or both. Items for after a win also show on `after-you-win.html`.
+`need` is one of the headings in `config/resources.json`. A heading without items is not offered as a filter, so it can wait there until there is a provider. A heading can hold any number of providers: add one file for each. If one provider belongs under several headings, list the others in `also`. `stages` says when an item helps: `before` you apply, `after` you win, or both. Items for after a win also show on `after-you-win.html`.
 
 ## Add a calculator
 
