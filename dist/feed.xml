@@ -4,7 +4,7 @@
     <title>Open Global Funding Data</title>
     <link>https://funding.sowco.co.uk/</link>
     <description>Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:14:44 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:21:27 +0000</lastBuildDate>
     <item>
       <title>Fellowship for research on violence against women and children (Sexual Violence Research Initiative (SVRI) and Kering Foundation)</title>
       <link>https://funding.sowco.co.uk/#svri-early-career-fellowship-2027</link>
@@ -342,30 +342,6 @@
       <guid isPermaLink="false">vivatech-africatech-prize-2027</guid>
     </item>
     <item>
-      <title>Employment Allowance: UK (HM Revenue &amp; Customs)</title>
-      <link>https://funding.sowco.co.uk/#uk-employment-allowance</link>
-      <description>Lowers the National Insurance that small employers and charities pay for their staff each tax year.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>subsidy</category>
-      <guid isPermaLink="false">uk-employment-allowance</guid>
-    </item>
-    <item>
-      <title>Boiler Upgrade Scheme: England and Wales (UK Government (GOV.UK))</title>
-      <link>https://funding.sowco.co.uk/#uk-boiler-upgrade-scheme</link>
-      <description>Money off a heat pump or biomass boiler when you replace oil, gas, LPG or electric heating in a home or a building used for your business.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>subsidy</category>
-      <guid isPermaLink="false">uk-boiler-upgrade-scheme</guid>
-    </item>
-    <item>
-      <title>Apprenticeship training costs: England (UK Government (GOV.UK))</title>
-      <link>https://funding.sowco.co.uk/#uk-apprenticeship-training-funding</link>
-      <description>The government pays most or all of the training and assessment costs when a smaller employer takes on an apprentice.</description>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <category>subsidy</category>
-      <guid isPermaLink="false">uk-apprenticeship-training-funding</guid>
-    </item>
-    <item>
       <title>Türkiye Scholarships: general programme (Türkiye Scholarships)</title>
       <link>https://funding.sowco.co.uk/#turkiye-scholarships-2027</link>
       <description>Study in Türkiye for a bachelor's, master's or doctoral degree. The award covers tuition, a monthly allowance, health insurance and, in most cases, a place to live.</description>
@@ -404,6 +380,30 @@
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <category>subsidy</category>
       <guid isPermaLink="false">sa-emia-export-marketing</guid>
+    </item>
+    <item>
+      <title>Agro-Processing Support Scheme: South Africa (Department of Trade, Industry and Competition (the dtic))</title>
+      <link>https://funding.sowco.co.uk/#sa-agro-processing-support-scheme</link>
+      <description>Pays back part of the cost of machinery and other investment for businesses that turn farm and forest products into food, furniture, fibre, feed, fertiliser or essential oils.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>subsidy</category>
+      <guid isPermaLink="false">sa-agro-processing-support-scheme</guid>
+    </item>
+    <item>
+      <title>Right Sharing women's group loan fund: Kenya (Right Sharing of World Resources)</title>
+      <link>https://funding.sowco.co.uk/#rswr-kenya-womens-groups-2026</link>
+      <description>Free training, then a grant that lets a women's group set up its own shared loan fund for members' small businesses.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>grant</category>
+      <guid isPermaLink="false">rswr-kenya-womens-groups-2026</guid>
+    </item>
+    <item>
+      <title>Land mapping and water user groups: Nigeria (Federal Ministry of Water Resources and Sanitation, Nigeria)</title>
+      <link>https://funding.sowco.co.uk/#nigeria-irrigation-water-users-2027</link>
+      <description>The water ministry is looking for a consulting firm to map farmland and strengthen the groups that manage irrigation water. The work lasts 36 months.</description>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <category>tender</category>
+      <guid isPermaLink="false">nigeria-irrigation-water-users-2027</guid>
     </item>
   </channel>
 </rss>
