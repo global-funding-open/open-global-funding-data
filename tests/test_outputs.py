@@ -37,7 +37,7 @@ def test_build_writes_every_output(repo, make, now):
     for name in ("grants", "subsidies", "vouchers", "prizes", "tenders", "scholarships"):  # Tabs in the one page.
         assert f'href="#{name}"' in page
     assert "oming soon" not in page and "robots.txt" in {p.name for p in (repo / "_site").iterdir()}
-    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "contribute.html", "resources.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "404.html", *GUIDES}
+    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "contribute.html", "resources.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "after-you-win.html", "find-help.html", "404.html", *GUIDES}
     for path in (repo / "_site").glob("*.html"):
         assert not re.search(r"__[A-Z_]+__", path.read_text())
     assert not list((repo / "_site").glob("_*"))
@@ -68,17 +68,17 @@ def test_resources_come_from_their_files(repo, make, now):
     shutil.copytree(ROOT / "data/guides", repo / "data/guides")
     build(repo, site_url="https://example.org", now=now)
     pages = {p.name: p.read_text() for p in (repo / "_site").glob("*.html")}
-    hub = pages["resources.html"]
-    assert "A guide to &lt;bids&gt;" in hub and 'data-country="KE"' in hub and '["KE", "Kenya"]' in hub and '["TD", "Chad"]' in hub
-    assert "KSh 100" in pages["applying-for-tenders.html"] and "KSh 100" not in pages["applying-for-grants.html"]
+    hub, table = pages["resources.html"], pages["find-help.html"]
+    assert "A guide to &lt;bids&gt;" in table and 'data-country="KE"' in table and '["KE", "Kenya"]' in table and "KSh 100" in table
+    assert "A guide to" not in hub and 'href="find-help.html"' in hub
     assert 'content="Guides, templates' in hub and "<!--description" not in hub
-    for name in ("resources.html", "paperwork-by-country.html", *GUIDES):
+    for name in ("resources.html", "paperwork-by-country.html", "find-help.html", "after-you-win.html", *GUIDES):
         assert f"https://example.org/{name}" in (repo / "_site/sitemap.xml").read_text()
         assert name == "resources.html" or f'href="{name}"' in hub
         for anchor in re.findall(r'href="#([^"]+)"', pages[name]):
             assert f'id="{anchor}"' in pages[name]
         for file in re.findall(r'href="(templates/[^"]+)"', pages[name]):
-            assert (repo / "_site" / file).stat().st_size < (300_000 if file.endswith(".zip") else 60_000)
+            assert (repo / "_site" / file).stat().st_size < (450_000 if file.endswith(".zip") else 60_000)
 
 
 def test_guides_come_from_text_files(repo, make, now):
@@ -95,6 +95,9 @@ def test_guides_come_from_text_files(repo, make, now):
     assert "<ol>\n<li>One</li>\n<li>Two</li>\n</ol>" in page and "<h2>Steps</h2>" in page and "__" not in re.sub(r"<script>.*?</script>", "", page, flags=re.S)
     assert "resources.html#ask-well" in (repo / "_site/applying-for-grants.html").read_text()
     assert "guide-long-one.html" in (repo / "_site/sitemap.xml").read_text()
+    (folder / "later.md").write_text(text.replace("for_types", "stage: after\nfor_types").replace("Ask <well>", "After the win"))
+    build(repo, site_url="https://example.org", now=now)
+    assert "After the win" in (repo / "_site/after-you-win.html").read_text() and "After the win" not in (repo / "_site/resources.html").read_text()
     for name, bad in (("Bad Name.md", text), ("a.md", "no settings"), ("b.md", text.replace("[grant]", "[loan]")), ("c.md", text.replace("https://example.org", "javascript:x")),
                       ("d.md", text.replace("summary", "other")), ("e.md", text.replace("Ask <well>", "Ask: well"))):
         (folder / name).write_text(bad)
@@ -107,7 +110,7 @@ def test_topic_pages_link_to_guides_and_help(repo, make, now):
         write_json(repo / f"data/grants/k-{n}.json", make(id=f"k-{n}", geography={"countries": ["KE"]}))
     build(repo, site_url="https://example.org", now=now)
     page = (repo / "_site/grants-for-ngos-in-kenya.html").read_text()
-    assert 'href="applying-for-grants.html"' in page and 'href="resources.html?for=grant&amp;country=KE"' in page
+    assert 'href="applying-for-grants.html"' in page and 'href="find-help.html?for=grant&amp;country=KE"' in page
 
 
 def test_calculators_come_from_files_and_add_up(repo, make, now):

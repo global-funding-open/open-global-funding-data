@@ -1,0 +1,24 @@
+{
+  "id": "centenary-order-finance",
+  "title": "Purchase order finance, Uganda",
+  "provider": "Centenary Bank",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Up to 80% of what an order costs to deliver, for up to 180 days.",
+  "good_to_know": "The bank asks for property or stock as security.",
+  "url": "https://www.centenarybank.co.ug/subcategory/local-purchase-order-finance/56/9",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

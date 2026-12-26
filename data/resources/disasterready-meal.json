@@ -1,0 +1,23 @@
+{
+  "id": "disasterready-meal",
+  "title": "Free course: measuring results",
+  "provider": "DisasterReady",
+  "need": "results",
+  "cost": "free",
+  "summary": "The basics of monitoring, evaluation and learning, with a certificate. In English, French and Spanish.",
+  "good_to_know": "You need a free account.",
+  "url": "https://disasterready.org/meal-certificate",
+  "takes": "About 4.5 hours",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

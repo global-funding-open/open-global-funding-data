@@ -1,0 +1,29 @@
+{
+  "id": "template-cv",
+  "title": "CV for funding, tenders and scholarships",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Two pages with prompts, including a table of similar jobs for tenders.",
+  "url": "templates/cv.docx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "grant",
+    "voucher",
+    "subsidy",
+    "prize",
+    "tender",
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

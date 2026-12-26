@@ -1,0 +1,24 @@
+{
+  "id": "template-pitch-deck",
+  "title": "Pitch slides",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Ten slides with a hint in the notes under each one. Add your own photos and words.",
+  "url": "templates/pitch-deck.pptx",
+  "takes": "Half a day",
+  "for_types": [
+    "prize",
+    "grant"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

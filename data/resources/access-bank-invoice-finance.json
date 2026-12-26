@@ -1,0 +1,23 @@
+{
+  "id": "access-bank-invoice-finance",
+  "title": "Invoice and contract finance, Nigeria",
+  "provider": "Access Bank",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Cash for suppliers who are waiting for a large buyer to pay an accepted invoice.",
+  "good_to_know": "Only for suppliers of buyers the bank has chosen. Ask if yours is one of them.",
+  "url": "https://accessbankplc.com/corporate/products-services/supply-chain-finance",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

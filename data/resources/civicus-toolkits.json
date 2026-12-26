@@ -14,5 +14,9 @@
     "Community groups & CBOs",
     "Registered NGOs & Non-profits"
   ],
+  "stages": [
+    "before",
+    "after"
+  ],
   "last_verified_on": "2026-12-26"
 }

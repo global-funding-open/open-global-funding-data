@@ -1,22 +1,40 @@
 {
-  "_note": "Headings on the Resources page, in order. Each file in data/resources/ names one of them in `need`.",
+  "_note": "Kinds of resource, in order. Each file in data/resources/ names one of them in `need`. The first four, and `more`, show on the Resources page. The others show in the table on the Find help page.",
   "needs": {
-    "template": "Documents, checklists and folders",
+    "template": "Documents and checklists",
     "example": "Finished examples",
     "spreadsheet": "Spreadsheets",
     "calculator": "Calculators",
-    "register": "Get registered",
-    "supplier": "Supplier numbers, tax and official IDs",
-    "money": "Budgets, accounts and auditors",
-    "writing": "Courses, coaching and guides",
-    "bids": "Help with tenders and bids",
-    "legal": "Legal help, policies and volunteers",
-    "study": "Studying and language tests",
+    "register": "Registration and licences",
+    "supplier": "Tax papers and supplier numbers",
+    "legal": "Legal help, patents and policies",
+    "proposal": "Writing and reviewing proposals",
+    "bids": "Tenders and bids",
+    "design": "Design, pitch and video",
+    "writing": "Courses, mentors and advice",
+    "sponsor": "Holding funds for groups without registration",
+    "make": "Making and testing products",
+    "finance": "Guarantees, loans and cash for contracts",
+    "bank": "Bank accounts and payments",
+    "money": "Accountants, auditors and bookkeeping",
+    "staff": "Hiring, payroll and volunteers",
+    "goods": "Goods, equipment and repairs",
+    "transport": "Customs, shipping and vehicles",
+    "print": "Printing, events and media",
+    "results": "Surveys, monitoring and evaluation",
+    "cover": "Insurance and safety",
+    "software": "Software, websites and internet",
+    "language": "Translation",
+    "study": "Studying and scholarships",
     "more": "Videos, events and other tools"
   },
   "costs": {
     "free": "Free",
     "paid": "Paid",
     "ask": "Price not stated"
+  },
+  "stages": {
+    "before": "Before you apply",
+    "after": "After you win"
   }
 }

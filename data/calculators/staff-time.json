@@ -1,0 +1,70 @@
+{
+  "title": "How much of a salary can the grant pay?",
+  "summary": "Work out the cost of a person who spends only part of their time on the project.",
+  "order": 230,
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "inputs": [
+    {
+      "name": "salary",
+      "label": "Salary each month, before tax",
+      "value": 900,
+      "kind": "money"
+    },
+    {
+      "name": "extra",
+      "label": "What the employer pays on top",
+      "value": 12,
+      "kind": "percent",
+      "hint": "Pension, social security and insurance"
+    },
+    {
+      "name": "time",
+      "label": "Time on this project",
+      "value": 40,
+      "kind": "percent"
+    },
+    {
+      "name": "months",
+      "label": "Months",
+      "value": 10,
+      "kind": "number"
+    }
+  ],
+  "results": [
+    {
+      "name": "full",
+      "label": "Full cost each month",
+      "formula": "salary * (1 + extra / 100)",
+      "kind": "money"
+    },
+    {
+      "name": "part",
+      "label": "This project's part each month",
+      "formula": "full * time / 100",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "total",
+      "label": "Total for the project",
+      "formula": "part * months",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Keep a timesheet that shows the same share of time. One person cannot be paid for more than 100% across all your funders."
+}

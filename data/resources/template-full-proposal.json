@@ -1,0 +1,23 @@
+{
+  "id": "template-full-proposal",
+  "title": "Full project proposal",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Thirteen sections with a prompt under each one, for funders who have no form of their own.",
+  "url": "templates/full-proposal.docx",
+  "takes": "3 to 5 days",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

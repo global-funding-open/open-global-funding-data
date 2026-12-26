@@ -1,0 +1,24 @@
+{
+  "id": "template-timesheet",
+  "title": "Monthly timesheet",
+  "provider": "SowCo",
+  "need": "spreadsheet",
+  "cost": "free",
+  "summary": "Hours for each project and the share of time, for staff paid by more than one funder.",
+  "url": "templates/timesheet.xlsx",
+  "takes": "5 minutes a week",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

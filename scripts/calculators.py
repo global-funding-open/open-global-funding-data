@@ -9,7 +9,7 @@ from jsonschema import Draft202012Validator
 
 from common import ROOT, load_records, read_json
 
-FUNCTIONS = {"max": (2, max), "min": (2, min), "up": (1, math.ceil)}
+FUNCTIONS = {"max": (2, max), "min": (2, min), "up": (1, lambda x: math.ceil(x - 1e-9))}  # Forgives tiny rounding errors, like the page does.
 SIGNS = {ast.Add: lambda a, b: a + b, ast.Sub: lambda a, b: a - b, ast.Mult: lambda a, b: a * b, ast.Div: lambda a, b: a / b}
 
 
@@ -55,7 +55,7 @@ def check_calculators(root=ROOT):
     if not records:
         return []
     schema, shared = (read_json(root / "schema" / f"{name}.schema.json") for name in ("calculator", "resource"))
-    for field in ("for_types", "for_applicants"):  # The same choices as every other resource.
+    for field in ("for_types", "for_applicants", "stages"):  # The same choices as every other resource.
         schema["properties"][field] = shared["properties"][field]
     validator, problems = Draft202012Validator(schema), []
     for path, item in records.items():
@@ -77,7 +77,7 @@ def as_resource(calculator):
     """How a calculator is listed on the Resources page."""
     return {"id": f"calculator-{calculator['id']}", "title": calculator["title"], "provider": "", "need": "calculator", "cost": "free",
             "summary": calculator["summary"], "url": f"calculators.html#{calculator['id']}",
-            "for_types": calculator["for_types"], "for_applicants": calculator["for_applicants"]}
+            "for_types": calculator["for_types"], "for_applicants": calculator["for_applicants"], "stages": calculator.get("stages", ["before"])}
 
 
 def show(calculator):

@@ -1,0 +1,25 @@
+{
+  "id": "template-closing-checklist",
+  "title": "Closing checklist",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "What to do in the last three months of a grant or project, and how to turn it into the next one.",
+  "url": "templates/closing-checklist.docx",
+  "takes": "Use over 3 months",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

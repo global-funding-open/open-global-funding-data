@@ -1,0 +1,30 @@
+{
+  "id": "coop-order-finance",
+  "title": "Order and invoice finance, Kenya",
+  "provider": "Co-operative Bank of Kenya",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Up to 60% of the value of a purchase order, or up to 80% of an invoice you are waiting to be paid for.",
+  "good_to_know": "You need an active account. The smallest loan is KES 50,000.",
+  "url": "https://www.co-opbank.co.ke/external-links/lpo-financing/",
+  "bring": [
+    "Tax compliance certificate",
+    "Accounts for three years",
+    "Board resolution",
+    "Application form"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

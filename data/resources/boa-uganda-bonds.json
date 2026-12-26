@@ -1,0 +1,34 @@
+{
+  "id": "boa-uganda-bonds",
+  "title": "Bid and performance bonds, Uganda",
+  "provider": "Bank of Africa Uganda",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Bid bonds, performance bonds, advance payment guarantees and retention bonds for businesses.",
+  "good_to_know": "Start early, because the list of papers is long.",
+  "url": "https://boauganda.com/bankug/business-banking/sme-guarantees-bonds-and-indemnities/",
+  "bring": [
+    "Application form",
+    "Tender or contract papers",
+    "Proof of past contracts",
+    "12 months of bank statements and your accounts",
+    "Directors' IDs and photos",
+    "Tax number and tax clearance",
+    "Trading licence"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

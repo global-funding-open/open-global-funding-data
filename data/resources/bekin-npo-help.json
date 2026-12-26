@@ -1,0 +1,27 @@
+{
+  "id": "bekin-npo-help",
+  "title": "Registration and yearly reports, South Africa",
+  "provider": "Bekin Consulting",
+  "need": "register",
+  "cost": "paid",
+  "price": "R1,290 to register, from R750 for the yearly report",
+  "summary": "Registers a non-profit company with both offices and sends in the yearly non-profit report.",
+  "good_to_know": "You can do both yourself for less. The free offices are in this list too.",
+  "url": "https://www.bekinconsulting.co.za/npo-funding-proposal/",
+  "takes": "10 to 15 working days",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

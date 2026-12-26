@@ -1,0 +1,21 @@
+{
+  "id": "template-scholarship-emails",
+  "title": "Scholarship emails",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Six short emails: ask a professor to supervise you, check if you qualify, accept, ask about costs, a late visa, and after a no.",
+  "url": "templates/scholarship-emails.docx",
+  "takes": "10 minutes each",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

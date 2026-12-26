@@ -1,0 +1,24 @@
+{
+  "id": "absa-order-finance",
+  "title": "Order finance and bid bonds, Kenya",
+  "provider": "Absa Bank Kenya",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Unsecured finance for purchase orders up to KES 12 million, and bid bonds up to KES 6 million.",
+  "good_to_know": "Your business must be at least three years old.",
+  "url": "https://absabank.co.ke/business/get-a-business-loan",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

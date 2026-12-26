@@ -1,0 +1,29 @@
+{
+  "id": "template-hiring-pack",
+  "title": "Brief and contract for hired help",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "The brief to send when you ask for prices, and a short contract for a small job.",
+  "good_to_know": "For staff or big jobs, ask a lawyer or the labour office first.",
+  "url": "templates/hiring-pack.docx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher",
+    "prize",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

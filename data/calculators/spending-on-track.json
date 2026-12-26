@@ -1,0 +1,81 @@
+{
+  "title": "Is your spending on track?",
+  "summary": "Compare what you have spent with how far you are, and see what is left for each month.",
+  "order": 200,
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "inputs": [
+    {
+      "name": "budget",
+      "label": "Total budget",
+      "value": 24000,
+      "kind": "money"
+    },
+    {
+      "name": "spent",
+      "label": "Spent so far",
+      "value": 7000,
+      "kind": "money",
+      "hint": "Include bills you have received but not paid"
+    },
+    {
+      "name": "months",
+      "label": "Length of the project, in months",
+      "value": 12,
+      "kind": "number"
+    },
+    {
+      "name": "gone",
+      "label": "Months finished",
+      "value": 5,
+      "kind": "number"
+    }
+  ],
+  "results": [
+    {
+      "name": "expected",
+      "label": "Spent by now if it were even",
+      "formula": "budget * min(gone, months) / months",
+      "kind": "money"
+    },
+    {
+      "name": "share",
+      "label": "Share of the budget spent",
+      "formula": "spent / budget * 100",
+      "kind": "percent",
+      "main": true
+    },
+    {
+      "name": "time",
+      "label": "Share of the time gone",
+      "formula": "min(gone, months) / months * 100",
+      "kind": "percent"
+    },
+    {
+      "name": "left",
+      "label": "Money left",
+      "formula": "budget - spent",
+      "kind": "money"
+    },
+    {
+      "name": "monthly",
+      "label": "Left for each month to come",
+      "formula": "left / max(1, months - gone)",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Few projects spend evenly. A big gap is a reason to look, and to talk to the funder early, not a mistake by itself."
+}

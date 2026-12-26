@@ -21,5 +21,9 @@
     "SMEs & Small businesses",
     "Startups & Early-stage ventures"
   ],
+  "stages": [
+    "before",
+    "after"
+  ],
   "last_verified_on": "2026-12-26"
 }

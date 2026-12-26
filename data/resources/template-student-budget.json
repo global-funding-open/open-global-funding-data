@@ -1,0 +1,21 @@
+{
+  "id": "template-student-budget",
+  "title": "Student budget",
+  "provider": "SowCo",
+  "need": "spreadsheet",
+  "cost": "free",
+  "summary": "What you must pay before the first scholarship payment, and your money each month after that.",
+  "url": "templates/student-budget.xlsx",
+  "takes": "30 minutes",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

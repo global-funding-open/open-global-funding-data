@@ -1,0 +1,26 @@
+{
+  "id": "template-buying-forms",
+  "title": "Buying forms",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Request, reason for your choice, order and goods received. Four short forms that show you bought fairly.",
+  "url": "templates/buying-forms.docx",
+  "takes": "10 minutes for each purchase",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -55,7 +55,7 @@ const PAPERS={
   scholarship:["Entry rules checked","Transcripts and certificates","References asked for","Personal statement","Language test","Passport or ID"]};
 const NEXT={
   sent:["No answer yet? ","templates/emails-to-copy.docx","Email number 7 helps you follow up"],
-  won:["Congratulations. Start with the ","templates/first-30-days.docx","checklist for the first 30 days"],
+  won:["Congratulations. ","after-you-win.html","See what to do next"],
   no:["Ask what would have made it stronger. ","templates/emails-to-copy.docx","Email number 8 is ready to copy"]};
 const LIMITS={id:120,title:200,funder:200,url:500,next:300,who:100,amount:100,notes:4000};
 
@@ -136,9 +136,8 @@ function card(x){
   const box=el("div",{className:"details",id:x.id+"--more",hidden:!opened.has(x.id)},
     el("div",{className:"fields"},field(x,"next","Next step",{placeholder:"For example, ask for two quotes"}),field(x,"who","Who is doing it"),field(x,"amount","Amount you ask for"),field(x,"closes","Deadline",{type:"date"}),field(x,"answer","Answer expected",{type:"date"}),field(x,"notes","Notes",{rows:3})),
     papers(x),
-    el("p",{className:"help"},el("b",{},"Help: "),el("a",{href:`applying-for-${k.page}.html`},k.one+" guide"),", ",el("a",{href:`resources.html?for=${k.category}`},"templates and help"),", ",el("a",{href:"paperwork-by-country.html"},"paperwork by country")),
-    el("div",{className:"actions"},x.closes?el("button",{type:"button",onclick:()=>calendar([x])},"Add deadline to calendar"):"",x.listing?el("a",{className:"btn",href:"./#"+x.id},"See our listing"):"",
-      el("button",{type:"button",onclick:()=>{const i=data.items.indexOf(x);data.items.splice(i,1);write();render();tell(`Removed "${x.title}".`,false,()=>{data.items.splice(i,0,x);write(x);render()})}},"Remove")));
+    el("p",{className:"help"},el("b",{},"Help: "),el("a",{href:`applying-for-${k.page}.html`},k.one+" guide"),", ",el("a",{href:`resources.html?for=${k.category}`},"templates"),", ",el("a",{href:`find-help.html?for=${k.category}`},"free and paid help"),", ",el("a",{href:"paperwork-by-country.html"},"paperwork by country")),
+    el("div",{className:"actions"},x.closes?el("button",{type:"button",onclick:()=>calendar([x])},"Add deadline to calendar"):"",x.listing?el("a",{className:"btn",href:"./#"+x.id},"See our listing"):""));
   const more=el("button",{type:"button","aria-controls":box.id});
   const open=on=>{box.hidden=!on;on?opened.add(x.id):opened.delete(x.id);more.textContent=on?"Close":"Plan and papers";more.setAttribute("aria-expanded",on)};
   more.onclick=()=>open(box.hidden);open(opened.has(x.id));
@@ -149,8 +148,9 @@ function card(x){
     isDay(fresh)&&fresh!==x.closes?el("p",{className:"soon"},`Our list now says ${day(fresh)}. `,el("button",{type:"button",className:"plain",onclick:()=>{x.closes=fresh;write(x);render()}},"Use this date")):"",
     x.answer&&x.stage==="sent"?el("p",{},"Answer expected: "+day(x.answer)):"",
     el("p",{className:"nextline"},x.next?"Next: "+x.next:""),
-    n?el("p",{className:"help"},n[0],el("a",{href:n[1],download:""},n[2]),"."):"",
-    el("div",{className:"actions"},el("label",{htmlFor:pick,className:"stage"},"Stage"),stage,more,x.url?el("a",{className:"btn",href:x.url,target:"_blank",rel:"noopener"},"Official page"):""),box)}
+    n?el("p",{className:"help"},n[0],el("a",n[1].startsWith("templates/")?{href:n[1],download:""}:{href:n[1]+"#"+k.category},n[2]),"."):"",
+    el("div",{className:"actions"},el("label",{htmlFor:pick,className:"stage"},"Stage"),stage,more,x.url?el("a",{className:"btn",href:x.url,target:"_blank",rel:"noopener"},"Official page"):"",
+      el("button",{type:"button","aria-label":"Remove "+x.title,onclick:()=>{const i=data.items.indexOf(x);data.items.splice(i,1);write();render();tell(`Removed "${x.title}".`,false,()=>{data.items.splice(i,0,x);write(x);render()})}},"Remove")),box)}
 function render(focus){
   const by=(a,b)=>(a.closes||"9999").localeCompare(b.closes||"9999")||a.title.localeCompare(b.title);
   $("board").replaceChildren(...GROUPS.flatMap(([name,stages])=>{const mine=data.items.filter(x=>stages.includes(x.stage)).sort(by);

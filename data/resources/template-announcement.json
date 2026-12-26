@@ -1,0 +1,25 @@
+{
+  "id": "template-announcement",
+  "title": "Announcement of a win",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "A one-page text for the press or your website, and a short version for WhatsApp.",
+  "url": "templates/announcement.docx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "prize",
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

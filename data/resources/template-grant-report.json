@@ -1,0 +1,25 @@
+{
+  "id": "template-grant-report",
+  "title": "Grant report",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "For a progress report or a final report, with tables for activities, results, people and money.",
+  "url": "templates/grant-report.docx",
+  "takes": "1 to 2 days",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

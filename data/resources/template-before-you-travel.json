@@ -1,0 +1,20 @@
+{
+  "id": "template-before-you-travel",
+  "title": "Before you travel",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "A checklist for students, from the day you accept to your first weeks in the new country.",
+  "url": "templates/before-you-travel.docx",
+  "takes": "Use over 3 months",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

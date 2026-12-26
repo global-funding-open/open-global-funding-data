@@ -1,0 +1,26 @@
+{
+  "id": "template-grant-money-book",
+  "title": "Grant money book",
+  "provider": "SowCo",
+  "need": "spreadsheet",
+  "cost": "free",
+  "summary": "Write each payment once and see what is left on every budget line. Has an equipment list too.",
+  "url": "templates/grant-money-book.xlsx",
+  "takes": "30 minutes to set up",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

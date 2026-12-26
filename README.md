@@ -49,9 +49,13 @@ python -m http.server -d _site
 
 ## Add to the Resources page
 
-Each template, registration or service is one JSON file in `data/resources/`, in the format of `schema/resource.schema.json`. Add a file and it appears on `resources.html`, in the filters, and in the guide for each type of funding named in `for_types`. Check the facts on the provider's own website and put the date in `last_verified_on`. The headings are in `config/resources.json`. Templates are in `docs/templates/`. The six long guides are `docs/applying-for-*.html`.
+Each template, registration or service is one JSON file in `data/resources/`, in the format of `schema/resource.schema.json`. Check the facts on the provider's own website and put the date in `last_verified_on`.
 
-Set `need` to one of the headings in `config/resources.json`. Spreadsheets go under `spreadsheet`, finished examples under `example`, and videos, events and anything that fits nowhere else under `more`. To add a heading, add a line to that file. An empty heading is not shown.
+- Templates, spreadsheets and finished examples show on `resources.html`. The files themselves are in `docs/templates/`.
+- Registrations and services show in the table on `find-help.html`, with filters. Both pages share `docs/find.js`.
+- Every item also shows, or is linked, in the long guide for each type of funding in `for_types`. The six long guides are `docs/applying-for-*.html`.
+
+`need` is one of the headings in `config/resources.json`. A heading without items is not offered as a filter, so it can wait there until there is a provider. `stages` says when an item helps: `before` you apply, `after` you win, or both. Items for after a win also show on `after-you-win.html`.
 
 ## Add a calculator
 
@@ -78,7 +82,7 @@ A paragraph. **Bold**, and [a link](https://example.org).
 - A bullet
 ```
 
-It appears on `resources.html` and in the long guide for each type in `for_types`. A lower `order` comes first. Add `own_page: true` to give a longer guide its own page. Use `## ` for a heading and `1. ` for steps. Entries with a country also make the checklists on `paperwork-by-country.html`: use `takes` for the official time and `bring` for the papers to have ready.
+It appears on `resources.html` and in the long guide for each type in `for_types`. A lower `order` comes first. Add `stage: after` to show it on `after-you-win.html` instead. Add `own_page: true` to give a longer guide its own page. Use `## ` for a heading and `1. ` for steps. Entries with a country also make the checklists on `paperwork-by-country.html`: use `takes` for the official time and `bring` for the papers to have ready.
 
 ## Change the website
 

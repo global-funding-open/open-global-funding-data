@@ -19,6 +19,7 @@
     "bring": {"type": "array", "minItems": 1, "maxItems": 12, "items": {"type": "string", "minLength": 3, "maxLength": 160}, "description": "Papers the office asks for."},
     "for_types": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["grant", "subsidy", "voucher", "prize", "tender", "scholarship"]}},
     "for_applicants": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["Community groups & CBOs", "Registered NGOs & Non-profits", "SMEs & Small businesses", "Startups & Early-stage ventures", "Students & researchers"]}},
+    "stages": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"enum": ["before", "after"]}, "description": "When it helps: before you apply, after you win, or both. Left out means before."},
     "countries": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "pattern": "^[A-Z]{2}$"}, "description": "Leave out when it is not tied to one country."},
     "last_verified_on": {"type": "string", "format": "date"}
   }

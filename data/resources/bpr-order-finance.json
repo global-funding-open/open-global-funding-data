@@ -1,0 +1,25 @@
+{
+  "id": "bpr-order-finance",
+  "title": "Order and invoice finance, Rwanda",
+  "provider": "BPR Bank Rwanda",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Up to 70% of the cost of goods for an order, or up to 70% of an unpaid invoice.",
+  "good_to_know": "Order loans last up to 90 days, so check when your buyer really pays.",
+  "url": "https://bpr.rw/sme-banking/loans-sme",
+  "takes": "Within 10 days for an invoice",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "RW"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

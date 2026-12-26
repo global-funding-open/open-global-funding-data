@@ -172,6 +172,27 @@ button:hover,.btn:hover{border-color:var(--main)}
 .addpaper{display:flex;gap:8px;margin-top:8px;max-width:30em}
 .trackinfo{font-size:.875rem;margin-top:8px}
 .prose .actions+.group{margin-top:16px}
+.pick .full{grid-column:1/-1}
+.help-table{width:100%;border-collapse:collapse;margin:8px 0;scroll-margin-top:12px}
+.help-table th,.help-table td{padding:12px 12px 12px 0;border-top:1px solid var(--line);text-align:left;vertical-align:top;font-weight:400;font-size:.9375rem;overflow-wrap:anywhere}
+.help-table thead th{color:var(--mute);font-size:.875rem;font-weight:600;border-top:0}
+.help-table th a,.help-table strong{font-weight:600}
+.help-table th span{display:block;color:var(--mute);font-size:.875rem}
+.help-table th:first-child{width:25%}
+.help-table td:nth-child(2){width:37%}
+.help-table details{padding:0;font-size:.875rem}
+.help-table summary{padding:4px 0;font-weight:400;color:var(--main)}
+.help-table details[open]{padding-bottom:0}
+@media(max-width:719px){
+.help-table,.help-table tbody,.help-table tr:not([hidden]),.help-table th,.help-table td{display:block;width:auto!important}
+.help-table thead{display:none}
+.help-table tr{padding:14px 16px;margin-bottom:12px;border:1px solid var(--line);border-radius:8px}
+.help-table th,.help-table td{padding:0;border:0}
+.help-table td{margin-top:6px}
+.help-table td:nth-child(n+3)::before{content:attr(data-label) ": ";color:var(--mute)}
+.help-table td br{display:none}
+.help-table td:last-child strong::after{content:" "}
+}
 @media(max-width:479px){
 .prose .tiles{grid-template-columns:1fr 1fr}
 .tiles a{padding:10px 12px}

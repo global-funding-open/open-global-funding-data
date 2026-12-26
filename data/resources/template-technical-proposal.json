@@ -1,0 +1,23 @@
+{
+  "id": "template-technical-proposal",
+  "title": "Technical proposal for a tender",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "How you will do the work, set out so the buyer can give points quickly. Works as a method statement too.",
+  "url": "templates/technical-proposal.docx",
+  "takes": "2 to 3 days",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

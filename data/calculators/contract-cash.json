@@ -1,0 +1,101 @@
+{
+  "title": "How much cash do you need before you are paid?",
+  "summary": "For a contract or a subsidy that pays you later. See the gap you have to fill, and what a loan would cost.",
+  "order": 210,
+  "for_types": [
+    "tender",
+    "subsidy",
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "inputs": [
+    {
+      "name": "price",
+      "label": "Amount they will pay you",
+      "value": 30000,
+      "kind": "money"
+    },
+    {
+      "name": "cost",
+      "label": "What it costs you to deliver",
+      "value": 24000,
+      "kind": "money"
+    },
+    {
+      "name": "advance",
+      "label": "Paid to you at the start",
+      "value": 10,
+      "kind": "percent",
+      "hint": "Put 0 if nothing is paid first"
+    },
+    {
+      "name": "credit",
+      "label": "Your suppliers let you pay later",
+      "value": 20,
+      "kind": "percent",
+      "hint": "Share of your costs"
+    },
+    {
+      "name": "own",
+      "label": "Cash you can use",
+      "value": 5000,
+      "kind": "money"
+    },
+    {
+      "name": "days",
+      "label": "Days from paying your costs until they pay you",
+      "value": 90,
+      "kind": "number",
+      "hint": "Count the days until the money is really in the bank"
+    },
+    {
+      "name": "rate",
+      "label": "Interest on a loan, for each month",
+      "value": 3,
+      "kind": "percent"
+    }
+  ],
+  "results": [
+    {
+      "name": "first",
+      "label": "Paid to you at the start",
+      "formula": "price * advance / 100",
+      "kind": "money"
+    },
+    {
+      "name": "later",
+      "label": "Costs your suppliers let you pay later",
+      "formula": "cost * credit / 100",
+      "kind": "money"
+    },
+    {
+      "name": "gap",
+      "label": "Cash still missing",
+      "formula": "max(0, cost - first - later - own)",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "interest",
+      "label": "Interest if you borrow it",
+      "formula": "gap * rate / 100 * days / 30",
+      "kind": "money"
+    },
+    {
+      "name": "profit",
+      "label": "Left for you after interest",
+      "formula": "price - cost - interest",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Banks also charge fees, so ask for the full cost in writing. If little is left after interest, ask the buyer for an advance or for part payments."
+}

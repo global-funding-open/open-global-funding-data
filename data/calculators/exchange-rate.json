@@ -1,0 +1,72 @@
+{
+  "title": "What if the exchange rate changes?",
+  "summary": "See how much your budget gains or loses when the funder pays in another currency.",
+  "order": 220,
+  "for_types": [
+    "grant",
+    "prize",
+    "scholarship",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "inputs": [
+    {
+      "name": "amount",
+      "label": "Amount in the funder's currency",
+      "value": 10000,
+      "kind": "money"
+    },
+    {
+      "name": "planned",
+      "label": "Rate in your budget",
+      "value": 130,
+      "kind": "number",
+      "hint": "How much of your currency buys 1 of theirs"
+    },
+    {
+      "name": "now",
+      "label": "Rate today",
+      "value": 121,
+      "kind": "number"
+    },
+    {
+      "name": "fee",
+      "label": "Bank and transfer charges",
+      "value": 2,
+      "kind": "percent"
+    }
+  ],
+  "results": [
+    {
+      "name": "before",
+      "label": "You planned for",
+      "formula": "amount * planned",
+      "kind": "money"
+    },
+    {
+      "name": "get",
+      "label": "You receive",
+      "formula": "amount * now * (1 - fee / 100)",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "change",
+      "label": "More or less than planned",
+      "formula": "get - before",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "A minus means you receive less than planned. Tell the funder before you cut an activity. Some let you change the budget when the rate moves a lot."
+}

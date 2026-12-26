@@ -1,0 +1,23 @@
+{
+  "id": "template-contract-delivery",
+  "title": "Contract delivery",
+  "provider": "SowCo",
+  "need": "spreadsheet",
+  "cost": "free",
+  "summary": "Delivery plan, delivery note, invoice and a list of the money buyers owe you.",
+  "url": "templates/contract-delivery.xlsx",
+  "takes": "30 minutes to set up",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

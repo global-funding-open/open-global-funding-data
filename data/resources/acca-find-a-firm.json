@@ -1,0 +1,27 @@
+{
+  "id": "acca-find-a-firm",
+  "title": "Find an ACCA accountancy firm",
+  "provider": "ACCA",
+  "need": "money",
+  "cost": "paid",
+  "price": "Ask each firm",
+  "summary": "Search for accountants by country and town, almost anywhere.",
+  "good_to_know": "Ask if they may sign audits in your country before you agree.",
+  "url": "https://www.accaglobal.com/africa/en/member/find-an-accountant/find-firm.html",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

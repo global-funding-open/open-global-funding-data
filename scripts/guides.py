@@ -8,7 +8,7 @@ import yaml
 
 from common import FOLDERS, ROOT
 
-FIELDS = {"title": str, "summary": str, "order": int, "for_types": list, "own_page": bool}
+FIELDS = {"title": str, "summary": str, "order": int, "for_types": list, "own_page": bool, "stage": str}
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 
@@ -29,7 +29,7 @@ def load_guides(root=ROOT):
     guides = []
     for path in sorted((Path(root) / "data" / "guides").glob("*.md")):
         settings, body = split(path.read_text(encoding="utf-8"))
-        guides.append({"order": 500, "own_page": False, **settings, "id": path.stem, "body": body})
+        guides.append({"order": 500, "own_page": False, "stage": "before", **settings, "id": path.stem, "body": body})
     return sorted(guides, key=lambda g: (g["order"], g["title"]))
 
 
@@ -48,6 +48,8 @@ def check_guides(root=ROOT):
             missing = [n for n in ("title", "summary", "for_types") if not settings.get(n)]
             if missing or not body:
                 raise ValueError("missing: " + ", ".join(missing or ["the text of the guide"]))
+            if settings.get("stage", "before") not in ("before", "after"):
+                raise ValueError("stage must be before or after")
             unknown = [str(n) for n in settings if n not in FIELDS] + [str(t) for t in settings["for_types"] if t not in FOLDERS]
             if unknown:
                 raise ValueError("not known: " + ", ".join(unknown))

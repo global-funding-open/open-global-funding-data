@@ -17,5 +17,8 @@
     "Startups & Early-stage ventures",
     "Registered NGOs & Non-profits"
   ],
+  "stages": [
+    "after"
+  ],
   "last_verified_on": "2026-12-26"
 }

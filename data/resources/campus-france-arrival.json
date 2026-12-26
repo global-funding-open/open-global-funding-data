@@ -1,0 +1,20 @@
+{
+  "id": "campus-france-arrival",
+  "title": "Checklist for arriving in France",
+  "provider": "Campus France",
+  "need": "study",
+  "cost": "free",
+  "summary": "Housing, visa, student fee, bank, health cover and what to do in the first weeks.",
+  "good_to_know": "Some steps have deadlines after you arrive, such as confirming your visa.",
+  "url": "https://www.campusfrance.org/en/organise-arrival-France",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

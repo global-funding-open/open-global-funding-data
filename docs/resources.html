@@ -9,70 +9,46 @@ __HEAD__
 __HEADER__
 <main class="wrap prose">
 <h1>Resources for your application</h1>
-<p>Pick what you are applying for. The guide has the steps, templates and help for it.</p>
+<p>Guides, templates and people who can help, from your first idea to your last report.</p>
+
 <h2 id="guides">What are you applying for?</h2>
 <ul class="tiles">
 __GUIDES__
 </ul>
 <p><a href="#which-funding">Not sure which type fits you?</a></p>
 
-<h2 id="tools">Useful for any application</h2>
-<div class="actions"><a class="btn" href="paperwork-by-country.html">Paperwork for your country</a><a class="btn" href="calculators.html">Calculators</a><a class="btn" href="tracker.html">My tracker</a></div>
+<h2 id="more-help">What do you need?</h2>
+<ul class="tiles">
+<li><a href="find-help.html"><strong>Find help</strong><span>Free and paid people and offices, in one table</span></a></li>
+<li><a href="after-you-win.html"><strong>You won</strong><span>What to do next, from the agreement to the last report</span></a></li>
+<li><a href="paperwork-by-country.html"><strong>Paperwork</strong><span>Registration and tax papers in your country</span></a></li>
+<li><a href="calculators.html"><strong>Calculators</strong><span>Budgets, prices, cash and dates</span></a></li>
+</ul>
 <details class="group" id="any"><summary>Quick guides <span>(__SHORT_COUNT__)</span></summary>
 __SHORT_GUIDES__
 </details>
 
-<h2 id="find">Templates and help</h2>
-<p>Our own templates are free. Some services cost money, and we say so.</p>
+<h2 id="find">Templates and spreadsheets</h2>
+<p>All free, to use and change. If the funder has its own form, always use theirs.</p>
 <form class="filters pick" id="pick" aria-label="Filters" hidden>
-<div><label for="for">Applying for</label><select id="for"></select></div>
-<div><label for="who">Who is applying</label><select id="who"></select></div>
-<div><label for="country">Country</label><select id="country"></select></div>
-<div><label for="cost">Cost</label><select id="cost"></select></div>
+<div><label for="for">Applying for</label><select id="for" data-any="Any type"></select></div>
+<div><label for="stage">When</label><select id="stage" data-any="Before or after"></select></div>
 </form>
 <div class="bar" id="found" hidden><p id="count" role="status"></p><button type="button" id="clear" class="plain">Clear all</button></div>
 <div id="items">
 __ITEMS__
 </div>
-<p>Do you know a service that helps people in Africa apply for funding? <a href="contribute.html#service">Suggest it</a>. Is something here wrong? <a href="contribute.html#report">Tell us</a> and we will check it.</p>
-<p class="note">We checked each service on its own website. We earn nothing from them, and nobody pays to be listed. Being here is not a recommendation, so compare prices and ask for a written quote.</p>
+<p>Is something wrong or missing? <a href="contribute.html#report">Tell us</a>.</p>
 <p class="note">The guides and templates are general information, not legal, tax or financial advice, and we cannot promise that an application will succeed. The funder's own rules always come first.</p>
 </main>
 __FOOTER__
+<script type="application/json" id="choices">__CHOICES_JSON__</script>
+<script src="find.js"></script>
 <script>
 "use strict";
-// Every item is already on the page. This only hides the ones that do not fit, so the page also works without it.
-const $=id=>document.getElementById(id),cards=[...document.querySelectorAll("#items .card")],keys=["for","who","country","cost"];
-const names=__CHOICES_JSON__,first={for:"Any type",who:"Anyone",country:"Any country",cost:"Free or paid"};
-const fits=(card,key,value)=>!value||(card.dataset[key]?card.dataset[key].split("|").includes(value):key==="country");
-const chosen=()=>Object.fromEntries(keys.map(k=>[k,$(k).value]));
-function menus(now){
-  // Offer only choices that lead somewhere.
-  for(const key of keys){
-    const others=cards.filter(c=>keys.every(k=>k===key||fits(c,k,now[k])));
-    const list=names[key].filter(([v])=>others.some(c=>fits(c,key,v)));
-    $(key).replaceChildren(new Option(first[key],""),...list.map(([v,t])=>new Option(t,v)));$(key).value=now[key];
-    if($(key).selectedIndex<0)$(key).value=""}}
-function show(now){
-  menus(now);now=chosen();
-  let n=0;for(const c of cards){const on=keys.every(k=>fits(c,k,now[k]));c.hidden=!on;n+=on}
-  const picked=keys.some(k=>now[k]);
-  document.querySelectorAll("#items .group").forEach(g=>{
-    const left=g.querySelectorAll(".card:not([hidden])").length;
-    g.hidden=!left;g.open=picked;g.querySelector("summary span").textContent=`(${left})`});
-  const local=!now.country||cards.some(c=>!c.hidden&&(c.dataset.country||"").split("|").includes(now.country));
-  $("count").textContent=n+(n===1?" result":" results")+(!picked?". Open a heading, or choose from the filters.":local?"":`. We have no local offices for ${$("country").selectedOptions[0].text} yet, but these are open to people there.`);
-  const q=new URLSearchParams(Object.entries(now).filter(([,v])=>v)).toString();
-  $("clear").hidden=!q;return q}
-const asked=new URLSearchParams(location.search);
-show(Object.fromEntries(keys.map(k=>[k,names[k].some(([v])=>v===asked.get(k))?asked.get(k):""])));
-$("pick").hidden=$("found").hidden=false;
-$("pick").onchange=()=>{const q=show(chosen());history.replaceState(null,"",location.pathname+(q?"?"+q:""))};
-$("clear").onclick=()=>{show({for:"",who:"",country:"",cost:""});history.replaceState(null,"",location.pathname);$("for").focus()};
 // A link to one short guide opens it.
 const reveal=()=>{const g=document.getElementById(location.hash.slice(1));if(g&&g.tagName==="DETAILS"){g.open=true;const b=g.parentElement.closest("details");if(b)b.open=true;g.scrollIntoView()}};
 addEventListener("hashchange",reveal);reveal();
-if(asked.size&&!location.hash)$("find").scrollIntoView();
 </script>
 </body>
 </html>

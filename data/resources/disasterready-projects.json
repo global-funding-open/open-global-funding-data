@@ -1,0 +1,24 @@
+{
+  "id": "disasterready-projects",
+  "title": "Free course: managing a project",
+  "provider": "DisasterReady",
+  "need": "writing",
+  "cost": "free",
+  "summary": "Plan and run a funded project, with a free exam and certificate. In English, French, Spanish and Arabic.",
+  "good_to_know": "You need a free account. It also has free certificates in finance, fundraising and buying.",
+  "url": "https://www.disasterready.org/free-certificate-project-management",
+  "takes": "About 5 hours",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

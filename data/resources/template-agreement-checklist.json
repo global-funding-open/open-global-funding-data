@@ -1,0 +1,28 @@
+{
+  "id": "template-agreement-checklist",
+  "title": "Agreement checklist",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Questions to answer before you sign a grant agreement or contract, and the warning signs.",
+  "good_to_know": "Not legal advice. Ask a lawyer about a large or unusual agreement.",
+  "url": "templates/agreement-checklist.docx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "grant",
+    "voucher",
+    "subsidy",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

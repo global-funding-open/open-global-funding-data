@@ -1,0 +1,25 @@
+{
+  "id": "template-attendance-and-photo-permission",
+  "title": "Attendance list and photo permission",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Two forms for activities. They ask only for what you need.",
+  "url": "templates/attendance-and-photo-permission.docx",
+  "takes": "5 minutes to set up",
+  "for_types": [
+    "grant",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}
