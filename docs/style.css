@@ -50,6 +50,9 @@ button:hover,.btn:hover{border-color:var(--main)}
 .quick button{flex:none;min-height:34px;padding:4px 12px;border-color:transparent;border-radius:17px;background:var(--soft);font-size:.875rem;font-weight:500}
 .quick button:hover{border-color:var(--main)}
 .quick button[aria-pressed=true]{border-color:var(--main);color:var(--main);font-weight:600}
+/* Hold the space until the list arrives, so nothing jumps. */
+.quick:empty{min-height:40px}
+.wait{min-height:100vh}
 .filters{display:none;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;padding:16px;margin-bottom:16px;border-radius:8px;background:var(--soft)}
 .filters.open{display:grid}
 .filters label,.sort label{font-size:.875rem;font-weight:600}

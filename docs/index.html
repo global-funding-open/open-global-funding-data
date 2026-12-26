@@ -289,7 +289,7 @@ function render(){
   $("clear").hidden=!used.some(f=>f!=="quick")&&!savedOnly; // The "All grants" chip already clears a chip.
   const n=used.filter(f=>f in MENUS&&f!=="country").length;$("toggle").textContent=n?`Filters (${n})`:"Filters";
   $("count").textContent=found.length?savedOnly?`${found.length} saved`:`${found.length} ${found.length===1?kind.one:kind.many}`:savedOnly?saved.size?"Nothing you saved matches.":"You have not saved anything yet.":v.q?`No ${kind.many} for “${v.q.trim().slice(0,40)}” yet.`:used.length?`No ${kind.many} match. Try removing a filter.`:`No ${kind.many} are open right now. New ones appear here once we have checked them.`;
-  $("list").replaceChildren(...found.slice(0,limit).map(g=>card(g,reason(g,v))));
+  $("list").className="";$("list").replaceChildren(...found.slice(0,limit).map(g=>card(g,reason(g,v))));
   hint(v,found);
   $("sharesaved").hidden=!savedOnly||!found.length;
   $("sharesaved").href="https://wa.me/?text="+encodeURIComponent("Funding to look at:\n\n"+found.map(message).join("\n\n\n")+FOUND);
@@ -354,7 +354,7 @@ async function load(){
   }catch{
     const old=store.get("funding-1");
     if(old)show(JSON.parse(old),true);
-    else{$("count").textContent="The list could not be loaded. Check your connection and ";$("count").append(el("button",{type:"button",onclick:load},"Try again"))}}}
+    else{$("list").className="";$("count").textContent="The list could not be loaded. Check your connection and ";$("count").append(el("button",{type:"button",onclick:load},"Try again"))}}}
 
 // The sign-up form posts to Brevo inside a hidden frame, so nobody leaves the page.
 function alerts(){

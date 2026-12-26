@@ -90,6 +90,21 @@
       "link": "?country=KE"
     },
     {
+      "page": "funding-in-south-africa",
+      "title": "Grants and other funding in South Africa",
+      "intro": "Open grants, subsidies, prizes and vouchers that organisations and businesses in South Africa can apply for, including some open across Africa or worldwide.",
+      "match": {
+        "category": [
+          "grant",
+          "subsidy",
+          "prize",
+          "voucher"
+        ],
+        "country": "ZA"
+      },
+      "link": "?country=ZA"
+    },
+    {
       "page": "grants-for-women-led-groups-in-africa",
       "title": "Grants for women-led groups in Africa",
       "intro": "Open grants for organisations led by women and girls, or for work on women's rights, in African countries.",
