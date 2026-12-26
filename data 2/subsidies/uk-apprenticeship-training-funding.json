@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "uk-apprenticeship-training-funding",
+  "category": "subsidy",
+  "title": "Apprenticeship training costs: England",
+  "summary": "The government pays most or all of the training and assessment costs when a smaller employer takes on an apprentice.",
+  "funder": {
+    "name": "UK Government (GOV.UK)",
+    "website": "https://www.gov.uk/"
+  },
+  "official_url": "https://www.gov.uk/employing-an-apprentice/get-funding",
+  "application_url": "https://www.apprenticeships.gov.uk/employers/funding-an-apprenticeship-non-levy",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "95% to 100% of training costs"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "GB"
+    ],
+    "note": "England only"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For employers in England too small to pay the apprenticeship levy. Training is free for apprentices aged 16 to 24. For older apprentices, you pay 5%. Costs are covered up to a set limit for each course. You still pay the apprentice's wages."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Social enterprises",
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.gov.uk/employing-an-apprentice/get-funding",
+    "source_licence": "OGL-UK-3.0",
+    "first_listed_on": "2026-12-23",
+    "last_verified_on": "2026-12-23"
+  },
+  "listing_state": "withdrawn"
+}
