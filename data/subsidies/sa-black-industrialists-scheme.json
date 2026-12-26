@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "sa-black-industrialists-scheme",
+  "category": "subsidy",
+  "title": "Black Industrialists Scheme: South Africa",
+  "summary": "Shares the cost of growing a manufacturing business that is owned and run by Black South Africans, including equipment, feasibility studies and business support.",
+  "funder": {
+    "name": "Department of Trade, Industry and Competition (the dtic)",
+    "website": "https://www.thedtic.gov.za/"
+  },
+  "official_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/",
+  "application_url": "https://oisportal.thedtic.gov.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "ZAR",
+    "amount_max": 50000000,
+    "match_funding_percent": 70
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "page gives no dates, so ask first"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "It covers 30% to 50% of the cost, so you pay the rest. The owner must hold more than 51%, run the business and carry personal risk. Since June 2026 all applications go through the online portal, not email."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

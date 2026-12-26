@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.2",
+  "id": "iki-small-grants-2027",
+  "category": "grant",
+  "title": "IKI Small Grants: nature and climate projects",
+  "summary": "Funding for local organisations that use nature to tackle climate change, such as restoring forests, wetlands or coasts and protecting wildlife.",
+  "funder": {
+    "name": "International Climate Initiative (IKI), run by GIZ",
+    "website": "https://iki-small-grants.de/"
+  },
+  "official_url": "https://iki-small-grants.de/funding/",
+  "application_url": "https://oap.iki-small-grants.de/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 60000,
+    "amount_max": 200000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-08"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "SC"
+    ],
+    "note": "Africa, plus other countries that receive development aid"
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Needs three years of work and average yearly income of EUR 60,000 to 500,000. You cannot ask for more than that average. For non-profits, and companies with non-profit goals. First stage only: full proposals are due on 16 March."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Community groups & CBOs",
+    "Social enterprises"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://iki-small-grants.de/funding/",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

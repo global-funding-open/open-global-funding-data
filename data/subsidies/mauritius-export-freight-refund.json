@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "mauritius-export-freight-refund",
+  "category": "subsidy",
+  "title": "Export freight cost refund: Mauritius",
+  "summary": "Pays exporters in Mauritius back part of what they spend sending goods abroad by air or sea. Small businesses get a higher share than large ones. The scheme ends on 30 June 2027.",
+  "funder": {
+    "name": "Economic Development Board Mauritius",
+    "website": "https://edbmauritius.org/"
+  },
+  "official_url": "https://edbmauritius.org/info-centre",
+  "application_url": "https://edbmauritius.org/info-centre",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "20% of air or 8% to 13% of sea freight, for small firms"
+  },
+  "deadline": {
+    "type": "rolling",
+    "closes_on": "2027-06-30"
+  },
+  "geography": {
+    "countries": [
+      "MU"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "These are the rates from January to June 2027. Farm exports by air get 10%. Sea freight is for sales under Rs 100 million a year and set ports in and around Africa. You need an export certificate and must enrol with the board first. Limits apply."
+  },
+  "application": {
+    "method": "other",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion",
+    "Agriculture & food security"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://edbmauritius.org/info-centre",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

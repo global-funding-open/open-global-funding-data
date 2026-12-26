@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "sonke-ada-gender-partners-2027",
+  "category": "grant",
+  "title": "Gender equality partner grant: Malawi, Namibia, Zimbabwe",
+  "summary": "Nine local organisations will be chosen as partners in a gender equality and human rights programme that runs from 2027 to 2029.",
+  "funder": {
+    "name": "Sonke Gender Justice, with Austrian Development Agency money",
+    "website": "https://genderjustice.org.za/"
+  },
+  "official_url": "https://genderjustice.org.za/jobs/call-for-applications-ada-cso-funding-2027-2029/",
+  "application_url": "https://genderjustice.org.za/jobs/call-for-applications-ada-cso-funding-2027-2029/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_max": 75000,
+    "note": "about EUR 25,000 a year"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "23:59",
+    "timezone": "Africa/Harare"
+  },
+  "geography": {
+    "countries": [
+      "MW",
+      "NA",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need five years as a registered organisation in one of the three countries and a yearly budget of at least USD 50,000. You also need experience in two of the programme's themes. There is no fee to apply. The time for sending questions has passed."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://genderjustice.org.za/jobs/call-for-applications-ada-cso-funding-2027-2029/",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

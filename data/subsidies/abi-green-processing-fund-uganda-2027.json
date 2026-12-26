@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "abi-green-processing-fund-uganda-2027",
+  "category": "subsidy",
+  "title": "Green equipment fund for food processors: Uganda",
+  "summary": "Pays up to 30% of the cost of new energy-saving equipment for cassava processors, and for firms that turn farm waste into feed, fertiliser or biogas.",
+  "funder": {
+    "name": "aBi Development and Access2Innovation, with Danish and EU money",
+    "website": "https://abi.co.ug/"
+  },
+  "official_url": "https://abi.co.ug/development/other/",
+  "application_url": "https://abi.co.ug/development/other/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Up to 30% of the project cost",
+    "match_funding_percent": 70
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-22"
+  },
+  "geography": {
+    "countries": [
+      "UG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For businesses already running, not start-ups. The whole project must cost at least UGX 1 billion, and you raise the other 70%. Equipment must be new Danish or EU technology. You need a named buyer. Applying is free: report anyone who asks for money."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://abi.co.ug/development/other/",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  }
+}

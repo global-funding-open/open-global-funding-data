@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "deltas-africa-research-2027",
+  "category": "grant",
+  "title": "DELTAS Africa: research programme funding",
+  "summary": "Five years of funding for African universities and research institutes that lead a team across several countries. Topics are climate and health, mental health, infectious disease, AI in research, and heart and metabolic disease.",
+  "funder": {
+    "name": "Science for Africa Foundation",
+    "website": "https://scienceforafrica.foundation/"
+  },
+  "official_url": "https://scienceforafrica.foundation/funding/deltas-africa-platform-expanding-african-led-research-and-accelerating-translation-impact",
+  "application_url": "https://sfafoundation.fluxx.io/",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_max": 6000000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-19",
+    "closes_at": "14:00",
+    "timezone": "Africa/Nairobi"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "First step only. The lead must be legally registered and based in Africa, with two to four partners in other African countries. For the heart and metabolic topic, the lead must be in Ethiopia, Kenya, Tanzania or Uganda and the limit is USD 4.35 million."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Technology & digital innovation",
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://scienceforafrica.foundation/funding/deltas-africa-platform-expanding-african-led-research-and-accelerating-translation-impact",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  }
+}

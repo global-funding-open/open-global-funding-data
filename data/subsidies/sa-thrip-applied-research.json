@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "sa-thrip-applied-research",
+  "category": "subsidy",
+  "title": "THRIP applied research support: South Africa",
+  "summary": "Pays most of the cost of applied research that a business carries out with a university or science institution in South Africa. Students working on the project can have their full bursary covered.",
+  "funder": {
+    "name": "Department of Trade, Industry and Competition (the dtic)",
+    "website": "https://www.thedtic.gov.za/"
+  },
+  "official_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/technology-and-human-resource-for-industry-programme/",
+  "application_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/technology-and-human-resource-for-industry-programme/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "ZAR",
+    "amount_min": 5000000,
+    "amount_max": 15000000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "open until further notice"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Covers up to 90% of approved costs, paid in stages. Read the guidelines on the page for who can apply. Send the form and documents by email."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/technology-and-human-resource-for-industry-programme/",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

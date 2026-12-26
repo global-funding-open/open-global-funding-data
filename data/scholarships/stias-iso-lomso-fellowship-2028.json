@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "stias-iso-lomso-fellowship-2028",
+  "category": "scholarship",
+  "title": "Iso Lomso fellowship for early-career African researchers",
+  "summary": "A three-year fellowship with up to ten months of stays at the institute in Stellenbosch, South Africa. Pays travel, a place to stay and a monthly allowance while you are there.",
+  "funder": {
+    "name": "Stellenbosch Institute for Advanced Study (STIAS)",
+    "website": "https://www.stias.ac.za/"
+  },
+  "official_url": "https://www.stias.ac.za/fellowships/apply/iso-lomso",
+  "application_url": "https://www.stias.ac.za/fellowships/apply/iso-lomso",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Travel, stay and monthly allowance"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-15",
+    "closes_at": "12:00",
+    "timezone": "UTC"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For citizens of African countries who work at a university or research institute in Africa. You must be 42 or under on 1 January 2027, have a PhD awarded after 1 January 2019 and have finished a postdoctoral post. Two referees must send letters before the deadline."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.stias.ac.za/fellowships/apply/iso-lomso",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  },
+  "education_level": [
+    "Postdoctoral & research"
+  ]
+}

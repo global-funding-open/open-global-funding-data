@@ -1,0 +1,98 @@
+{
+  "schema_version": "2.2",
+  "id": "research4life-free-journals",
+  "category": "voucher",
+  "title": "Free access to paid research journals",
+  "summary": "Universities, teaching hospitals, national libraries, government offices and local NGOs in 42 African countries can read paid academic journals and books online for free.",
+  "funder": {
+    "name": "Research4Life",
+    "website": "https://www.research4life.org/"
+  },
+  "official_url": "https://research4life.org/access",
+  "application_url": "https://www.research4life.org/access/how-to-register/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Free access for the whole institution"
+  },
+  "deadline": {
+    "type": "rolling"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "BJ",
+      "BF",
+      "BI",
+      "CV",
+      "CM",
+      "CF",
+      "TD",
+      "KM",
+      "CG",
+      "CI",
+      "CD",
+      "DJ",
+      "GQ",
+      "ER",
+      "SZ",
+      "ET",
+      "GM",
+      "GH",
+      "GN",
+      "GW",
+      "KE",
+      "LS",
+      "LR",
+      "MG",
+      "MW",
+      "ML",
+      "MR",
+      "MZ",
+      "NE",
+      "RW",
+      "ST",
+      "SN",
+      "SL",
+      "SO",
+      "SS",
+      "SD",
+      "TG",
+      "UG",
+      "TZ",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The institution registers, not one person. It must be local and not for profit. In Algeria, Botswana, Egypt, Gabon, Libya, Mauritius, Morocco, Namibia, Nigeria, Seychelles and Tunisia, access is low cost instead of free. Ask for the price."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Agriculture & food security"
+  ],
+  "applicant_type": [
+    "Schools, clinics & local institutions",
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Vouchers & fee waivers"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://research4life.org/access",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

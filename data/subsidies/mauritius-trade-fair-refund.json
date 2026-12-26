@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "mauritius-trade-fair-refund",
+  "category": "subsidy",
+  "title": "Trade fair cost refund: Mauritius",
+  "summary": "Pays small businesses in Mauritius back for one trade fair abroad each year. It covers the stand or registration fee, one economy flight and accommodation.",
+  "funder": {
+    "name": "Economic Development Board Mauritius",
+    "website": "https://edbmauritius.org/"
+  },
+  "official_url": "https://edbmauritius.org/wp-content/uploads/2022/10/SME-Refund-Scheme.pdf",
+  "application_url": "https://edbmauritius.org/info-centre",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "MUR",
+    "amount_max": 167000
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "apply a month before the fair"
+  },
+  "geography": {
+    "countries": [
+      "MU"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For businesses with sales under Rs 100 million a year. You spend first and claim within a week of the fair. Get approval before you go, as it is not automatic. Finance, property and professional firms cannot apply. The tourism board runs its own version."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Subsidies & rebates"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://edbmauritius.org/wp-content/uploads/2022/10/SME-Refund-Scheme.pdf",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

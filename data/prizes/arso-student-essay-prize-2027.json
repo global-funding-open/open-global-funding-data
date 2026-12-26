@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.2",
+  "id": "arso-student-essay-prize-2027",
+  "category": "prize",
+  "title": "African student essay competition on trade standards",
+  "summary": "Prizes for students who write about how shared product checks could help African countries trade cotton and clothing with each other.",
+  "funder": {
+    "name": "African Organisation for Standardisation (ARSO)",
+    "website": "https://www.arso-oran.org/"
+  },
+  "official_url": "https://www.arso-oran.org/call-for-entries-announcement-of-the-14th-continental-essay-competition/",
+  "application_url": "https://www.arso-oran.org/call-for-entries-announcement-of-the-14th-continental-essay-competition/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 500,
+    "amount_max": 1000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-23",
+    "note": "your country closes earlier, so ask"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "not_stated",
+    "note": "For university students under 35 who are citizens or residents of an ARSO member country that takes part. Enter through your national standards body. Essays are 1,000 to 1,200 words in English or French. Essays written by AI are ruled out."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals",
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.arso-oran.org/call-for-entries-announcement-of-the-14th-continental-essay-competition/",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  }
+}

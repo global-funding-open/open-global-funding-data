@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "actionaid-nigeria-defenders-fund",
+  "category": "grant",
+  "title": "Support fund for women human rights defenders: Nigeria",
+  "summary": "Money for Nigerian organisations that offer care, legal help, counselling and safety to women who defend human rights.",
+  "funder": {
+    "name": "ActionAid Nigeria",
+    "website": "https://nigeria.actionaid.org/"
+  },
+  "official_url": "https://www.feministhub.org/expression-of-interest-strategic-opportunity-fund/",
+  "application_url": "https://www.feministhub.org/expression-of-interest-strategic-opportunity-fund/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "NGN",
+    "amount_max": 17711495
+  },
+  "deadline": {
+    "type": "rolling",
+    "note": "while money lasts, 4 grants a year"
+  },
+  "geography": {
+    "countries": [
+      "NG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be legally registered in Nigeria and have worked in areas like trauma counselling, legal aid or ending violence against women. Women-led groups come first. Use the template on the page or you will be ruled out. Send one application by email."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Gender & women's rights",
+    "Human rights & justice"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.feministhub.org/expression-of-interest-strategic-opportunity-fund/",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  }
+}

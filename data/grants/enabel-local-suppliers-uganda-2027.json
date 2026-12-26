@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-local-suppliers-uganda-2027",
+  "category": "grant",
+  "title": "Local supplier training grant: Uganda",
+  "summary": "Funding for non-profits that will help small local suppliers in Uganda, especially those led by women and young people, sell to hotels and other tourism businesses.",
+  "funder": {
+    "name": "Enabel (Belgian development agency), with EU money",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/UGA25001-10034_CfP_Applicants_Guidelines_Local_Supplier_Capacity_Development.pdf",
+  "application_url": "https://www.enabel.be/grants/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 120000,
+    "amount_max": 250000,
+    "match_funding_percent": 10
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-15"
+  },
+  "geography": {
+    "countries": [
+      "UG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Grants are EUR 120,000 to 150,000 in Greater Kampala, 160,000 to 200,000 in the Rwenzori area and 220,000 to 250,000 in Elgon and Karamoja. Short concept note first. For non-profits and foundations set up in Uganda with three years of experience. Closes at 17:00."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion",
+    "Gender & women's rights"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants",
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/UGA25001-10034_CfP_Applicants_Guidelines_Local_Supplier_Capacity_Development.pdf",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

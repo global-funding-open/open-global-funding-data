@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "arua-early-career-fellowship-2027",
+  "category": "scholarship",
+  "title": "ARUA six-month research fellowship",
+  "summary": "Six months at a research centre in another African country for African researchers who have finished their PhD. At least 70% of places go to women.",
+  "funder": {
+    "name": "African Research Universities Alliance (ARUA)",
+    "website": "https://arua.org/"
+  },
+  "official_url": "https://arua.org/early-career-research-fellowships/",
+  "application_url": "https://arua.org/early-career-research-fellowships/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "The page does not give an amount"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-15"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be an African national with a PhD, aged 35 or under. The page explains when refugees and people facing hardship can be older. You need a support letter from your institution, a short concept note, two writing samples and two referees."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://arua.org/early-career-research-fellowships/",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  },
+  "education_level": [
+    "Postdoctoral & research"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "anh-science-policy-fellowship-2027",
+  "category": "scholarship",
+  "title": "Food and health policy fellowship: Africa and South Asia",
+  "summary": "A paid year for researchers in farming, nutrition or health to work with policy makers in Sub-Saharan Africa or South Asia.",
+  "funder": {
+    "name": "Agriculture, Nutrition and Health (ANH) Academy",
+    "website": "https://www.anh-academy.org/"
+  },
+  "official_url": "https://www.anh-academy.org/workstreams/fellowships/round3",
+  "application_url": "https://immanafellowships.submittable.com/submit",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 52600,
+    "amount_max": 52600
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-28"
+  },
+  "geography": {
+    "regions": [
+      "global"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a doctorate in a subject linked to farming, nutrition or health. People from Sub-Saharan Africa and South Asia are especially encouraged. It is full time for 12 months and starts between June and December 2027. Your mentor also gets GBP 2,200."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Health & wellbeing"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.anh-academy.org/workstreams/fellowships/round3",
+    "first_listed_on": "2026-12-26",
+    "last_verified_on": "2026-12-26"
+  },
+  "education_level": [
+    "Postdoctoral & research"
+  ]
+}

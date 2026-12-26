@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "prince-claus-seed-award-2027",
+  "category": "grant",
+  "title": "Prince Claus Seed Award for new artists",
+  "summary": "Money for artists and cultural workers in their first five years of work whose art speaks to social or political issues where they live. They choose how to spend it on their practice.",
+  "funder": {
+    "name": "Prince Claus Fund",
+    "website": "https://princeclausfund.nl/"
+  },
+  "official_url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+  "application_url": "https://princeclausfund.awardsplatform.com/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 5000,
+    "amount_max": 5000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-11",
+    "closes_at": "17:00",
+    "timezone": "Europe/Amsterdam"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "SC"
+    ],
+    "note": "Africa, plus parts of Asia, Latin America, the Caribbean and Eastern Europe"
+  },
+  "eligibility": {
+    "registration_required": "no",
+    "fiscal_sponsor": "not_stated",
+    "note": "It closes early once 2,000 people have applied, so do not wait. You must come from, live and work in a listed country. Groups and past winners cannot apply. You need a short pitch video or audio, work samples, a CV and a signed reference letter."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": []
+  },
+  "focus_area": [
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Seed & micro-grants",
+    "Core & unrestricted funding"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "No registration needed",
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}

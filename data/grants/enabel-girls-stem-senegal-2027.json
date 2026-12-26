@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-girls-stem-senegal-2027",
+  "category": "grant",
+  "title": "Girls in science and technology grant: Senegal",
+  "summary": "One grant to help girls in Senegal start and stay in science, technology and maths at school. Kaolack, Fatick, Kaffrine and Tambacounda come first.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf",
+  "application_url": "https://enabel.grantplatform.com/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 75000,
+    "amount_max": 100000,
+    "match_funding_percent": 0
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-26",
+    "closes_at": "17:00",
+    "timezone": "Europe/Brussels"
+  },
+  "geography": {
+    "countries": [
+      "SN"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Only one grant will be given. For public bodies, non-profits and foundations based or represented in Senegal, applying alone. You need experience in education, gender equality or youth work in the area. Projects last 9 to 13 months. Apply in French."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Gender & women's rights",
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf",
+    "first_listed_on": "2026-12-25",
+    "last_verified_on": "2026-12-25"
+  }
+}
