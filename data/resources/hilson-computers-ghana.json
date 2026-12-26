@@ -1,0 +1,34 @@
+{
+  "id": "hilson-computers-ghana",
+  "title": "Laptops, printers and network equipment, Ghana",
+  "provider": "Hilson Computers",
+  "need": "equipment",
+  "cost": "paid",
+  "price": "Ask for a price",
+  "summary": "Laptops, computers, printers and network equipment with a one-year warranty, delivered across Ghana.",
+  "good_to_know": "You can pay on delivery in Accra only. Unopened items can go back within 7 days, but returns are not free.",
+  "url": "https://hilsoncomputersgh.com/stores/",
+  "takes": "Same day in Accra, 1 to 3 days elsewhere",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}
