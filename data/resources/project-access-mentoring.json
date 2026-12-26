@@ -1,0 +1,17 @@
+{
+  "id": "project-access-mentoring",
+  "title": "Mentoring for top universities",
+  "provider": "Project Access",
+  "need": "study",
+  "cost": "free",
+  "summary": "One-to-one mentoring for students from less advantaged backgrounds who are applying to leading universities in the UK, US and Europe.",
+  "good_to_know": "The website does not list which countries students can come from, so ask before you count on it.",
+  "url": "https://projectaccess.org/become-a-mentee/",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

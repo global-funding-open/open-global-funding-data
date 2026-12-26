@@ -1,0 +1,22 @@
+{
+  "id": "kenya-pbo-registration",
+  "title": "Register an NGO in Kenya",
+  "provider": "Public Benefit Organizations Regulatory Authority",
+  "need": "register",
+  "cost": "ask",
+  "summary": "The authority that registers public benefit organisations, which is the legal form that replaced NGOs in Kenya.",
+  "good_to_know": "The rules changed recently, so use the authority's own guidance and not older articles.",
+  "url": "https://pbora.go.ke/",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

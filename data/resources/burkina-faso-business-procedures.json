@@ -1,0 +1,25 @@
+{
+  "id": "burkina-faso-business-procedures",
+  "title": "Business procedures in Burkina Faso",
+  "provider": "Maison de l'Entreprise du Burkina Faso",
+  "need": "register",
+  "cost": "ask",
+  "summary": "Step-by-step pages for registering as a sole trader or a company, social security, tax and building permits. In French.",
+  "good_to_know": "The pages are a saved copy from September 2026, so confirm the price with the Maison de l'Entreprise.",
+  "url": "https://burkinafaso.eregulations.org/procedure/1119?l=fr",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "BF"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "uganda-business-registration",
+  "title": "Register a business or non-profit company in Uganda",
+  "provider": "Uganda Registration Services Bureau",
+  "need": "register",
+  "cost": "paid",
+  "price": "UGX 55,000 for a business name, UGX 105,000 for a non-profit company",
+  "summary": "The official fee list for business names and companies, including those limited by guarantee.",
+  "good_to_know": "An NGO may also need a permit from the body that regulates NGOs.",
+  "url": "https://ursb.go.ug/business-company-and-document-registration-fees/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

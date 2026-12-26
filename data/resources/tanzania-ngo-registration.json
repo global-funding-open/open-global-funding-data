@@ -1,0 +1,24 @@
+{
+  "id": "tanzania-ngo-registration",
+  "title": "Register an NGO in Tanzania",
+  "provider": "Ministry of Community Development",
+  "need": "register",
+  "cost": "paid",
+  "price": "You see the fee after your application is accepted",
+  "summary": "The official guide to the online system. You need at least five members, three leaders with CVs, and a constitution.",
+  "good_to_know": "Files must be under 2 MB each.",
+  "url": "https://www.jamii.go.tz/ngos/NIS_user_guide.pdf",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "TZ"
+  ],
+  "last_verified_on": "2026-12-26"
+}

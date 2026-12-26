@@ -1,0 +1,22 @@
+{
+  "id": "company-partners-npo",
+  "title": "Someone to handle your registration, South Africa",
+  "provider": "Company Partners (Pty) Ltd",
+  "need": "register",
+  "cost": "paid",
+  "price": "R1,290 for a non-profit, R1,990 with a company",
+  "summary": "A private firm that completes the forms for you.",
+  "good_to_know": "You can do this yourself for free. See \"Register a non-profit in South Africa\".",
+  "url": "https://companypartners.co.za/npo-registration/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

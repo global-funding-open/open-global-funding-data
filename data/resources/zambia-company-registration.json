@@ -1,0 +1,26 @@
+{
+  "id": "zambia-company-registration",
+  "title": "Register a company in Zambia",
+  "provider": "Zambia business licensing portal",
+  "need": "register",
+  "cost": "paid",
+  "price": "About K925 online, plus K90 to clear the name",
+  "summary": "The steps, forms and fees for a private company, which can take as little as a day.",
+  "good_to_know": "You need two directors, and at least half must live in Zambia. Confirm the fees with PACRA.",
+  "url": "https://businesslicenses.gov.zm/business-procedures/details/local-company",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZM"
+  ],
+  "last_verified_on": "2026-12-26"
+}

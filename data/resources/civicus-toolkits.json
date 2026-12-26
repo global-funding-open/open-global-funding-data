@@ -1,0 +1,18 @@
+{
+  "id": "civicus-toolkits",
+  "title": "Toolkits on proposals, budgets and controls",
+  "provider": "CIVICUS",
+  "need": "writing",
+  "cost": "free",
+  "summary": "Longer guides to download for civil society groups, with an example proposal.",
+  "good_to_know": "They are from 2011, so use them for the method and not for names of funders.",
+  "url": "https://civicus.org/index.php/media-resources/resources/toolkits",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

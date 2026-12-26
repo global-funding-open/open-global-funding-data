@@ -1,0 +1,24 @@
+{
+  "id": "egypt-ngo-rules",
+  "title": "How NGOs register in Egypt",
+  "provider": "Embassy of Egypt in Washington",
+  "need": "register",
+  "cost": "ask",
+  "summary": "An official summary of the 2019 civil society law. You notify the authorities, and approval follows if nobody objects within 60 working days.",
+  "good_to_know": "It is from 2021 and names no papers or price. Ask the Ministry of Social Solidarity office near you.",
+  "url": "https://www.egyptembassy.net/media/2021-Civil-Society_Egypt-Fact-Sheet_032521-2.pdf",
+  "takes": "Up to 60 working days",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "EG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

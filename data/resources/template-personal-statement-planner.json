@@ -1,0 +1,17 @@
+{
+  "id": "template-personal-statement-planner",
+  "title": "Personal statement planner",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Questions that help you find your story before you start writing, and a tracker for your documents.",
+  "url": "templates/personal-statement-planner.docx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

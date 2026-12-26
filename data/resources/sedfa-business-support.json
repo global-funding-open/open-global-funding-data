@@ -1,0 +1,25 @@
+{
+  "id": "sedfa-business-support",
+  "title": "Business coaching in South Africa",
+  "provider": "Small Enterprise Development and Finance Agency",
+  "need": "writing",
+  "cost": "ask",
+  "summary": "The government agency for small businesses offers coaching, incubation, export help and training.",
+  "good_to_know": "Its website does not say which services are free, so ask when you register.",
+  "url": "https://www.sedfa.org.za/",
+  "for_types": [
+    "subsidy",
+    "tender",
+    "prize",
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

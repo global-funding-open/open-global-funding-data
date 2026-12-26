@@ -1,0 +1,17 @@
+{
+  "id": "unhcr-scholarship-finder",
+  "title": "Scholarships for refugees",
+  "provider": "UNHCR, the UN Refugee Agency",
+  "need": "study",
+  "cost": "free",
+  "summary": "A list of university places and scholarships that UNHCR has checked, for people who had to flee their country.",
+  "good_to_know": "Look here first if you are a refugee or asylum seeker. Many other scholarships ask for papers you may not have.",
+  "url": "https://services.unhcr.org/opportunities/",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

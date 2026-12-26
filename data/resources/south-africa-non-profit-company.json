@@ -1,0 +1,22 @@
+{
+  "id": "south-africa-non-profit-company",
+  "title": "Set up a non-profit company in South Africa",
+  "provider": "Companies and Intellectual Property Commission",
+  "need": "register",
+  "cost": "paid",
+  "price": "R175 for the standard form, plus R50 for a name",
+  "summary": "For groups that want a company with directors. You can also add the free non-profit registration afterwards.",
+  "url": "https://www.gov.za/services/register-business-or-organisation/register-non-profit-company",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

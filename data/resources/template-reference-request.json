@@ -1,0 +1,18 @@
+{
+  "id": "template-reference-request",
+  "title": "Reference request pack",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "An email to send, and a one-page summary that makes it easier for someone to write you a strong reference.",
+  "url": "templates/reference-request.docx",
+  "takes": "About 20 minutes",
+  "for_types": [
+    "scholarship",
+    "prize"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

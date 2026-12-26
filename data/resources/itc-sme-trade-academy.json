@@ -1,0 +1,21 @@
+{
+  "id": "itc-sme-trade-academy",
+  "title": "Courses for small businesses",
+  "provider": "International Trade Centre, SME Trade Academy",
+  "need": "writing",
+  "cost": "free",
+  "summary": "More than 100 online courses on exporting, online selling, starting a business and understanding markets.",
+  "good_to_know": "It also runs longer diplomas, so check whether those cost money.",
+  "url": "https://learning.intracen.org/local/itcacademy/page.php?id=59",
+  "for_types": [
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "template-cash-flow",
+  "title": "12-month cash flow",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "See the month when your money would run out, before you promise to pay first and claim later.",
+  "url": "templates/cash-flow.xlsx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "subsidy",
+    "grant",
+    "tender",
+    "prize"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

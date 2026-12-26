@@ -1,0 +1,26 @@
+{
+  "id": "kenya-licensed-auditors",
+  "title": "Find a licensed accountant in Kenya",
+  "provider": "Institute of Certified Public Accountants of Kenya",
+  "need": "money",
+  "cost": "paid",
+  "price": "Ask each firm",
+  "summary": "The professional body's list of firms that are allowed to practise.",
+  "good_to_know": "The list we saw is from 2024, so ask the firm to show its current licence.",
+  "url": "https://old.icpak.com/cpa-directory",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

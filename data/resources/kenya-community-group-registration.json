@@ -1,0 +1,22 @@
+{
+  "id": "kenya-community-group-registration",
+  "title": "Register a community group in Kenya",
+  "provider": "State Department for Social Protection",
+  "need": "register",
+  "cost": "paid",
+  "price": "KSh 5,000 for a CBO, KSh 1,000 for a self-help group",
+  "summary": "You need a name search, minutes of the meeting that agreed to register, a signed member list, members' IDs and a constitution.",
+  "good_to_know": "Certificates have to be renewed, and progress reports are required.",
+  "url": "https://socialprotection.go.ke/services-group-registration",
+  "for_types": [
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

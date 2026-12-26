@@ -1,0 +1,21 @@
+{
+  "id": "atingi-courses",
+  "title": "Free courses with a certificate",
+  "provider": "atingi",
+  "need": "study",
+  "cost": "free",
+  "summary": "Short online courses for work, digital and business skills, in several languages. You only need to register.",
+  "good_to_know": "A free certificate comes with each course. It can support an application when you have no degree.",
+  "url": "https://support.atingi.org/help/en-gb/23-about-atingi/59-what-is-atingi",
+  "for_types": [
+    "scholarship",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Students & researchers",
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "last_verified_on": "2026-12-26"
+}

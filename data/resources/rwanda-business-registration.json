@@ -1,0 +1,26 @@
+{
+  "id": "rwanda-business-registration",
+  "title": "Register a business in Rwanda",
+  "provider": "Rwanda Revenue Authority and Rwanda Development Board",
+  "need": "register",
+  "cost": "free",
+  "summary": "Register online with the Rwanda Development Board. The tax office says to do it within seven days of starting.",
+  "good_to_know": "It is free if you do it yourself. Some internet cafés charge for their help.",
+  "url": "https://www.rra.gov.rw/en/domestic-tax-services/registration-de-registration/default-title",
+  "takes": "Immediate, says the tax office",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "RW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

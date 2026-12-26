@@ -1,0 +1,22 @@
+{
+  "id": "template-budget-and-work-plan",
+  "title": "Budget and work plan",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Work out every cost, add running costs and price rises, and see the total in the funder's currency.",
+  "url": "templates/budget-and-work-plan.xlsx",
+  "takes": "About 1 hour",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

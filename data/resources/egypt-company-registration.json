@@ -1,0 +1,25 @@
+{
+  "id": "egypt-company-registration",
+  "title": "Register a company in Egypt",
+  "provider": "General Authority for Investment (GAFI)",
+  "need": "register",
+  "cost": "ask",
+  "summary": "Open a sole business, a partnership or a limited liability company online, and sign the papers electronically.",
+  "good_to_know": "You see the papers, fees and time after you choose the type. Payment is by credit card.",
+  "url": "https://gafi.gov.eg/en/contenttemplate/ca1b9d8b-76d1-46dc-a677-eb4ba5ccaae3",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "EG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

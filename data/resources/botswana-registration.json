@@ -1,0 +1,27 @@
+{
+  "id": "botswana-registration",
+  "title": "Register a company or business name in Botswana",
+  "provider": "Companies and Intellectual Property Authority",
+  "need": "register",
+  "cost": "paid",
+  "price": "P150 for a business name, P360 for a company, online",
+  "summary": "A company limited by guarantee costs P4,600 online. Reserving a name is P20.",
+  "good_to_know": "Doing it at the office costs much more. The fee list has no date, so check before you pay.",
+  "url": "https://www.cipa.co.bw/wp-content/uploads/2019/10/fees-for-frequently-used-services.pdf",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "BW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

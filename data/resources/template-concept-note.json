@@ -1,0 +1,21 @@
+{
+  "id": "template-concept-note",
+  "title": "Concept note",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Two pages with a prompt under every heading, and a checklist for the day you send it.",
+  "url": "templates/concept-note.docx",
+  "takes": "About 2 hours",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

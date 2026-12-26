@@ -1,0 +1,21 @@
+{
+  "id": "bidwise-south-africa",
+  "title": "Bid documents and compliance, South Africa",
+  "provider": "BidWise Consulting SA",
+  "need": "bids",
+  "cost": "ask",
+  "summary": "Prepares bid documents and helps with supplier database registration and B-BBEE advice.",
+  "good_to_know": "The first consultation is free. Get the price in writing before you go further.",
+  "url": "https://www.bidwise.co.za/",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "zimbabwe-tax-certificate",
+  "title": "Tax registration and clearance in Zimbabwe",
+  "provider": "Zimbabwe Revenue Authority",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "The tax office says you pay nothing to register for tax or to get a tax clearance.",
+  "good_to_know": "If someone asks for a fee, check with the tax office before you pay.",
+  "url": "https://www.zimra.co.zw/frequently-asked-questions",
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

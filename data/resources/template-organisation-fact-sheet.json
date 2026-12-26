@@ -1,0 +1,24 @@
+{
+  "id": "template-organisation-fact-sheet",
+  "title": "Organisation fact sheet",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "The answers funders ask for again and again, kept in one place, with a list of papers to have ready.",
+  "url": "templates/organisation-fact-sheet.docx",
+  "takes": "About 45 minutes",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

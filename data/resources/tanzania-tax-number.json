@@ -1,0 +1,28 @@
+{
+  "id": "tanzania-tax-number",
+  "title": "Tax number and clearance in Tanzania",
+  "provider": "Tanzania Revenue Authority",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Apply for a tax number on the taxpayer portal within 15 days of starting. Tax clearance comes from the same portal.",
+  "good_to_know": "You need the tax clearance to get a business licence.",
+  "url": "https://www.tra.go.tz/page/starting-business-income-for-individuals-and-paying-taxes",
+  "bring": [
+    "National ID, passport or voter ID",
+    "Letter from the local government office",
+    "Lease or title deed for the business place"
+  ],
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "TZ"
+  ],
+  "last_verified_on": "2026-12-26"
+}

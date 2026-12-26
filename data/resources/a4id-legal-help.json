@@ -1,0 +1,21 @@
+{
+  "id": "a4id-legal-help",
+  "title": "Free legal advice for a project",
+  "provider": "Advocates for International Development (A4ID)",
+  "need": "legal",
+  "cost": "free",
+  "summary": "Matches NGOs and social enterprises with law firms that work for free, for example on a contract or partnership agreement.",
+  "good_to_know": "Your work must support sustainable development, and the advice is for a specific project.",
+  "url": "https://a4id.org/pro-bono-legal-service/",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

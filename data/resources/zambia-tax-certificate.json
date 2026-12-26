@@ -1,0 +1,29 @@
+{
+  "id": "zambia-tax-certificate",
+  "title": "Tax clearance certificate in Zambia",
+  "provider": "Zambia Revenue Authority",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Apply on the tax office's website. It is issued automatically when nothing is owed.",
+  "good_to_know": "It lasts one year, but it is cancelled if you file or pay late.",
+  "url": "https://www.zra.org.zm/wp-content/uploads/2023/06/Tax-Clearance-Certificate.pdf",
+  "takes": "Automatic if you owe nothing",
+  "bring": [
+    "Taxpayer number (TPIN) for the right taxes",
+    "No unpaid taxes, or an agreement with your local tax office"
+  ],
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZM"
+  ],
+  "last_verified_on": "2026-12-26"
+}

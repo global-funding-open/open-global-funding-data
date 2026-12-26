@@ -1,0 +1,18 @@
+{
+  "id": "humentum-health-check",
+  "title": "Check the health of your finances",
+  "provider": "Humentum",
+  "need": "money",
+  "cost": "free",
+  "summary": "A tool that shows small and medium NGOs how well they manage money, and what to fix first. You do not need to be an accountant.",
+  "good_to_know": "It is a tool to use yourself, not one-to-one help.",
+  "url": "https://humentum.org/resources/humentum-finance-health-check/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

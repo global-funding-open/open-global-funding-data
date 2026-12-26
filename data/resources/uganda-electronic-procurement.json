@@ -1,0 +1,22 @@
+{
+  "id": "uganda-electronic-procurement",
+  "title": "Register as a government supplier, Uganda",
+  "provider": "Electronic Government Procurement",
+  "need": "supplier",
+  "cost": "paid",
+  "price": "Renewal is UGX 50,000 for each category",
+  "summary": "Answers to common questions on registering as a person, a company or a co-operative.",
+  "good_to_know": "A local company needs a trading licence, registration number and tax number.",
+  "url": "https://egpuganda.go.ug/images/help-guides/revisedfaqs.pdf",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

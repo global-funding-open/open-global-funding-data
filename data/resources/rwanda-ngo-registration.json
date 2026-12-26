@@ -1,0 +1,24 @@
+{
+  "id": "rwanda-ngo-registration",
+  "title": "Register an NGO in Rwanda",
+  "provider": "Rwanda Governance Board",
+  "need": "register",
+  "cost": "paid",
+  "price": "RWF 300,000, not refunded",
+  "summary": "The official list of ten documents, including statutes signed by a notary, a letter from the district, and a yearly plan and budget.",
+  "good_to_know": "The statutes must be in Kinyarwanda and one other official language.",
+  "url": "https://www.rgb.rw/fileadmin/user_upload/RGB/Laws_and_regulations/NNGO_Application_Requirements__10_.pdf",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "RW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

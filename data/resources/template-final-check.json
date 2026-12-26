@@ -1,0 +1,27 @@
+{
+  "id": "template-final-check",
+  "title": "Final check before you send",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "One page of last checks for every application, plus one line for each type of funding.",
+  "good_to_know": "Do it the day before the deadline, with someone who did not write the application.",
+  "url": "templates/final-check.docx",
+  "takes": "About 15 minutes",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher",
+    "prize",
+    "tender",
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

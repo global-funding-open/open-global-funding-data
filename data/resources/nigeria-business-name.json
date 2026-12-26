@@ -1,0 +1,25 @@
+{
+  "id": "nigeria-business-name",
+  "title": "Register a business name in Nigeria",
+  "provider": "Corporate Affairs Commission",
+  "need": "register",
+  "cost": "paid",
+  "price": "See the fee list on its website",
+  "summary": "Check the name, fill in the form online and pay. You can do this yourself without a lawyer.",
+  "url": "https://www.cac.gov.ng/services/business-name",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

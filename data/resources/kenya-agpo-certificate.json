@@ -1,0 +1,21 @@
+{
+  "id": "kenya-agpo-certificate",
+  "title": "Get an AGPO certificate, Kenya",
+  "provider": "National Treasury",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Opens the government tenders that are set aside for businesses owned by women, young people and people with disabilities.",
+  "good_to_know": "You need a registered business and a tax compliance certificate first.",
+  "url": "https://agpo.go.ke/pages/agpo-registration-requirements",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

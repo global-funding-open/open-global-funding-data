@@ -1,0 +1,33 @@
+{
+  "id": "namibia-registration",
+  "title": "Register a business or non-profit in Namibia",
+  "provider": "Business and Intellectual Property Authority",
+  "need": "register",
+  "cost": "paid",
+  "price": "N$150 for a close corporation, plus N$75 for the name",
+  "summary": "Register a close corporation, a company or a Section 21 non-profit company. A sole trader can protect a name for N$300.",
+  "good_to_know": "Company fees depend on the share capital, and the articles must be notarised.",
+  "url": "https://www.bipa.na/business-registration/",
+  "takes": "Close corporation: 3 days for the name, then 5. Company: about 25 days",
+  "bring": [
+    "Up to six possible names",
+    "Certified ID of each member",
+    "Letter from a registered accountant, for a close corporation"
+  ],
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

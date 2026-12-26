@@ -1,0 +1,24 @@
+{
+  "id": "template-first-30-days",
+  "title": "You won: the first 30 days",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "A week-by-week checklist for the agreement, the money, the team and the report dates.",
+  "good_to_know": "Read the agreement before you sign, and ask your questions in writing.",
+  "url": "templates/first-30-days.docx",
+  "takes": "About 20 minutes to read, then a month to use",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

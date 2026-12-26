@@ -1,0 +1,32 @@
+{
+  "id": "benin-business-registration",
+  "title": "Register a business in Benin",
+  "provider": "APIEx, monentreprise.bj",
+  "need": "register",
+  "cost": "paid",
+  "price": "FCFA 10,000 for a sole trader, 22,000 for a SARL",
+  "summary": "Create your business online and pay by mobile money or card. The website is in French.",
+  "good_to_know": "The official guide has no date, so check the price on the website.",
+  "url": "https://monentreprise.bj/APIEX_Guide_pratique_v2_3e1993847e.pdf",
+  "takes": "3 working hours",
+  "bring": [
+    "Biometric ID card or personal identification certificate",
+    "Criminal record extract under three months old, or a sworn statement",
+    "Recent passport photo on a white background"
+  ],
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "BJ"
+  ],
+  "last_verified_on": "2026-12-26"
+}

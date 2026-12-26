@@ -1,0 +1,26 @@
+{
+  "id": "tanzania-business-name",
+  "title": "Register a business in Tanzania",
+  "provider": "BRELA",
+  "need": "register",
+  "cost": "paid",
+  "price": "TSh 15,000 for a business name, then TSh 5,000 a year",
+  "summary": "Register a business name or company online. The website is mostly in Swahili.",
+  "good_to_know": "Companies pay a different fee, listed on the same site.",
+  "url": "https://www.brela.go.tz/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "TZ"
+  ],
+  "last_verified_on": "2026-12-26"
+}

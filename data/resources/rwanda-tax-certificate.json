@@ -1,0 +1,30 @@
+{
+  "id": "rwanda-tax-certificate",
+  "title": "Tax clearance certificate in Rwanda",
+  "provider": "Rwanda Revenue Authority",
+  "need": "supplier",
+  "cost": "paid",
+  "price": "RWF 5,000",
+  "summary": "Any registered taxpayer can get it online once the account shows no unpaid tax.",
+  "good_to_know": "It is valid for only three months, so time it for the deadline.",
+  "url": "https://www.rra.gov.rw/en/domestic-tax-services/other-services/about-tax-clearance-certificate-tcc",
+  "takes": "Up to 15 minutes",
+  "bring": [
+    "Tax identification number",
+    "No unpaid taxes"
+  ],
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "RW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

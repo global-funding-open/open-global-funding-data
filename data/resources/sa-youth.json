@@ -1,0 +1,20 @@
+{
+  "id": "sa-youth",
+  "title": "SA Youth: bursaries and learnerships",
+  "provider": "Harambee Youth Employment Accelerator",
+  "need": "study",
+  "cost": "free",
+  "summary": "Lists bursaries, learnerships, work experience and volunteer places near you. For unemployed people aged 18 to 34.",
+  "good_to_know": "You need a South African or refugee ID number.",
+  "url": "https://harambee.co.za/work-seekers/",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

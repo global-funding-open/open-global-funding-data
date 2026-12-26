@@ -1,0 +1,19 @@
+{
+  "id": "world-bank-business-guide",
+  "title": "Guide to winning World Bank contracts",
+  "provider": "World Bank",
+  "need": "bids",
+  "cost": "free",
+  "summary": "How to find and bid for contracts on projects the World Bank pays for. Many tenders on our list are this kind.",
+  "good_to_know": "A long PDF from April 2024, so download it on wifi.",
+  "url": "https://thedocs.worldbank.org/en/doc/02dfc125b8474462b40cdcb71fbfc931-0290012024/original/WB-Finding-Business-Opportunities-WEB-FINAL.pdf",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

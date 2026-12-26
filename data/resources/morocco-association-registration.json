@@ -1,0 +1,31 @@
+{
+  "id": "morocco-association-registration",
+  "title": "Declare an association in Morocco",
+  "provider": "General Secretariat of the Government",
+  "need": "register",
+  "cost": "ask",
+  "summary": "File a declaration with the local authority where the association is based. You get a stamped receipt on the spot.",
+  "good_to_know": "The guide is in French. It mentions stamp duty but no amount.",
+  "url": "https://www.sgg.gov.ma/Portals/0/association_pdf/Procedure_declaration_association.pdf",
+  "takes": "Final receipt within 60 days",
+  "bring": [
+    "Signed declaration with the name, purpose and address",
+    "Statutes",
+    "Minutes of the founding meeting",
+    "List of board members with their details and roles",
+    "Copies of their ID cards"
+  ],
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "MA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

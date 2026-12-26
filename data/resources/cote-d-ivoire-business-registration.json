@@ -1,0 +1,36 @@
+{
+  "id": "cote-d-ivoire-business-registration",
+  "title": "Register a SARL in Côte d'Ivoire",
+  "provider": "CEPICI",
+  "need": "register",
+  "cost": "paid",
+  "price": "FCFA 15,000 in court registry fees, plus tax on the lease",
+  "summary": "The official list of papers for a SARL with capital under FCFA 10 million. It is in French.",
+  "good_to_know": "The tax on the lease is 2.5% of the total rent. The list has no date, so ask CEPICI to confirm.",
+  "url": "https://www.cepici.gouv.ci/web/docs/liste-des-pieces-a-fournir-sarl-capital-inf-a-10-000-000-f-cfa.pdf",
+  "bring": [
+    "ID of partners and managers",
+    "Signed articles of association, one for each partner",
+    "Declaration of subscription and payment",
+    "Lease, or a contract for your address",
+    "Criminal record extract of managers, under three months old",
+    "Certified list of managers",
+    "Map of the business place",
+    "Signed single form for a company"
+  ],
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "CI"
+  ],
+  "last_verified_on": "2026-12-26"
+}

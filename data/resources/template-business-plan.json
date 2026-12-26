@@ -1,0 +1,21 @@
+{
+  "id": "template-business-plan",
+  "title": "Short business plan",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Questions about your customers, prices, costs and what the money will change. Aim for five pages when it is filled in.",
+  "url": "templates/business-plan.docx",
+  "takes": "About 1 day",
+  "for_types": [
+    "subsidy",
+    "prize",
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

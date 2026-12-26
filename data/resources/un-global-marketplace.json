@@ -1,0 +1,18 @@
+{
+  "id": "un-global-marketplace",
+  "title": "Register to sell to the United Nations",
+  "provider": "UN Global Marketplace",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "One registration that many UN agencies use to find suppliers. Start with the basic level.",
+  "good_to_know": "It is for registered companies. The email alert service, UNGM Pro, costs money, and you do not need it to register.",
+  "url": "https://help.ungm.org/hc/en-us/articles/360012808340-What-are-the-requirements-for-registration-on-UNGM",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

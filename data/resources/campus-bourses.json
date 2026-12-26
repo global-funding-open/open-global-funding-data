@@ -1,0 +1,17 @@
+{
+  "id": "campus-bourses",
+  "title": "Find a scholarship for France",
+  "provider": "Campus France",
+  "need": "study",
+  "cost": "ask",
+  "summary": "A search engine for grants to study, train or do research in France. Search by nationality, subject and level.",
+  "good_to_know": "The leaflet gives the address: campusbourses.campusfrance.org.",
+  "url": "https://ressources.campusfrance.org/pratique/flyers/en/flyer_CampusBourses_en.pdf",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

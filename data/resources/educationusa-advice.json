@@ -1,0 +1,17 @@
+{
+  "id": "educationusa-advice",
+  "title": "Advice on studying in the United States",
+  "provider": "EducationUSA, US Department of State",
+  "need": "study",
+  "cost": "ask",
+  "summary": "Advice centres in many African countries that explain how to apply and how to look for financial aid.",
+  "good_to_know": "Some centres are free. Others charge for membership or test materials, so ask first.",
+  "url": "https://educationusa.state.gov/find-advising-center",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

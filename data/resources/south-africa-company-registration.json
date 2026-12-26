@@ -1,0 +1,26 @@
+{
+  "id": "south-africa-company-registration",
+  "title": "Register a company in South Africa",
+  "provider": "BizPortal, Companies and Intellectual Property Commission",
+  "need": "register",
+  "cost": "paid",
+  "price": "R125, plus R50 for a name",
+  "summary": "Register online yourself with a South African ID number.",
+  "good_to_know": "Each director needs their own phone number and email address.",
+  "url": "https://www.bizportal.gov.za/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

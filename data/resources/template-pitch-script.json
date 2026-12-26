@@ -1,0 +1,21 @@
+{
+  "id": "template-pitch-script",
+  "title": "Two-minute pitch script",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "For prizes that want a video or a live pitch. It gives you timings, prompts and filming tips for a phone.",
+  "url": "templates/pitch-script.docx",
+  "takes": "About 45 minutes",
+  "for_types": [
+    "prize",
+    "grant"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Community groups & CBOs",
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

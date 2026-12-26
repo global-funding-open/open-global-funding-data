@@ -1,0 +1,21 @@
+{
+  "id": "template-quotation-comparison",
+  "title": "Quotation comparison",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Compare up to four suppliers side by side and record why you chose one. Several embassy grants ask for two or three quotations.",
+  "url": "templates/quotation-comparison.xlsx",
+  "takes": "About 20 minutes",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses"
+  ],
+  "last_verified_on": "2026-12-26"
+}

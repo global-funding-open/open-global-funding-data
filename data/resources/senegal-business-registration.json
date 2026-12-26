@@ -1,0 +1,25 @@
+{
+  "id": "senegal-business-registration",
+  "title": "Register a business in Senegal",
+  "provider": "Senegal business procedures portal",
+  "need": "register",
+  "cost": "ask",
+  "summary": "Step-by-step procedures for a sole trader or a company, through the APIX one-stop shop in Dakar.",
+  "good_to_know": "In French.",
+  "url": "https://senegal.eregulations.org/menu/32?l=fr",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "SN"
+  ],
+  "last_verified_on": "2026-12-26"
+}

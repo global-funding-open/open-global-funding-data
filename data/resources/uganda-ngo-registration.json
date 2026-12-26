@@ -1,0 +1,35 @@
+{
+  "id": "uganda-ngo-registration",
+  "title": "Register an NGO in Uganda",
+  "provider": "National Bureau for NGOs",
+  "need": "register",
+  "cost": "paid",
+  "price": "UGX 100,000 to register, then UGX 60,000 a year for the permit",
+  "summary": "For organisations controlled by Ugandan citizens. You choose a permit of up to five years.",
+  "good_to_know": "First register as a company limited by guarantee, because the bureau asks for that certificate.",
+  "url": "https://ngobureau.go.ug/en/services/registration-of-an-indigenous-ngo",
+  "bring": [
+    "Forms A and D, signed by at least two founders",
+    "Certified certificate of incorporation",
+    "Constitution, or memorandum and articles",
+    "Work plan and budget",
+    "Chart of how you are run and a statement of your funding sources",
+    "Founders' IDs and passport photos",
+    "Signed minutes that agree to register",
+    "Recommendations from the district NGO committee and from a ministry or agency",
+    "Proof that you paid the fees"
+  ],
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

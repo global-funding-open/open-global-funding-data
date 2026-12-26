@@ -1,0 +1,20 @@
+{
+  "id": "eu-participant-register",
+  "title": "Get your EU participant number (PIC)",
+  "provider": "European Commission",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "You need this nine-digit number before you can send a proposal through the EU funding portal.",
+  "good_to_know": "If you win, they check your legal papers and bank account.",
+  "url": "https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867802/Participant+Register+%E2%80%94+Register+your+organisation",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

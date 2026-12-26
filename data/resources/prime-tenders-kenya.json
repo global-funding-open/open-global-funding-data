@@ -1,0 +1,22 @@
+{
+  "id": "prime-tenders-kenya",
+  "title": "Tender preparation in Kenya",
+  "provider": "Prime Tenders",
+  "need": "bids",
+  "cost": "paid",
+  "price": "From KSh 6,000 a tender",
+  "summary": "Puts your documents together, writes the technical and financial parts, and checks them against the rules.",
+  "good_to_know": "Tender fees, bid bonds and certificates cost extra. The firm says it cannot promise a win.",
+  "url": "https://primetenders.co.ke/pricing/",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

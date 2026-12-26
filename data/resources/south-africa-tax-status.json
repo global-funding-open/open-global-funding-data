@@ -1,0 +1,24 @@
+{
+  "id": "south-africa-tax-status",
+  "title": "Get your tax compliance PIN, South Africa",
+  "provider": "South African Revenue Service",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Shows a buyer or funder that your taxes are in order. Request it online and choose \"Good standing\".",
+  "good_to_know": "This page is written for individuals. Companies request it in eFiling too.",
+  "url": "https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/how-to-request-your-tax-compliance-status/",
+  "for_types": [
+    "tender",
+    "subsidy",
+    "grant"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

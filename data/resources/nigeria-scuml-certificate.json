@@ -1,0 +1,31 @@
+{
+  "id": "nigeria-scuml-certificate",
+  "title": "SCUML certificate in Nigeria",
+  "provider": "Special Control Unit against Money Laundering, EFCC",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "Banks often ask non-profits and some types of business for this certificate. Registration is online.",
+  "good_to_know": "It is free. Do not pay anyone who offers to sell it.",
+  "url": "https://scuml.efcc.gov.ng/wp-content/uploads/2025/10/SCUML-Registration-Guideline1.pdf",
+  "bring": [
+    "CAC certificate",
+    "Constitution for incorporated trustees, or memorandum and articles for a company",
+    "Status report, for a company or business name",
+    "Printout of your tax number"
+  ],
+  "for_types": [
+    "grant",
+    "tender",
+    "subsidy",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

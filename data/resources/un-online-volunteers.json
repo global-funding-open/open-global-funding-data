@@ -1,0 +1,17 @@
+{
+  "id": "un-online-volunteers",
+  "title": "Online volunteers for your organisation",
+  "provider": "United Nations Volunteers",
+  "need": "legal",
+  "cost": "free",
+  "summary": "Volunteers who work with you over the internet, for example on writing, design or translation.",
+  "good_to_know": "Civil society groups must already be registered with the programme, have UN consultative (ECOSOC) status, or be a partner of a UN agency.",
+  "url": "https://explore.unv.org/ov-eligibility",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

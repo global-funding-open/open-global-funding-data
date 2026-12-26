@@ -1,0 +1,19 @@
+{
+  "id": "template-group-constitution",
+  "title": "Constitution for a community group",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "A short, plain set of rules to start from. Most registration offices and many funders ask for one.",
+  "good_to_know": "Your country may require certain clauses. Compare it with the registration office's own list before you sign.",
+  "url": "templates/group-constitution.docx",
+  "takes": "About 1 hour, plus a meeting",
+  "for_types": [
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,24 @@
+{
+  "id": "nigeria-incorporated-trustees",
+  "title": "Register an NGO in Nigeria",
+  "provider": "Corporate Affairs Commission",
+  "need": "register",
+  "cost": "paid",
+  "price": "See the fee list on its website",
+  "summary": "The usual form is \"incorporated trustees\". You need at least two trustees, a constitution, and minutes of the meeting that chose them.",
+  "good_to_know": "You may have to publish a notice in newspapers, which costs extra.",
+  "url": "https://www.cac.gov.ng/services/incorporated-trustees",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

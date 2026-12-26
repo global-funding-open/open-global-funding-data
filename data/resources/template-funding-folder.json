@@ -1,0 +1,25 @@
+{
+  "id": "template-funding-folder",
+  "title": "Funding folder",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "A ready-made set of folders for your papers, with a note in each one and our main templates inside.",
+  "good_to_know": "It is a zip file of about 260 KB. Open it on a computer, and keep the folder private.",
+  "url": "templates/funding-folder.zip",
+  "takes": "About an hour to fill",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,27 @@
+{
+  "id": "kenya-business-registration",
+  "title": "Register a business in Kenya",
+  "provider": "Business Registration Service",
+  "need": "register",
+  "cost": "paid",
+  "price": "KSh 950 for a business name, KSh 10,650 for a company",
+  "summary": "Register a business name or a private company online. A company limited by guarantee, used by some non-profits, costs KSh 10,000.",
+  "good_to_know": "The guarantee type also needs a vetting report first, which can add time.",
+  "url": "https://brs.go.ke/fee-schedule-companies-registry/",
+  "takes": "About 1 day for a name, 3 to 5 days for a company",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "last_verified_on": "2026-12-26"
+}

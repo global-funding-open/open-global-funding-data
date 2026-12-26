@@ -1,0 +1,22 @@
+{
+  "id": "south-africa-npo-registration",
+  "title": "Register a non-profit in South Africa",
+  "provider": "Department of Social Development",
+  "need": "register",
+  "cost": "free",
+  "summary": "Community groups, trusts and non-profit companies can all apply. A community group needs a constitution.",
+  "good_to_know": "It takes about two months, and you must send a report every year.",
+  "url": "https://www.gov.za/services/register-nonprofit-organisation",
+  "for_types": [
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

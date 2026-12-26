@@ -1,0 +1,26 @@
+{
+  "id": "ghana-business-registration",
+  "title": "Register a business in Ghana",
+  "provider": "Office of the Registrar of Companies",
+  "need": "register",
+  "cost": "paid",
+  "price": "GH₵130 for a business name, GH₵585 for a company in 2026",
+  "summary": "The official list of fees for a business name or a company limited by shares.",
+  "good_to_know": "A company also pays a 1% duty on its stated capital.",
+  "url": "https://orc.gov.gh/wp-content/uploads/2026/07/FINAL-FEES-AND-CHARGES-2026.pdf",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "last_verified_on": "2026-12-26"
+}

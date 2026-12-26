@@ -1,0 +1,18 @@
+{
+  "id": "template-expression-of-interest",
+  "title": "Expression of interest letter",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "For the first step of a consultancy tender, with a table for similar work you have done.",
+  "url": "templates/expression-of-interest.docx",
+  "takes": "About 2 hours",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

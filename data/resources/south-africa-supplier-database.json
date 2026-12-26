@@ -1,0 +1,22 @@
+{
+  "id": "south-africa-supplier-database",
+  "title": "Join the government supplier database, South Africa",
+  "provider": "National Treasury",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Suppliers to government register here. Have your ID, tax number, bank details, email and mobile number ready.",
+  "good_to_know": "If you cannot do it online, any government body can help you.",
+  "url": "https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "last_verified_on": "2026-12-26"
+}

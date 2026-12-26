@@ -1,0 +1,20 @@
+{
+  "id": "sam-gov-registration",
+  "title": "Register for US government funding",
+  "provider": "SAM.gov",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "US government grants and contracts usually need this registration and the ID number that comes with it.",
+  "good_to_know": "Start at least a month early. If someone offers to do it for a fee, know that the official site is free.",
+  "url": "https://sam.gov/entity-registration",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

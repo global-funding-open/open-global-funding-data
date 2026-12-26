@@ -1,0 +1,22 @@
+{
+  "id": "template-partner-agreement",
+  "title": "Agreement with a partner or fiscal sponsor",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Who holds the money, how fast you get your share, what fee is kept, and what happens if you disagree.",
+  "good_to_know": "For larger sums, ask a lawyer to read it first. A4ID, below, offers free legal help.",
+  "url": "templates/partner-agreement.docx",
+  "takes": "About 1 hour, plus a talk with your partner",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

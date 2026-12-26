@@ -1,0 +1,24 @@
+{
+  "id": "ghana-ngo-registration",
+  "title": "Register an NGO in Ghana",
+  "provider": "Office of the Registrar of Companies",
+  "need": "register",
+  "cost": "paid",
+  "price": "GH₵490 in 2026",
+  "summary": "NGOs usually register as a company limited by guarantee. You need two directors, a secretary and an auditor who agrees to act.",
+  "good_to_know": "The auditor must be licensed in Ghana and will charge separately.",
+  "url": "https://orc.gov.gh/service/incorporation-of-company-limited-by-guarantee/",
+  "for_types": [
+    "grant",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "last_verified_on": "2026-12-26"
+}

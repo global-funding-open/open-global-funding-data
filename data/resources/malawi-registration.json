@@ -1,0 +1,33 @@
+{
+  "id": "malawi-registration",
+  "title": "Register a business or a trust in Malawi",
+  "provider": "Registrar General",
+  "need": "register",
+  "cost": "paid",
+  "price": "MK 10,000 for a business name, MK 75,000 for a company",
+  "summary": "Register a business name, a company, or a charity under the Trustees Incorporation Act. You apply online.",
+  "good_to_know": "The fee list is from 2020, so check first. Existing businesses must re-register by 31 December 2026.",
+  "url": "https://registrargeneral.gov.mw/",
+  "bring": [
+    "Tax number from the Malawi Revenue Authority",
+    "The name you want, not too close to an existing one",
+    "Partnership agreement, if you have one"
+  ],
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "MW"
+  ],
+  "last_verified_on": "2026-12-26"
+}

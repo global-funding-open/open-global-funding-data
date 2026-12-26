@@ -1,0 +1,25 @@
+{
+  "id": "ghana-enterprises-agency",
+  "title": "Business advice in Ghana",
+  "provider": "Ghana Enterprises Agency",
+  "need": "writing",
+  "cost": "ask",
+  "summary": "Business advisers in more than 200 centres, with programmes for women, young people and people with disabilities.",
+  "good_to_know": "Its website does not list prices, so ask your nearest centre.",
+  "url": "https://gea.gov.gh/",
+  "for_types": [
+    "subsidy",
+    "tender",
+    "prize",
+    "grant",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "last_verified_on": "2026-12-26"
+}

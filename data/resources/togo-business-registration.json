@@ -1,0 +1,27 @@
+{
+  "id": "togo-business-registration",
+  "title": "Register a business in Togo",
+  "provider": "Centre de Formalités des Entreprises",
+  "need": "register",
+  "cost": "paid",
+  "price": "FCFA 25,400 for a sole trader, 28,250 for a company",
+  "summary": "For people from Togo and ECOWAS countries. One card holds your trade register, tax and social security numbers.",
+  "good_to_know": "The website is in French. People from outside ECOWAS pay FCFA 5,000 more.",
+  "url": "https://www.cfetogo.tg/",
+  "takes": "Under 4 hours, says the centre",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "prize",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "TG"
+  ],
+  "last_verified_on": "2026-12-26"
+}

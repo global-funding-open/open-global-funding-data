@@ -1,0 +1,28 @@
+{
+  "id": "ghana-tax-certificate",
+  "title": "Tax clearance certificate in Ghana",
+  "provider": "Ghana Revenue Authority",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "Ask for it on the taxpayer portal or app, or in writing, and say what you need it for.",
+  "good_to_know": "It is valid only for the period and purpose written on it.",
+  "url": "https://gra.gov.gh/domestic-tax/tax-clearance-certificate/",
+  "bring": [
+    "Taxpayer identification number",
+    "No unpaid taxes or missing returns"
+  ],
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "last_verified_on": "2026-12-26"
+}

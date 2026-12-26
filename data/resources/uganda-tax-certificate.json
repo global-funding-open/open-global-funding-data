@@ -1,0 +1,29 @@
+{
+  "id": "uganda-tax-certificate",
+  "title": "Tax clearance certificate in Uganda",
+  "provider": "Uganda Revenue Authority",
+  "need": "supplier",
+  "cost": "ask",
+  "summary": "For buyers and funders who want proof that your taxes are in order. It can cover a year or a single deal.",
+  "good_to_know": "The page says it may be issued only to clients followed for at least three years. New groups should ask first.",
+  "url": "https://ura.go.ug/?p=9413",
+  "bring": [
+    "Up-to-date tax registration",
+    "All returns sent in, including those of directors or partners",
+    "Taxes paid, or an agreement to pay in parts"
+  ],
+  "for_types": [
+    "tender",
+    "grant",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "last_verified_on": "2026-12-26"
+}
