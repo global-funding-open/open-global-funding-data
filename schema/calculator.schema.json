@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Calculator",
+  "description": "One calculator on calculators.html. One file each, in data/calculators/. It has either inputs and results, or steps that count back from a date.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["title", "summary", "for_types", "for_applicants"],
+  "oneOf": [{"required": ["inputs", "results"]}, {"required": ["steps"]}],
+  "dependentRequired": {"inputs": ["results"], "results": ["inputs"]},
+  "properties": {
+    "title": {"type": "string", "minLength": 5, "maxLength": 70},
+    "summary": {"type": "string", "minLength": 20, "maxLength": 200},
+    "order": {"type": "integer"},
+    "note": {"type": "string", "maxLength": 300},
+    "for_types": {"$ref": "resource.schema.json#/properties/for_types"},
+    "for_applicants": {"$ref": "resource.schema.json#/properties/for_applicants"},
+    "inputs": {"type": "array", "minItems": 1, "maxItems": 12, "items": {
+      "type": "object", "additionalProperties": false, "required": ["name", "label", "value", "kind"],
+      "properties": {
+        "name": {"type": "string", "pattern": "^[a-z][a-z_]*$"}, "label": {"type": "string", "maxLength": 80}, "hint": {"type": "string", "maxLength": 140},
+        "value": {"type": "number", "minimum": 0, "description": "The example shown at first."}, "kind": {"enum": ["money", "percent", "number"]}}}},
+    "results": {"type": "array", "minItems": 1, "maxItems": 12, "items": {
+      "type": "object", "additionalProperties": false, "required": ["name", "label", "formula", "kind"],
+      "properties": {
+        "name": {"type": "string", "pattern": "^[a-z][a-z_]*$"}, "label": {"type": "string", "maxLength": 80},
+        "formula": {"type": "string", "maxLength": 200, "description": "Uses + - * / ( ), numbers, max(a, b), min(a, b), up(a) to round up, and the names of inputs and earlier results."},
+        "kind": {"enum": ["money", "percent", "number"]}, "main": {"type": "boolean", "description": "Show this result in bold."}}}},
+    "steps": {"type": "array", "minItems": 2, "maxItems": 20, "items": {
+      "type": "object", "additionalProperties": false, "required": ["days", "text"],
+      "properties": {"days": {"type": "integer", "minimum": 0}, "text": {"type": "string", "maxLength": 160}}}}
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "title": "Can you afford this subsidy?",
+  "summary": "Many subsidies pay you back later. See what you must find first and what it really costs you.",
+  "order": 20,
+  "for_types": [
+    "subsidy",
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "cost",
+      "label": "Full price of what you want to buy",
+      "value": 10000,
+      "kind": "money"
+    },
+    {
+      "name": "share",
+      "label": "Share they pay back",
+      "value": 50,
+      "kind": "percent"
+    },
+    {
+      "name": "cash",
+      "label": "Money you can use now",
+      "value": 6000,
+      "kind": "money"
+    },
+    {
+      "name": "months",
+      "label": "Months until they pay you back",
+      "value": 6,
+      "kind": "number",
+      "hint": "Ask them for a typical time"
+    },
+    {
+      "name": "interest",
+      "label": "Yearly interest on a loan",
+      "value": 20,
+      "kind": "percent",
+      "hint": "Put 0 if you would not borrow"
+    }
+  ],
+  "results": [
+    {
+      "name": "back",
+      "label": "They pay back",
+      "formula": "cost * share / 100",
+      "kind": "money"
+    },
+    {
+      "name": "gap",
+      "label": "You still need to find before you buy",
+      "formula": "max(0, cost - cash)",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "loan",
+      "label": "Interest if you borrow that",
+      "formula": "gap * interest / 100 * months / 12",
+      "kind": "money"
+    },
+    {
+      "name": "final",
+      "label": "What it costs you in the end",
+      "formula": "cost - back + loan",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Do not order before the approval letter, unless the rules allow it."
+}

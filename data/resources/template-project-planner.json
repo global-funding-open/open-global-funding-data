@@ -1,0 +1,24 @@
+{
+  "id": "template-project-planner",
+  "title": "Project planner",
+  "provider": "SowCo",
+  "need": "spreadsheet",
+  "cost": "free",
+  "summary": "A results plan (logframe), a list of risks with scores, and a tracker for all your applications.",
+  "good_to_know": "Fill in the results plan before the budget.",
+  "url": "templates/project-planner.xlsx",
+  "takes": "About 2 hours",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -13,6 +13,7 @@ __HEADER__
 <nav class="types" aria-label="What would you like to do?" hidden>
 <ul>
 <li><a href="#submit">Submit funding</a></li>
+<li><a href="#service">Suggest a service</a></li>
 <li><a href="#report">Report a mistake</a></li>
 </ul>
 </nav>
@@ -36,6 +37,28 @@ __TYPE_OPTIONS__
 <p class="note" role="status">Please do not include bank details, passwords or private information about other people.</p>
 </form>
 <p><a data-repo="/issues/new?template=submit-grant.yml" hidden>Have a GitHub account? There is a detailed form for grants</a></p>
+</section>
+<section data-form="service" aria-labelledby="service-heading">
+<h2 id="service-heading">Suggest a service or template</h2>
+<p>Do you help people in Africa apply for funding, or know someone who does? Listing is free. We check each one on its own website, and we may leave some out.</p>
+<form class="send" method="post" action="https://api.web3forms.com/submit">
+<input type="hidden" name="access_key" value="__FORM_KEY__">
+<input type="hidden" name="subject" value="Service suggested to __SHORT_NAME__">
+<input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" aria-hidden="true" hidden>
+<label>Name of the service or template <input name="Name of the service" required maxlength="200"></label>
+<label>What it helps with <select name="Helps with" required>
+<option value="">Choose one</option>
+__NEED_OPTIONS__
+<option>Something else</option>
+</select></label>
+<label>Link to its page <input name="Link" inputmode="url" autocapitalize="off" spellcheck="false" required maxlength="500"></label>
+<label>Countries <small>Where people can use it</small><input name="Countries" required maxlength="200"></label>
+<label>Price <small>Optional. Free, or the price on its website</small><input name="Price" maxlength="100"></label>
+<label>Is this your own service? <select name="Own service" required><option value="">Choose one</option><option>Yes</option><option>No</option></select></label>
+<label>Your email <small>Optional. Only if you would like a reply</small><input type="email" name="email" autocomplete="email" maxlength="200"></label>
+<button class="primary">Send</button>
+<p class="note" role="status">Please do not include bank details, passwords or private information about other people.</p>
+</form>
 </section>
 <section data-form="report" aria-labelledby="report-heading">
 <h2 id="report-heading">Report a mistake</h2>
@@ -77,7 +100,7 @@ __FOOTER__
 (function () {
   var sections = [].slice.call(document.querySelectorAll("[data-form]")), tabs = document.querySelector("main .types");
   function view() {
-    var on = location.hash === "#report" ? "report" : "submit";
+    var on = ["#report", "#service"].indexOf(location.hash) < 0 ? "submit" : location.hash.slice(1);
     sections.forEach(function (s) { s.hidden = s.dataset.form !== on; });
     tabs.querySelectorAll("a").forEach(function (a) {
       if (a.hash === "#" + on) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current");

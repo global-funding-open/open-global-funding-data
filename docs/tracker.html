@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>My tracker: follow your funding applications | __SHORT_NAME__</title>
+<!--description: A free tracker for your grant, tender, prize and scholarship applications. No sign-in, and it stays on your own device.-->
+__HEAD__
+</head>
+<body>
+__HEADER__
+<main class="wrap prose track">
+<h1>My tracker</h1>
+<p>Keep every application in one place: what is due, what comes next and which papers are missing. It is free, and there is no sign-in.</p>
+<noscript><p>The tracker needs JavaScript. Our <a href="templates/project-planner.xlsx" download>project planner spreadsheet</a> has a sheet that does the same job.</p></noscript>
+<section class="keep" id="keep" aria-labelledby="keep-heading" hidden>
+<h2 id="keep-heading">Save a backup</h2>
+<p><strong>Your tracker is only on this device and in this browser.</strong> <span id="why">We cannot see it, so we cannot get it back for you. You lose it if you clear your browser, and some browsers, such as Safari, can delete it if you do not visit for a week.</span></p>
+<p id="state" role="status"></p>
+<div class="actions"><button type="button" class="primary" id="backup">Save a backup file</button><button type="button" id="open">Open a backup file</button><input type="file" id="file" accept=".json,application/json" hidden></div>
+<p class="note" id="how">Keep the file where only you can open it, such as an email to yourself or a private online folder. To move to another phone or computer, open this page there and choose "Open a backup file".</p>
+</section>
+<p id="message" class="message" role="status" hidden></p>
+<div class="actions" id="tools" hidden><button type="button" id="add">Add funding from somewhere else</button><button type="button" id="fromsaved" hidden></button></div>
+<form class="card new" id="new" hidden>
+<h2>Add funding from somewhere else</h2>
+<div class="fields">
+<div><label for="n-title">Name</label><input id="n-title" name="title" required maxlength="200"></div>
+<div><label for="n-funder">Who offers it</label><input id="n-funder" name="funder" maxlength="200"></div>
+<div><label for="n-type">Type</label><select id="n-type" name="type"></select></div>
+<div><label for="n-closes">Deadline, if there is one</label><input type="date" id="n-closes" name="closes"></div>
+<div><label for="n-url">Link to the official page</label><input id="n-url" name="url" inputmode="url" autocapitalize="off" spellcheck="false" maxlength="500"></div>
+</div>
+<div class="actions"><button class="primary">Add it</button><button type="button" id="cancel">Cancel</button></div>
+</form>
+<div id="empty" hidden>
+<h2>Nothing here yet</h2>
+<p>Find funding that fits you and press <strong>Track</strong> on the listing. It appears here with its deadline and a list of papers to collect.</p>
+<div class="actions"><a class="btn primary" href="./">Find funding</a></div>
+</div>
+<div id="board"></div>
+<div class="actions" id="exports" hidden><button type="button" id="dates">Add all deadlines to my calendar</button><button type="button" id="sheet">Download as a spreadsheet</button><a class="btn" id="share" target="_blank" rel="noopener">Share list on WhatsApp</a></div>
+<p class="note" id="footnote">Dates can change. Always check the deadline on the official page.</p>
+</main>
+__FOOTER__
+<script>
+"use strict";
+const S=/*__SETTINGS__*/{},$=id=>document.getElementById(id),KINDS=S.sections;
+const STAGES=[["checking","Checking the rules"],["writing","Writing"],["sent","Sent"],["won","Won"],["no","Not this time"]];
+const GROUPS=[["To do",["checking","writing"]],["Sent and waiting",["sent"]],["Won",["won"]],["Not this time",["no"]]];
+const PAPERS={
+  grant:["Rules on who can apply checked","Registration certificate and constitution","Accounts or bank statement","Budget","Letters of support"],
+  subsidy:["Rules on who can apply checked","Company registration and tax certificate","Quotations","Cash flow","Proof of your own share"],
+  voucher:["Rules on who can apply checked","Company registration","Quote from the supplier","What you need, in one page"],
+  prize:["Rules and who owns the idea checked","Proof that it works","Photos or video","Short pitch"],
+  tender:["Must-haves checked","Tender documents and receipt","Bid guarantee","Tax certificate valid on opening day","Signed and stamped forms","Price"],
+  scholarship:["Entry rules checked","Transcripts and certificates","References asked for","Personal statement","Language test","Passport or ID"]};
+const NEXT={
+  sent:["No answer yet? ","templates/emails-to-copy.docx","Email number 7 helps you follow up"],
+  won:["Congratulations. Start with the ","templates/first-30-days.docx","checklist for the first 30 days"],
+  no:["Ask what would have made it stronger. ","templates/emails-to-copy.docx","Email number 8 is ready to copy"]};
+const LIMITS={id:120,title:200,funder:200,url:500,next:300,who:100,amount:100,notes:4000};
+
+function el(tag,props,...kids){const n=document.createElement(tag);for(const k in props||{})k in n?n[k]=props[k]:n.setAttribute(k,props[k]);n.append(...kids.filter(x=>x!=null&&x!==""));return n}
+const day=d=>new Date(d+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"});
+const isDay=d=>typeof d==="string"&&/^\d{4}-\d\d-\d\d$/.test(d)&&!Number.isNaN(Date.parse(d));
+const today=()=>{const t=new Date();return[t.getFullYear(),String(t.getMonth()+1).padStart(2,"0"),String(t.getDate()).padStart(2,"0")].join("-")};
+const daysTo=d=>Math.round((Date.parse(d)-Date.parse(today()))/864e5);
+const kindOf=t=>KINDS.find(k=>k.category===t)||KINDS[0];
+const plural=(n,one,many)=>`${n} ${n===1?one:many}`;
+
+// A backup file can come from anywhere, so keep only what we expect. Text is always shown as text.
+function clean(x){
+  if(!x||typeof x!=="object"||typeof x.id!=="string"||typeof x.title!=="string"||!x.title.trim())return null;
+  const o={};for(const k in LIMITS)o[k]=typeof x[k]==="string"?x[k].slice(0,LIMITS[k]):"";
+  o.type=kindOf(x.type).category;o.stage=STAGES.some(([s])=>s===x.stage)?x.stage:"checking";
+  o.closes=isDay(x.closes)?x.closes:"";o.answer=isDay(x.answer)?x.answer:"";
+  if(!/^https?:\/\//i.test(o.url))o.url="";
+  o.listing=x.listing===true;o.changed=Number.isFinite(x.changed)?x.changed:0;
+  o.papers=(Array.isArray(x.papers)?x.papers:PAPERS[o.type].map(text=>({text}))).filter(p=>p&&typeof p.text==="string"&&p.text.trim()).slice(0,40).map(p=>({text:p.text.slice(0,200),done:p.done===true}));
+  return o}
+function read(){
+  try{const d=JSON.parse(localStorage.getItem("tracker"))||{};
+    return{items:(Array.isArray(d.items)?d.items:[]).map(clean).filter(Boolean),backup:Number.isFinite(d.backup)?d.backup:0,changed:Number.isFinite(d.changed)?d.changed:0}}
+  catch{return{items:[],backup:0,changed:0}}}
+let data=read(),opened=new Set(),listings=null;
+function write(item){
+  const now=Date.now();data.changed=now;if(item)item.changed=now;
+  store();state()}
+function store(){try{localStorage.setItem("tracker",JSON.stringify(data))}catch{tell("Your browser did not let us save this. Save a backup file now, or use another browser.",true)}}
+function tell(text,bad,undo){
+  const m=$("message");m.replaceChildren(text);m.classList.toggle("soon",!!bad);m.hidden=false;
+  if(undo)m.append(" ",el("button",{type:"button",className:"plain",onclick:()=>{undo();m.hidden=true}},"Undo"))}
+function state(){
+  const when=data.backup&&new Date(data.backup).toLocaleString("en-GB",{day:"numeric",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}),unsaved=data.items.length&&data.changed>data.backup;
+  $("state").className=unsaved?"soon":"done";
+  $("state").textContent=!data.items.length?"Open the file to carry on where you stopped.":!when?"You have not saved a backup yet.":unsaved?`You have changes that are not in your last backup (${when}).`:`Everything is in your backup from ${when}.`;
+  $("backup").hidden=!data.items.length;$("backup").classList.toggle("primary",!!unsaved);$("keep").classList.toggle("due",!!unsaved);$("how").hidden=$("why").hidden=!unsaved;$("keep-heading").textContent=data.items.length?"Save a backup":"Have a backup?"}
+
+function save(name,type,text){const a=el("a",{href:URL.createObjectURL(new Blob([text],{type})),download:name});document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1e4)}
+$("backup").onclick=()=>{
+  save(`my-funding-tracker-${today()}.json`,"application/json",JSON.stringify({kind:"opgfd-tracker",version:1,saved:new Date().toISOString(),items:data.items},null,2));
+  data.backup=Date.now();store();state();tell("Backup saved. Check that the file is in your downloads, then move it somewhere safe.")};
+$("open").onclick=()=>$("file").click();
+$("file").onchange=async()=>{
+  const f=$("file").files[0];$("file").value="";if(!f)return;
+  let got;try{if(f.size>5e6)throw 0;const d=JSON.parse(await f.text());if(d.kind!=="opgfd-tracker"||!Array.isArray(d.items))throw 0;got=d.items.map(clean).filter(Boolean)}
+  catch{return tell("This is not a backup from this tracker. Choose the file that starts with my-funding-tracker.",true)}
+  // Join the two, and keep the newer version of each application.
+  const before=JSON.parse(JSON.stringify(data));let added=0,updated=0;
+  for(const x of got){const i=data.items.findIndex(y=>y.id===x.id);if(i<0){data.items.push(x);added++}else if(x.changed>data.items[i].changed){data.items[i]=x;updated++}}
+  if(added||updated){if(before.items.length)data.changed=Date.now();else data.changed=data.backup=Date.now();store()}
+  render();tell(`Backup opened: ${plural(added,"application","applications")} added, ${updated} updated. Nothing was deleted.`,false,added||updated?()=>{data=before;store();render()}:null)};
+
+function due(x){
+  if(!x.closes)return["No fixed deadline",""];
+  const n=daysTo(x.closes),open=["checking","writing"].includes(x.stage);
+  if(!open)return["Deadline: "+day(x.closes),""];
+  return n<0?[`Closed ${day(x.closes)}`,"soon"]:[`Closes ${day(x.closes)} (${n===0?"today":n===1?"1 day left":n+" days left"})`,n<15?"soon":""]}
+function field(x,k,label,props={}){
+  const id=`${x.id}--${k}`,n=el(props.rows?"textarea":"input",{id,value:x[k],maxLength:LIMITS[k]||20,...props});if(!LIMITS[k])n.removeAttribute("maxlength");
+  n.oninput=()=>{x[k]=n.type==="date"&&!isDay(n.value)?"":n.value;write(x);if(k==="next")n.closest(".card").querySelector(".nextline").textContent=x.next?"Next: "+x.next:""};
+  if(k==="closes")n.onchange=()=>render(id);
+  return el("div",{className:props.rows?"wide-field":""},el("label",{htmlFor:id},label),n)}
+function papers(x){
+  const box=el("ul",{className:"papers"}),count=el("span",{});
+  const draw=()=>{
+    count.textContent=` (${x.papers.filter(p=>p.done).length} of ${x.papers.length} ready)`;
+    box.replaceChildren(...x.papers.map((p,i)=>el("li",{},el("label",{},el("input",{type:"checkbox",checked:p.done,onchange:e=>{p.done=e.target.checked;write(x);count.textContent=` (${x.papers.filter(q=>q.done).length} of ${x.papers.length} ready)`}})," "+p.text),
+      el("button",{type:"button",className:"plain","aria-label":"Remove "+p.text,onclick:()=>{x.papers.splice(i,1);write(x);draw()}},"✕"))))};
+  const input=el("input",{maxLength:200,"aria-label":"Add a paper or task",placeholder:"Add a paper or task"});
+  const add=()=>{if(!input.value.trim()||x.papers.length>=40)return;x.papers.push({text:input.value.trim(),done:false});input.value="";write(x);draw();input.focus()};
+  input.onkeydown=e=>{if(e.key==="Enter"){e.preventDefault();add()}};draw();
+  return el("div",{},el("h3",{},"Papers and tasks",count),box,el("div",{className:"addpaper"},input,el("button",{type:"button",onclick:add},"Add")))}
+function card(x){
+  const k=kindOf(x.type),[text,cls]=due(x),now=listings&&x.listing&&listings.find(g=>g.id===x.id),fresh=now&&now.deadline.closes_on,pick=`${x.id}--stage`;
+  const stage=el("select",{id:pick,onchange:()=>{x.stage=stage.value;write(x);render(pick)}},...STAGES.map(([v,t])=>new Option(t,v,false,v===x.stage)));
+  const box=el("div",{className:"details",id:x.id+"--more",hidden:!opened.has(x.id)},
+    el("div",{className:"fields"},field(x,"next","Next step",{placeholder:"For example, ask for two quotes"}),field(x,"who","Who is doing it"),field(x,"amount","Amount you ask for"),field(x,"closes","Deadline",{type:"date"}),field(x,"answer","Answer expected",{type:"date"}),field(x,"notes","Notes",{rows:3})),
+    papers(x),
+    el("p",{className:"help"},el("b",{},"Help: "),el("a",{href:`applying-for-${k.page}.html`},k.one+" guide"),", ",el("a",{href:`resources.html?for=${k.category}`},"templates and help"),", ",el("a",{href:"paperwork-by-country.html"},"paperwork by country")),
+    el("div",{className:"actions"},x.closes?el("button",{type:"button",onclick:()=>calendar([x])},"Add deadline to calendar"):"",x.listing?el("a",{className:"btn",href:"./#"+x.id},"See our listing"):"",
+      el("button",{type:"button",onclick:()=>{const i=data.items.indexOf(x);data.items.splice(i,1);write();render();tell(`Removed "${x.title}".`,false,()=>{data.items.splice(i,0,x);write(x);render()})}},"Remove")));
+  const more=el("button",{type:"button","aria-controls":box.id});
+  const open=on=>{box.hidden=!on;on?opened.add(x.id):opened.delete(x.id);more.textContent=on?"Close":"Plan and papers";more.setAttribute("aria-expanded",on)};
+  more.onclick=()=>open(box.hidden);open(opened.has(x.id));
+  const n=NEXT[x.stage];
+  return el("li",{className:"card",id:x.id},
+    el("h2",{},x.title),el("p",{className:"sub"},[k.one[0].toUpperCase()+k.one.slice(1),x.funder].filter(Boolean).join(", ")),
+    el("p",{className:cls+" due"},text),
+    isDay(fresh)&&fresh!==x.closes?el("p",{className:"soon"},`Our list now says ${day(fresh)}. `,el("button",{type:"button",className:"plain",onclick:()=>{x.closes=fresh;write(x);render()}},"Use this date")):"",
+    x.answer&&x.stage==="sent"?el("p",{},"Answer expected: "+day(x.answer)):"",
+    el("p",{className:"nextline"},x.next?"Next: "+x.next:""),
+    n?el("p",{className:"help"},n[0],el("a",{href:n[1],download:""},n[2]),"."):"",
+    el("div",{className:"actions"},el("label",{htmlFor:pick,className:"stage"},"Stage"),stage,more,x.url?el("a",{className:"btn",href:x.url,target:"_blank",rel:"noopener"},"Official page"):""),box)}
+function render(focus){
+  const by=(a,b)=>(a.closes||"9999").localeCompare(b.closes||"9999")||a.title.localeCompare(b.title);
+  $("board").replaceChildren(...GROUPS.flatMap(([name,stages])=>{const mine=data.items.filter(x=>stages.includes(x.stage)).sort(by);
+    return mine.length?[el("h2",{},`${name} (${mine.length})`),el("ul",{className:"cards"},...mine.map(card))]:[]}));
+  $("empty").hidden=data.items.length>0;$(data.items.length?"message":"footnote").before($("keep"));$("keep").hidden=$("tools").hidden=false;$("exports").hidden=!data.items.length;$("share").href="https://wa.me/?text="+encodeURIComponent("Funding we are following:\n\n"+data.items.filter(x=>x.stage!=="no").map(x=>[x.title,x.closes?"Closes "+day(x.closes):"",x.url].filter(Boolean).join("\n")).join("\n\n"));
+  $("dates").hidden=!upcoming().length;fromSaved();state();
+  if(focus&&$(focus))$(focus).focus()}
+
+const upcoming=()=>data.items.filter(x=>x.closes&&daysTo(x.closes)>=0&&["checking","writing"].includes(x.stage));
+function calendar(items){
+  const esc=s=>s.replace(/[\\;,]/g,"\\$&").replace(/\s+/g," "),stamp=new Date().toISOString().replace(/[-:]|\.\d+/g,"");
+  const lines=items.flatMap(x=>["BEGIN:VEVENT","UID:"+x.id+"@opgfd-tracker","DTSTAMP:"+stamp,"DTSTART;VALUE=DATE:"+x.closes.replace(/-/g,""),"DTEND;VALUE=DATE:"+new Date(Date.parse(x.closes)+864e5).toISOString().slice(0,10).replace(/-/g,""),
+    "SUMMARY:"+esc("Deadline: "+x.title),...(x.url?["URL:"+x.url.replace(/\s/g,"")]:[]),...["P14D","P3D"].flatMap(t=>["BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:"+esc("Deadline soon: "+x.title),"TRIGGER:-"+t,"END:VALARM"]),"END:VEVENT"]);
+  save("funding-deadlines.ics","text/calendar",["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//OpGFD//Tracker//EN",...lines,"END:VCALENDAR",""].join("\r\n"));
+  tell("Open the downloaded file to add it to your calendar. It asks your calendar to remind you 14 days and 3 days before.")}
+$("dates").onclick=()=>calendar(upcoming());
+$("sheet").onclick=()=>{
+  const cell=v=>{v=String(v);if(/^[=+\-@\t\r]/.test(v))v="'"+v;return'"'+v.replace(/"/g,'""')+'"'},stages=Object.fromEntries(STAGES);
+  const rows=[["Name","Who offers it","Type","Stage","Deadline","Next step","Who is doing it","Amount","Answer expected","Papers still missing","Notes","Link"],...data.items.map(x=>[x.title,x.funder,kindOf(x.type).one,stages[x.stage],x.closes,x.next,x.who,x.amount,x.answer,x.papers.filter(p=>!p.done).map(p=>p.text).join("; "),x.notes,x.url])];
+  save(`my-funding-tracker-${today()}.csv`,"text/csv","\ufeff"+rows.map(r=>r.map(cell).join(",")).join("\r\n"));tell("Spreadsheet downloaded. It is for reading and printing. To move your tracker to another device, use the backup file.")};
+
+const show=on=>{$("new").hidden=!on;if(on)$("n-title").focus();else $("add").focus()};
+$("n-type").append(...KINDS.map(k=>new Option(k.one[0].toUpperCase()+k.one.slice(1),k.category)));
+$("add").onclick=()=>show(true);$("cancel").onclick=()=>show(false);
+$("new").onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData($("new")));
+  if(v.url&&!/^https?:\/\//i.test(v.url))v.url="https://"+v.url.trim();
+  const x=clean({...v,id:"own-"+Date.now().toString(36)});if(!x)return;
+  data.items.push(x);opened.add(x.id);write(x);$("new").reset();show(false);render(x.id+"--next");tell(`Added "${x.title}".`)};
+
+// Listings come from our public list, for "Use this date" and for the ones saved with a star.
+const fromListing=g=>clean({id:g.id,title:g.title,funder:g.funder.name,type:g.category,url:g.application_url||g.official_url,closes:g.deadline.closes_on,listing:true});
+function starred(){try{const s=JSON.parse(localStorage.getItem("saved"))||[];return(listings||[]).filter(g=>s.includes(g.id)&&!data.items.some(x=>x.id===g.id))}catch{return[]}}
+function fromSaved(){const n=starred().length;$("fromsaved").hidden=!n;$("fromsaved").textContent=`Add ${plural(n,"saved listing","saved listings")}`}
+$("fromsaved").onclick=()=>{for(const g of starred()){const x=fromListing(g);data.items.push(x);write(x)}render()};
+addEventListener("storage",e=>{if(e.key==="tracker"){data=read();render()}});
+function target(){const x=data.items.find(y=>y.id===decodeURIComponent(location.hash.slice(1)));if(x){opened.add(x.id);render();$(x.id).scrollIntoView()}}
+render();target();addEventListener("hashchange",target);
+fetch("dist/active-grants.json").then(r=>r.json()).then(d=>{listings=d.grants;if(!document.activeElement||!document.activeElement.closest("#board"))render();else fromSaved()}).catch(()=>{});
+</script>
+</body>
+</html>

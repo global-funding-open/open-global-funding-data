@@ -1,0 +1,22 @@
+{
+  "id": "template-example-concept-note",
+  "title": "A finished concept note",
+  "provider": "SowCo",
+  "need": "example",
+  "cost": "free",
+  "summary": "A made-up project from start to finish, with notes that explain why each part works.",
+  "good_to_know": "Use it to see how much detail is enough. Copying it would not fit your project.",
+  "url": "templates/example-concept-note.docx",
+  "takes": "3-minute read",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

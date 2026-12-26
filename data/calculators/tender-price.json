@@ -1,0 +1,94 @@
+{
+  "title": "What is the lowest safe price for your bid?",
+  "summary": "Counts the costs people forget, such as loan interest and tax taken from each payment.",
+  "order": 30,
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "goods",
+      "label": "Goods or work",
+      "value": 20000,
+      "kind": "money"
+    },
+    {
+      "name": "delivery",
+      "label": "Transport, customs and set-up",
+      "value": 3500,
+      "kind": "money"
+    },
+    {
+      "name": "other",
+      "label": "Guarantee, documents, printing and repairs",
+      "value": 950,
+      "kind": "money"
+    },
+    {
+      "name": "months",
+      "label": "Months you wait to be paid",
+      "value": 3,
+      "kind": "number"
+    },
+    {
+      "name": "interest",
+      "label": "Yearly interest on money you borrow",
+      "value": 11.5,
+      "kind": "percent"
+    },
+    {
+      "name": "tax",
+      "label": "Tax taken from each payment",
+      "value": 8,
+      "kind": "percent",
+      "hint": "Ask an accountant if you can claim it back. If you can, put 0"
+    },
+    {
+      "name": "profit",
+      "label": "Profit you want, as a share of your costs",
+      "value": 10,
+      "kind": "percent"
+    }
+  ],
+  "results": [
+    {
+      "name": "base",
+      "label": "Costs before interest",
+      "formula": "goods + delivery + other",
+      "kind": "money"
+    },
+    {
+      "name": "finance",
+      "label": "Interest while you wait",
+      "formula": "base * interest / 100 * months / 12",
+      "kind": "money"
+    },
+    {
+      "name": "total",
+      "label": "What the job costs you",
+      "formula": "base + finance",
+      "kind": "money"
+    },
+    {
+      "name": "even",
+      "label": "Price with no profit and no loss",
+      "formula": "total / (1 - tax / 100)",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "price",
+      "label": "Price with the profit you want",
+      "formula": "total * (1 + profit / 100) / (1 - tax / 100)",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Add VAT or sales tax the way the tender tells you to. This does not include it."
+}

@@ -2,7 +2,7 @@
   "id": "template-results-tracker",
   "title": "Results tracker",
   "provider": "SowCo",
-  "need": "template",
+  "need": "spreadsheet",
   "cost": "free",
   "summary": "Record your starting numbers, the people you reach and your proof, so the report is half written.",
   "good_to_know": "Take the starting number before the work begins. You cannot go back for it.",

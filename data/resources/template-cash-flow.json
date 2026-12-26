@@ -2,7 +2,7 @@
   "id": "template-cash-flow",
   "title": "12-month cash flow",
   "provider": "SowCo",
-  "need": "template",
+  "need": "spreadsheet",
   "cost": "free",
   "summary": "See the month when your money would run out, before you promise to pay first and claim later.",
   "url": "templates/cash-flow.xlsx",

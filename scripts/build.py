@@ -14,8 +14,11 @@ import xml.etree.ElementTree as ET
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
 
-from common import ROOT, allowed_values, closing_moment, config, expand_countries, load_live, read_json, size_info, status
+from calculators import as_resource, load_calculators, show as show_calculator
+from common import FOLDERS, ROOT, allowed_values, closing_moment, config, expand_countries, load_live, load_records, read_json, size_info, status
+from guides import load_guides, to_html
 
+FILE_KINDS = {"docx": "Word", "xlsx": "Excel", "csv": "Excel", "pptx": "PowerPoint", "pdf": "reading or printing", "zip": "your computer"}
 ORDER = {"open": 0, "upcoming": 1, "paused": 2}
 BREVO_FORM = re.compile(r"https://[a-z0-9.-]*sibforms\.com/serve/[A-Za-z0-9_-]+={0,2}$")
 FORM_KEY = re.compile(r"^[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}$")
@@ -185,7 +188,115 @@ def lock(page):
     return page.replace("<!--csp-->", f'<meta http-equiv="Content-Security-Policy" content="{rules}">')
 
 
-def render_pages(out, site, settings, grants, regions, today):
+def reading_time(text):
+    """Minutes to read a guide, at 200 words a minute. The lists of templates and services at the end are not counted."""
+    words = re.sub(r"<!--.*?-->|<[^>]+>", " ", text.split('<h2 id="templates">')[0].split("<main")[-1]).split()
+    return f"{max(1, round(len(words) / 200))}-minute read"
+
+
+def guide_blocks(root):
+    """The short guides, on the Resources page and in the list on each long guide."""
+    guides, esc = load_guides(root), html.escape
+
+    def show(g):
+        if g["own_page"]:
+            return f'<p class="card" id="{g["id"]}"><a href="guide-{g["id"]}.html"><strong>{esc(g["title"])}</strong></a> <span class="time">{reading_time(g["body"])}</span></p>'
+        return (f'<details class="card" id="{g["id"]}">\n<summary>{esc(g["title"])} <span class="time">{reading_time(g["body"])}</span></summary>\n'
+                f'{to_html(g["body"], 3)}\n</details>')
+
+    def line(g):
+        address = f'guide-{g["id"]}.html' if g["own_page"] else f'resources.html#{g["id"]}'
+        return f'<li><a href="{address}">{esc(g["title"])}</a>: {esc(g["summary"])}</li>'
+
+    blocks = {"SHORT_GUIDES": "\n".join(map(show, guides)), "SHORT_COUNT": str(len(guides))}
+    for category in FOLDERS:
+        blocks[f"GUIDES_{category.upper()}"] = "\n".join(line(g) for g in guides if category in g["for_types"])
+    return blocks
+
+
+def resource_blocks(root, site, countries):
+    """The parts of the Resources page and the guides that come from data/resources/."""
+    config_ = config("resources", root)
+    needs, costs = config_["needs"], config_["costs"]
+    calculators = load_calculators(root)
+    items = sorted([*load_records(root / "data" / "resources").values(), *map(as_resource, calculators)], key=lambda i: (
+        list(needs).index(i["need"]), " ".join(countries[c] for c in i.get("countries", [])), list(costs).index(i["cost"]), i["title"]))
+    esc = html.escape
+
+    def link(item):
+        return f'href="{esc(item["url"])}"' + (" download" if item["url"].startswith("templates/") else ' rel="noopener"')
+
+    def card(item):
+        template, calculator = item["url"].startswith("templates/"), item["need"] == "calculator"
+        own = template or calculator
+        data = {"for": item["for_types"], "who": item["for_applicants"], "country": item.get("countries", []), "cost": ["free" if item["cost"] == "free" else "paid"]}
+        places = [countries[c] for c in item.get("countries", [])]
+        cost = item.get("price") or costs[item["cost"]]
+        badges = "".join(f"<li>{esc(text)}</li>" for text in ([] if own else [cost, *places]) + ([item["takes"]] if "takes" in item else []))
+        tip = f'<p><strong>Good to know:</strong> {esc(item["good_to_know"])}</p>' if "good_to_know" in item else ""
+        action = f'Download for {FILE_KINDS[item["url"].rsplit(".")[-1]]}' if template else "Open the calculator" if calculator else "Go to website"
+        return (f'<li class="card" id="{item["id"]}" ' + " ".join(f'data-{k}="{esc("|".join(v))}"' for k, v in data.items() if v) + ">"
+                f'<h3>{esc(item["title"])}</h3>' + ("" if own else f'<p class="sub">{esc(item["provider"])}</p>') + (f'<ul class="badges">{badges}</ul>' if badges else "")
+                + f'<p>{esc(item["summary"])}</p>{tip}<div class="actions"><a class="btn" {link(item)} aria-label="{action}: {esc(item["title"])}">{action}</a></div></li>')
+
+    def line(item):
+        cost = item.get("price") or costs[item["cost"]]
+        own = not item["url"].startswith("https:")
+        after = esc(item["summary"]) if own else f'{esc(item["provider"])}. <strong>{esc(cost)}.</strong>'
+        return f'<li><a {link(item)}>{esc(item["title"])}</a>{":" if own else ","} {after}</li>'
+
+    def grouped(chosen, show):
+        groups = [(name, [i for i in chosen if i["need"] == need]) for need, name in needs.items()]
+        return "\n".join(f'<details class="group"><summary>{esc(name)} <span>({len(found)})</span></summary>\n<ul{" class=listing" if show is card else ""}>\n' + "\n".join(map(show, found)) + "\n</ul></details>"
+                         for name, found in groups if found)
+
+    def paper(item):
+        """One row of the country checklists: what it is, its price and time, and the papers to bring."""
+        facts = [esc(item.get("price") or costs[item["cost"]]), *([esc(item["takes"])] if "takes" in item else [])]
+        bring = f'<p>Have ready:</p><ul>{"".join(f"<li>{esc(b)}</li>" for b in item["bring"])}</ul>' if "bring" in item else ""
+        tip = f' {esc(item["good_to_know"])}' if "good_to_know" in item else ""
+        return (f'<h3>{esc(item["title"])}</h3><ul class="badges">{"".join(f"<li>{f}</li>" for f in facts)}</ul><p>{esc(item["summary"])}{tip}</p>{bring}'
+                f'<p><a {link(item)}>{esc(item["provider"])}</a>, checked {date.fromisoformat(item["last_verified_on"]).strftime("%-d %B %Y")}</p>')
+
+    guides = {s["category"]: s for s in site["sections"]}
+    used = {c for i in items for c in i.get("countries", [])}
+    times = {c: reading_time((root / "docs" / f"applying-for-{s['page']}.html").read_text(encoding="utf-8")) for c, s in guides.items()}
+    papers = {c: [i for i in items if c in i.get("countries", []) and i["need"] in ("register", "supplier", "money")] for c in sorted(used, key=countries.get)}
+    offered = used | set(config("regions", root)["regions"]["africa"])  # Every African country, so nobody has to guess if theirs is covered.
+    applicants = [a for a in read_json(root / "schema" / "resource.schema.json")["properties"]["for_applicants"]["items"]["enum"] if any(a in i["for_applicants"] for i in items)]
+    choices = {
+        "for": [[c, s["name"]] for c, s in guides.items()],
+        "who": [[a, a] for a in applicants],
+        "country": sorted(([c, countries[c]] for c in offered), key=lambda pair: pair[1]),
+        "cost": [["free", "Free"], ["paid", "Paid, or price not stated"]],
+    }
+    blocks = {
+        "ITEMS": grouped(items, card),
+        "CHOICES_JSON": json.dumps(choices, ensure_ascii=False).replace("<", "\\u003c"),
+        "PAPERS": "\n".join(f'<details class="group" id="{c.lower()}"><summary>{esc(countries[c])}</summary>\n' + "\n".join(map(paper, found)) + "\n</details>" for c, found in papers.items() if found),
+        "CALCULATORS": "\n".join(map(show_calculator, calculators)),
+        "NEED_OPTIONS": "\n".join(f"<option>{esc(name)}</option>" for need, name in needs.items()),
+        "GUIDES": "\n".join(f'<li><a href="applying-for-{s["page"]}.html"><strong>{esc(s["name"])}</strong><span>{esc(s["guide"])}</span><span class="time">{times[c]}</span></a></li>' for c, s in guides.items()),
+        **{f"TIME_{c.upper()}": times[c] for c in guides},
+    }
+    for category in guides:
+        mine = [i for i in items if category in i["for_types"]]
+        blocks[f"TEMPLATES_{category.upper()}"] = grouped([i for i in mine if not i["url"].startswith("https:")], line)
+        blocks[f"HELP_{category.upper()}"] = grouped([i for i in mine if i["url"].startswith("https:")], line)
+    return blocks
+
+
+def topic_help(match, sections, countries):
+    """The links to guides and help on a page such as grants-for-ngos-in-kenya.html."""
+    kinds = [s for s in sections if s["category"] in match.get("category", [])]
+    links = [f'<a href="applying-for-{s["page"]}.html">How to {"bid" if s["category"] == "tender" else "apply"} for {s["name"].lower()}</a>' for s in kinds]
+    country = match.get("country")
+    asked = "&amp;".join(([f"for={kinds[0]['category']}"] if len(kinds) == 1 else []) + ([f"country={country}"] if country else []))
+    links.append(f'<a href="resources.html{"?" + asked if asked else ""}">Templates, registrations and help{" for " + html.escape(countries[country]) if country else ""}</a>')
+    return "\n".join(f"<li>{link}</li>" for link in links)
+
+
+def render_pages(out, site, settings, grants, regions, today, resources, short_guides):
     """Fill in the templates. Files that start with an underscore are parts, not pages."""
     parts = {p.stem[1:]: p.read_text(encoding="utf-8") for p in out.glob("_*.html")}
     for path in out.glob("_*.html"):
@@ -208,7 +319,7 @@ def render_pages(out, site, settings, grants, regions, today):
     policy = ("<li><strong>Email alerts:</strong> we use your address and choices only to send the alerts you asked for, and only because you agreed. "
               '<a href="https://www.brevo.com/legal/privacypolicy/">Brevo</a> stores it and sends the emails for us. '
               "We keep them until you unsubscribe, which you can do from any email.</li>") if site["brevo_form_url"] else ""
-    form_policy = ("<li><strong>Funding and mistakes you send us:</strong> these come to our inbox through "
+    form_policy = ("<li><strong>Funding, services and mistakes you send us:</strong> these come to our inbox through "
                    '<a href="https://web3forms.com/privacy">Web3Forms</a>, which also keeps a copy and records your IP address. '
                    "It deletes that copy after three years at most, and we delete ours within a year. We use what you send to keep the list right, and your email address only to reply. Anything you write on GitHub instead is public.</li>") if site["form_key"] else (
                    "<li><strong>Submissions and reports:</strong> these are public on GitHub, so do not include private details.</li>")
@@ -234,6 +345,7 @@ def render_pages(out, site, settings, grants, regions, today):
         "MAIL_POLICY": mail_policy,
         "ASK": ask,
         "OPERATOR": operator,
+        **resources,
     }
     repo_link = f"https://github.com/{settings['repo']}" if settings["repo"] else ""
 
@@ -259,20 +371,30 @@ def render_pages(out, site, settings, grants, regions, today):
 
     noun_of = {i["category"]: i["one"].capitalize() for i in site["sections"]}
     for name, item in pages.items():
-        page = parts["list"].replace("__ITEMS__", list_items(item["found"], noun_of))
+        page = parts["list"].replace("__ITEMS__", list_items(item["found"], noun_of)).replace("__HELP__", topic_help(item["match"], sections, regions["countries"]))
         extra = {"HEADING": item["title"], "DESCRIPTION": item["intro"], "LINK": item["link"]}
         (out / name).write_text(lock(render(page, name, extra)), encoding="utf-8")
 
+    own_pages = [g for g in short_guides if g["own_page"]]
+    for g in own_pages:
+        extra = {"HEADING": g["title"], "DESCRIPTION": g["summary"], "TIME": reading_time(g["body"])}
+        (out / f"guide-{g['id']}.html").write_text(lock(render(parts["guide"].replace("__BODY__", to_html(g["body"])), f"guide-{g['id']}.html", extra)), encoding="utf-8")
+
     for path in out.glob("*.html"):
-        if path.name in pages:
+        if path.name in pages or path.name.startswith("guide-"):
             continue
-        text = render(path.read_text(encoding="utf-8"), "" if path.name == "index.html" else path.name)
+        template = path.read_text(encoding="utf-8")
+        own = re.search(r"<!--description: (.*?)-->\n?", template)  # A page can carry its own summary for search engines.
+        if own:
+            template = template.replace(own[0], "")
+        text = render(template, "" if path.name == "index.html" else path.name, {"DESCRIPTION": own[1]} if own else None)
         shown = {key: value for key, value in settings.items() if key != "credits"}
         text = text.replace("/*__SETTINGS__*/{}", json.dumps(shown, ensure_ascii=False).replace("<", "\\u003c"))
         path.write_text(lock(text), encoding="utf-8")
 
     if values["SITE_URL"]:
-        addresses = ["", "about.html", "contribute.html", *pages]
+        guides = [f"applying-for-{section['page']}.html" for section in site["sections"]]
+        addresses = ["", "resources.html", *guides, *(f"guide-{g['id']}.html" for g in own_pages), "paperwork-by-country.html", "calculators.html", "tracker.html", "about.html", "contribute.html", *pages]
         rows = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + name)}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for name in addresses)
         (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                          f"{rows}</urlset>\n", encoding="utf-8")
@@ -316,5 +438,6 @@ def build(root=ROOT, repo="", site_url="", now=None):
         "sections": site["sections"],
         "credits": credits,
     }
-    render_pages(out, site, settings, grants, config("regions", root), now.date())
+    regions = config("regions", root)
+    render_pages(out, site, settings, grants, regions, now.date(), {**guide_blocks(root), **resource_blocks(root, site, regions["countries"])}, load_guides(root))
     return grants

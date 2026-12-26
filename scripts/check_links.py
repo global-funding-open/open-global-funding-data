@@ -1,4 +1,4 @@
-"""Check each listing's links and write dist/link-report.json.
+"""Check the links of every listing and resource and write dist/link-report.json.
 
 A 404 or 410 is reported as dead. Anything else that fails (a block, a timeout, a server
 error) is "could not check", because many funder sites refuse automated visitors.
@@ -8,7 +8,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 
-from common import ROOT, load_live, write_json
+from common import ROOT, load_live, load_records, write_json
 
 USER_AGENT = "Mozilla/5.0 (compatible; grants-link-checker/1.0)"
 
@@ -31,6 +31,9 @@ def build_report(root=ROOT, checker=check, today=None):
         for field in ("official_url", "application_url"):
             if field in record:
                 links.setdefault(record[field], set()).add(record["id"])
+    for item in load_records(root / "data" / "resources").values():
+        if item["url"].startswith("https://"):
+            links.setdefault(item["url"], set()).add("resources/" + item["id"])
     with ThreadPoolExecutor(max_workers=8) as pool:
         results = list(pool.map(checker, links))
     rows = [

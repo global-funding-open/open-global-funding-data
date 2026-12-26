@@ -10,6 +10,8 @@ from zoneinfo import ZoneInfo
 from jsonschema import Draft202012Validator
 
 from common import FOLDERS, ROOT, config, expand_countries, load_live, load_records, read_json
+from calculators import check_calculators
+from guides import check_guides
 
 STARTUPS = "Startups & Early-stage ventures"
 INFORMAL = "Unregistered groups / Individuals"
@@ -118,6 +120,31 @@ def check_record(record, validator, settings, today):
     return errors
 
 
+def check_resources(root=ROOT, today=None):
+    """Check the entries of the Resources page."""
+    today = today or datetime.now(timezone.utc).date()
+    schema = read_json(root / "schema" / "resource.schema.json")
+    validator = Draft202012Validator(schema, format_checker=Draft202012Validator.FORMAT_CHECKER)
+    needs, countries = config("resources", root)["needs"], config("regions", root)["countries"]
+    problems = []
+    for path, item in load_records(root / "data" / "resources").items():
+        errors = [f"{'.'.join(map(str, e.absolute_path)) or 'record'}: {e.message}" for e in validator.iter_errors(item)]
+        if not errors:
+            if item["id"] != path.stem:
+                errors.append(f"id: must be the same as the file name, '{path.stem}'")
+            if item["need"] not in needs:
+                errors.append(f"need: '{item['need']}' is not in config/resources.json")
+            if item["cost"] == "free" and "price" in item:
+                errors.append("price: leave it out when the cost is free")
+            errors += [f"countries: '{c}' is not in config/regions.json" for c in item.get("countries", []) if c not in countries]
+            if date.fromisoformat(item["last_verified_on"]) > today:
+                errors.append("last_verified_on: is in the future")
+            if item["url"].startswith("templates/") and not (root / "docs" / item["url"]).exists():
+                errors.append(f"url: docs/{item['url']} does not exist")
+        problems += [f"{path.relative_to(root)}: {e}" for e in errors]
+    return problems
+
+
 def load_settings(root=ROOT):
     return {
         "regions": config("regions", root),
@@ -129,7 +156,7 @@ def load_settings(root=ROOT):
 def validate_all(root=ROOT, today=None):
     today = today or datetime.now(timezone.utc).date()
     validator, settings = schema_validator(root), load_settings(root)
-    problems, seen = [], {}
+    problems, seen = check_resources(root, today) + check_guides(root) + check_calculators(root), {}
     live = load_live(root)
     records = {**live, **load_records(root / "data" / "archive")}
     for path, record in records.items():

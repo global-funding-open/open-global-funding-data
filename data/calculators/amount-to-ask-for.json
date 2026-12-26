@@ -1,0 +1,86 @@
+{
+  "title": "How much should you ask for?",
+  "summary": "Add running costs and price rises to your budget, and see the total in the funder's currency.",
+  "order": 10,
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "costs",
+      "label": "Cost of all your activities",
+      "value": 500000,
+      "kind": "money",
+      "hint": "In your own currency"
+    },
+    {
+      "name": "own",
+      "label": "Already covered by you or others",
+      "value": 50000,
+      "kind": "money"
+    },
+    {
+      "name": "rise",
+      "label": "Extra for price rises",
+      "value": 5,
+      "kind": "percent",
+      "hint": "Put 0 if the funder does not allow it"
+    },
+    {
+      "name": "running",
+      "label": "Running costs",
+      "value": 10,
+      "kind": "percent",
+      "hint": "Use the funder's own limit, or 0"
+    },
+    {
+      "name": "rate",
+      "label": "How much of your currency buys 1 of theirs",
+      "value": 130,
+      "kind": "number",
+      "hint": "Ask your bank, or use the funder's rate. Put 1 if it is the same currency"
+    }
+  ],
+  "results": [
+    {
+      "name": "need",
+      "label": "Costs still to cover",
+      "formula": "max(0, costs - own)",
+      "kind": "money"
+    },
+    {
+      "name": "buffer",
+      "label": "Extra for price rises",
+      "formula": "need * rise / 100",
+      "kind": "money"
+    },
+    {
+      "name": "overhead",
+      "label": "Running costs",
+      "formula": "(need + buffer) * running / 100",
+      "kind": "money"
+    },
+    {
+      "name": "ask",
+      "label": "Ask for, in your currency",
+      "formula": "need + buffer + overhead",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "ask_theirs",
+      "label": "Ask for, in the funder's currency",
+      "formula": "ask / rate",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Compare the result with the smallest and largest grant they give. The spreadsheet does the same for a full budget, line by line."
+}

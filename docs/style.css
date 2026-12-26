@@ -96,6 +96,27 @@ button:hover,.btn:hover{border-color:var(--main)}
 .prose .card p{margin:4px 0 0}
 .prose .listing{max-width:none;margin-top:20px}
 .listing .facts{text-align:left}
+.prose .card h3{margin:0;font-size:1.0625rem;line-height:1.35}
+.prose .card .actions{margin-top:12px}
+.prose .card .badges{margin:6px 0 8px}
+.prose .card .badges li{margin:0;list-style:none}
+.prose ol{max-width:42em;margin:0 0 10px;padding:0}
+.prose ol li{margin:8px 0 8px 22px;list-style:decimal}
+.prose h3{font-size:1rem;margin:16px 0 4px}
+.prose .group{padding:0;border-top:1px solid var(--line)}
+.prose .group:last-of-type{border-bottom:1px solid var(--line);margin-bottom:20px}
+.group summary span{color:var(--mute);font-weight:400}
+.prose .group .listing{margin-top:4px}
+.prose .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:10px;max-width:none}
+.prose .tiles li{margin:0;list-style:none}
+.tiles a{display:block;height:100%;padding:12px 16px;border:1px solid var(--line);border-radius:8px;text-decoration:none}
+.tiles a:hover{border-color:var(--main)}
+.tiles span{display:block;color:var(--mute);font-size:.9375rem}
+.pick{display:grid;margin-top:12px}
+.prose details{padding:0 16px}
+.prose summary{padding:12px 0;font-weight:600;cursor:pointer}
+.prose details[open]{padding-bottom:14px}
+.prose details ul{margin-top:8px}
 
 .send{display:grid;gap:14px;max-width:34em;margin:12px 0 16px}
 .send label{font-size:.9375rem;font-weight:600}
@@ -128,11 +149,38 @@ button:hover,.btn:hover{border-color:var(--main)}
 .alerts .done{color:var(--main);font-weight:600}
 .alerts .soon{color:var(--warn);font-weight:600}
 /* The footer has the same links, so on small screens the name and the alerts button get the room. */
+.track .keep{padding:14px 16px;margin:16px 0;border:1px solid var(--line);border-radius:8px;background:var(--soft)}
+.track .keep.due{border:2px solid var(--warn)}
+.track .keep h2{margin-top:0}
+.track .keep p{margin-bottom:6px}
+.track .keep .note{padding:0;margin:10px 0 0}
+.track .keep .actions{margin-top:8px}
+.track .message{padding:10px 14px;border-radius:8px;background:var(--soft);font-weight:600;max-width:none}
+.track .cards{max-width:none}
+.track .card h3{margin-top:16px}
+.track .card .due,.track .nextline{font-weight:600}
+.track .nextline:empty{display:none}
+.track .stage{font-weight:600;font-size:.875rem}
+.track .card .actions select{width:auto;min-height:36px;padding:4px 8px}
+.fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px 20px;align-items:end;margin:12px 0}
+.fields label{display:block;margin-bottom:4px;font-weight:600;font-size:.9375rem}
+.wide-field{grid-column:1/-1}
+.papers label{display:flex;gap:8px;align-items:center}
+.papers input{width:20px;min-height:20px;flex:none}
+.prose .papers{max-width:none}
+.prose .papers li{display:flex;justify-content:space-between;gap:8px;align-items:center;margin:0;list-style:none;border-top:1px solid var(--line)}
+.addpaper{display:flex;gap:8px;margin-top:8px;max-width:30em}
+.trackinfo{font-size:.875rem;margin-top:8px}
+.prose .actions+.group{margin-top:16px}
+@media(max-width:479px){
+.prose .tiles{grid-template-columns:1fr 1fr}
+.tiles a{padding:10px 12px}
+.prose .group .card{padding:10px 12px}
+}
 @media(max-width:639px){
-.links .wide{display:none}
+.links .wide,.links a:not(.btn),#submitlink{display:none}
 }
 @media(max-width:479px){
-.links a:not(.btn){display:none}
 .search{flex-wrap:wrap}
 .search input{flex-basis:100%}
 #country{flex:1 1 0}
@@ -164,3 +212,18 @@ button:hover,.btn:hover{border-color:var(--main)}
 .text{margin-top:8px}
 .details dl{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
+.prose .group>.badges{padding:0;margin:4px 0 8px}
+.prose .group>.badges li{margin:0;list-style:none}
+.help{margin:12px 0 4px;font-size:.9375rem}
+.time{white-space:nowrap;color:var(--mute);font-size:.8125rem;font-weight:400}
+.calc label{font-weight:600}
+.calc small{display:block;color:var(--mute)}
+.calc input{width:100%}
+.calc input[aria-invalid=true]{border-color:#b3541e}
+.calc dl{margin:0;padding:4px 14px;border-radius:8px;background:var(--soft)}
+.calc dl div{display:flex;justify-content:space-between;gap:16px;padding:8px 0}
+.calc dl div+div{border-top:1px solid var(--line)}
+.calc dd{margin:0;font-variant-numeric:tabular-nums}
+.calc .main{font-weight:700}
+.calc .plan dl div{justify-content:flex-start}
+.calc .plan dt{flex:0 0 132px;font-weight:600}

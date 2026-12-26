@@ -47,6 +47,39 @@ python scripts/validate_and_build.py --repo owner/name
 python -m http.server -d _site
 ```
 
+## Add to the Resources page
+
+Each template, registration or service is one JSON file in `data/resources/`, in the format of `schema/resource.schema.json`. Add a file and it appears on `resources.html`, in the filters, and in the guide for each type of funding named in `for_types`. Check the facts on the provider's own website and put the date in `last_verified_on`. The headings are in `config/resources.json`. Templates are in `docs/templates/`. The six long guides are `docs/applying-for-*.html`.
+
+Set `need` to one of the headings in `config/resources.json`. Spreadsheets go under `spreadsheet`, finished examples under `example`, and videos, events and anything that fits nowhere else under `more`. To add a heading, add a line to that file. An empty heading is not shown.
+
+## Add a calculator
+
+Each calculator is one file in `data/calculators/`, in the format of `schema/calculator.schema.json`. List the `inputs` with an example value, and the `results` with a formula such as `cost * share / 100`. A calculator with `steps` counts back from a deadline instead. It appears on `calculators.html`, on the Resources page and in the long guides.
+
+## My tracker
+
+`docs/tracker.html` keeps a visitor's applications in the browser's own storage, under the name `tracker`. Nothing is sent to us. A backup is a JSON file that the visitor saves and opens on another device. The papers for each funding type are in `PAPERS` at the top of its script. If the stored format ever changes, keep reading the old one: visitors have only their own copy.
+
+## Add a short guide
+
+Each short guide is one text file in `data/guides/`, such as `scams.md`. It starts with settings between two lines of `---`:
+
+```
+---
+title: Spotting a funding scam
+summary: The signs of a fake funder, and how to check before you pay.
+order: 60
+for_types: [grant, prize]
+---
+
+A paragraph. **Bold**, and [a link](https://example.org).
+
+- A bullet
+```
+
+It appears on `resources.html` and in the long guide for each type in `for_types`. A lower `order` comes first. Add `own_page: true` to give a longer guide its own page. Use `## ` for a heading and `1. ` for steps. Entries with a country also make the checklists on `paperwork-by-country.html`: use `takes` for the official time and `bring` for the papers to have ready.
+
 ## Change the website
 
 - The name, tagline, sections and topic pages are in `config/site.json`. `note` is the line under each section's tab, so update it when you cover a new region.

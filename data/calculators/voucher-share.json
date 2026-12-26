@@ -1,0 +1,63 @@
+{
+  "title": "What will you pay on top of a voucher?",
+  "summary": "See what the voucher covers and what is left for you to pay.",
+  "order": 40,
+  "for_types": [
+    "voucher"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "quote",
+      "label": "Price in the supplier's quote, without tax",
+      "value": 5000,
+      "kind": "money"
+    },
+    {
+      "name": "tax",
+      "label": "Tax on that price",
+      "value": 16,
+      "kind": "percent"
+    },
+    {
+      "name": "limit",
+      "label": "Most the voucher can pay",
+      "value": 3000,
+      "kind": "money"
+    },
+    {
+      "name": "covers",
+      "label": "Share of the price it can cover",
+      "value": 75,
+      "kind": "percent",
+      "hint": "Put 100 if there is no such rule"
+    }
+  ],
+  "results": [
+    {
+      "name": "pays",
+      "label": "The voucher pays",
+      "formula": "min(limit, quote * covers / 100)",
+      "kind": "money"
+    },
+    {
+      "name": "taxes",
+      "label": "Tax on the quote",
+      "formula": "quote * tax / 100",
+      "kind": "money"
+    },
+    {
+      "name": "you",
+      "label": "You pay",
+      "formula": "quote + taxes - pays",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "We assume that the voucher does not cover tax. Check the rules, because some do."
+}

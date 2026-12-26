@@ -1,0 +1,22 @@
+{
+  "_note": "Headings on the Resources page, in order. Each file in data/resources/ names one of them in `need`.",
+  "needs": {
+    "template": "Documents, checklists and folders",
+    "example": "Finished examples",
+    "spreadsheet": "Spreadsheets",
+    "calculator": "Calculators",
+    "register": "Get registered",
+    "supplier": "Supplier numbers, tax and official IDs",
+    "money": "Budgets, accounts and auditors",
+    "writing": "Courses, coaching and guides",
+    "bids": "Help with tenders and bids",
+    "legal": "Legal help, policies and volunteers",
+    "study": "Studying and language tests",
+    "more": "Videos, events and other tools"
+  },
+  "costs": {
+    "free": "Free",
+    "paid": "Paid",
+    "ask": "Price not stated"
+  }
+}

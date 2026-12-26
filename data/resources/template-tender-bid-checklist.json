@@ -2,7 +2,7 @@
   "id": "template-tender-bid-checklist",
   "title": "Tender bid checklist",
   "provider": "SowCo",
-  "need": "template",
+  "need": "spreadsheet",
   "cost": "free",
   "summary": "List each requirement, where your answer is, who is doing it and what is still missing. It also helps you decide whether to bid.",
   "url": "templates/tender-bid-checklist.xlsx",

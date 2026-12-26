@@ -1,0 +1,18 @@
+{
+  "id": "template-example-personal-statement",
+  "title": "A finished personal statement",
+  "provider": "SowCo",
+  "need": "example",
+  "cost": "free",
+  "summary": "A made-up statement of about 330 words, with five reasons why it works.",
+  "good_to_know": "Write your own story. Scholarship staff notice borrowed ones.",
+  "url": "templates/example-personal-statement.docx",
+  "takes": "2-minute read",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "last_verified_on": "2026-12-26"
+}

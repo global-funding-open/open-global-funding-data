@@ -2,7 +2,7 @@
   "id": "template-cost-claim-tracker",
   "title": "Cost claim tracker",
   "provider": "SowCo",
-  "need": "template",
+  "need": "spreadsheet",
   "cost": "free",
   "summary": "For funding that pays you back. It shows what you spent, what you can claim, what is still owed, and which proof is missing.",
   "url": "templates/cost-claim-tracker.xlsx",

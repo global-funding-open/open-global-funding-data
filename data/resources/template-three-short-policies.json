@@ -1,0 +1,20 @@
+{
+  "id": "template-three-short-policies",
+  "title": "Three short policies",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Keeping people safe, stopping fraud, and conflicts of interest, on a few pages.",
+  "good_to_know": "Change them until they describe what you really do. National law comes first.",
+  "url": "templates/three-short-policies.docx",
+  "takes": "About 1 hour, plus a meeting",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}

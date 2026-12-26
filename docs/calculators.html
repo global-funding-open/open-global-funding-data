@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Calculators for funding applications | __SHORT_NAME__</title>
+<!--description: Free calculators for grants, subsidies, tenders, vouchers, prizes and scholarships: how much to ask for, what you pay, and when to start.-->
+__HEAD__
+</head>
+<body>
+__HEADER__
+<main class="wrap prose">
+<p class="sub"><a href="resources.html">Resources</a></p>
+<h1>Calculators</h1>
+<p>Quick sums for the questions that come up in most applications. The numbers you see first are made up, so type your own over them. Use one currency at a time.</p>
+<p>Everything is worked out on your phone or computer. We do not see or keep what you type.</p>
+<noscript><p>These need JavaScript. Our <a href="resources.html">spreadsheets</a> work without it.</p></noscript>
+__CALCULATORS__
+<h2 id="more">Need more detail?</h2>
+<p>Our <a href="resources.html#find">spreadsheets</a> let you save your work and share it with your team.</p>
+<p class="note">These are rough guides, not financial or tax advice. Check the funder's own rules before you use a figure.</p>
+</main>
+__FOOTER__
+<script>
+"use strict";
+// Formulas come from data/calculators/. They are read here, never run as code.
+function work(text,values){
+  const t=text.match(/[a-z_]+|\d+(?:\.\d+)?|[-+*\/(),]/g);let i=0;
+  const sum=()=>{let v=product();while(t[i]==="+"||t[i]==="-")v=t[i++]==="+"?v+product():v-product();return v};
+  const product=()=>{let v=item();while(t[i]==="*"||t[i]==="/")v=t[i++]==="*"?v*item():v/item();return v};
+  const item=()=>{const x=t[i++];if(x==="("){const v=sum();i++;return v}
+    if(t[i]==="("){i++;const a=[sum()];while(t[i]===","){i++;a.push(sum())}i++;return x==="max"?Math.max(...a):x==="min"?Math.min(...a):Math.ceil(a[0]-1e-9)}
+    return x in values?values[x]:Number(x)};
+  return sum()}
+// "1,500.50", "1 500" and "12,5" are all numbers people write.
+function read(s){s=s.replace(/[\s%\u00a0\u202f']/g,"");if(/^\d+,\d{1,2}$/.test(s))s=s.replace(",",".");s=s.replace(/,(?=\d{3}(\D|$))/g,"");return/^\d*\.?\d+$|^\d+\.$/.test(s)?Number(s):NaN}
+const say=(n,kind)=>Number.isFinite(n)?n.toLocaleString("en",kind==="money"?{minimumFractionDigits:Math.abs(n)<1000&&n%1?2:0,maximumFractionDigits:Math.abs(n)<1000?2:0}:{maximumFractionDigits:kind==="percent"?2:1})+(kind==="percent"?"%":""):"–";
+document.querySelectorAll(".sums").forEach(f=>{
+  const update=()=>{const v={};f.querySelectorAll("input").forEach(i=>{v[i.name]=read(i.value);i.setAttribute("aria-invalid",Number.isNaN(v[i.name]))});
+    f.querySelectorAll("dl div").forEach(r=>{v[r.dataset.name]=work(r.dataset.formula,v);r.lastChild.textContent=say(v[r.dataset.name],r.dataset.kind)})};
+  f.oninput=update;f.onsubmit=e=>e.preventDefault();update()});
+document.querySelectorAll(".plan").forEach(f=>{
+  const input=f.elements.date,now=new Date(),today=Date.UTC(now.getFullYear(),now.getMonth(),now.getDate());
+  input.valueAsNumber=today+60*864e5;
+  const update=()=>f.querySelectorAll("dl div").forEach(r=>{const d=input.valueAsNumber-r.dataset.days*864e5;
+    r.firstChild.textContent=Number.isNaN(d)?"–":new Date(d).toLocaleDateString("en-GB",{weekday:"short",day:"numeric",month:"short",year:"numeric",timeZone:"UTC"})+(d<today?" (already passed)":"")});
+  f.oninput=update;f.onsubmit=e=>e.preventDefault();update()});
+const reveal=()=>{const c=document.getElementById(location.hash.slice(1));if(c&&c.tagName==="DETAILS"){c.open=true;c.scrollIntoView()}};
+addEventListener("hashchange",reveal);reveal();
+</script>
+</body>
+</html>

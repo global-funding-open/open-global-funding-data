@@ -19,7 +19,8 @@
       "many": "grants",
       "what": "A grant pays for a project or an organisation's work.",
       "note": "Currently featuring grants for African grassroots organisations. Some are open worldwide.",
-      "placeholder": "Try food, solar or Kenya"
+      "placeholder": "Try food, solar or Kenya",
+      "guide": "For projects and organisations"
     },
     {
       "page": "subsidies",
@@ -29,7 +30,8 @@
       "many": "subsidies",
       "what": "A subsidy lowers the cost of something specific, such as energy, equipment or wages. It usually comes from a government.",
       "note": "Government money that lowers a cost, such as energy, wages or equipment. Starting with South Africa and the UK.",
-      "placeholder": "Try energy, export or UK"
+      "placeholder": "Try energy, export or UK",
+      "guide": "For business costs, part paid back"
     },
     {
       "page": "vouchers",
@@ -39,7 +41,8 @@
       "many": "vouchers",
       "what": "A voucher is credit to spend on approved services, such as training, expert advice or digital tools. Fee discounts are listed here too.",
       "note": "Credit or fee discounts for services, such as advertising, research or patents.",
-      "placeholder": "Try patent, research or Kenya"
+      "placeholder": "Try patent, research or Kenya",
+      "guide": "For free or cheaper services"
     },
     {
       "page": "prizes",
@@ -49,7 +52,8 @@
       "many": "prizes",
       "what": "A prize rewards the best answer to a challenge or an outstanding achievement. Some prizes also include training or mentoring.",
       "note": "Awards for strong ideas and results, from journalism to startups.",
-      "placeholder": "Try women, climate or startup"
+      "placeholder": "Try women, climate or startup",
+      "guide": "For ideas, results and talent"
     },
     {
       "page": "tenders",
@@ -59,7 +63,8 @@
       "many": "tenders",
       "what": "A tender is a contract that organisations bid for. Public bodies use tenders to buy goods and services, and pay whoever wins to deliver them.",
       "note": "Paid contracts that businesses and organisations can bid for. Starting with African countries.",
-      "placeholder": "Try computers, health or Ethiopia"
+      "placeholder": "Try computers, health or Ethiopia",
+      "guide": "For contracts with public buyers"
     },
     {
       "page": "scholarships",
@@ -69,7 +74,8 @@
       "many": "scholarships",
       "what": "A scholarship helps a student pay for study, such as tuition fees, travel or living costs. It goes to a person, not an organisation.",
       "note": "Money for study at any level, such as tuition, travel and living costs. For students, not organisations.",
-      "placeholder": "Try masters, computer or Ghana"
+      "placeholder": "Try masters, computer or Ghana",
+      "guide": "For study, training and research"
     }
   ],
   "lists": [

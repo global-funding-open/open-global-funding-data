@@ -1,0 +1,65 @@
+{
+  "title": "How many sales cover your costs?",
+  "summary": "The number that nearly every business plan, pitch and subsidy form asks about.",
+  "order": 70,
+  "for_types": [
+    "subsidy",
+    "prize",
+    "voucher",
+    "grant"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "price",
+      "label": "Price of one item or service",
+      "value": 25,
+      "kind": "money"
+    },
+    {
+      "name": "making",
+      "label": "What one costs you to make and deliver",
+      "value": 15,
+      "kind": "money"
+    },
+    {
+      "name": "fixed",
+      "label": "Fixed costs each month",
+      "value": 2000,
+      "kind": "money",
+      "hint": "Rent, salaries, data and loan payments"
+    },
+    {
+      "name": "now",
+      "label": "Sales each month now",
+      "value": 150,
+      "kind": "number"
+    }
+  ],
+  "results": [
+    {
+      "name": "left",
+      "label": "Left from each sale",
+      "formula": "price - making",
+      "kind": "money"
+    },
+    {
+      "name": "needed",
+      "label": "Sales needed each month to cover costs",
+      "formula": "up(fixed / left)",
+      "kind": "number",
+      "main": true
+    },
+    {
+      "name": "result",
+      "label": "Your profit or loss each month now",
+      "formula": "now * left - fixed",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "If nothing is left from each sale, more sales make the loss bigger. Change the price or the cost first."
+}

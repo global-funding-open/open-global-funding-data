@@ -1,0 +1,59 @@
+{
+  "title": "Is this prize or grant worth your time?",
+  "summary": "Compares the money with your chance of winning and the hours it takes.",
+  "order": 50,
+  "for_types": [
+    "prize",
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "inputs": [
+    {
+      "name": "amount",
+      "label": "Amount each winner gets",
+      "value": 10000,
+      "kind": "money"
+    },
+    {
+      "name": "winners",
+      "label": "Number of winners",
+      "value": 5,
+      "kind": "number"
+    },
+    {
+      "name": "entries",
+      "label": "Number of entries you expect",
+      "value": 400,
+      "kind": "number",
+      "hint": "Look for last year's number. If you cannot find it, try a low and a high guess"
+    },
+    {
+      "name": "hours",
+      "label": "Hours you would spend",
+      "value": 20,
+      "kind": "number"
+    }
+  ],
+  "results": [
+    {
+      "name": "chance",
+      "label": "Your chance, if every entry is equally good",
+      "formula": "min(100, winners / entries * 100)",
+      "kind": "percent",
+      "main": true
+    },
+    {
+      "name": "average",
+      "label": "Average gain for each hour you spend",
+      "formula": "amount * min(1, winners / entries) / hours",
+      "kind": "money",
+      "main": true
+    }
+  ],
+  "note": "Your real chance is higher when you fit the rules closely, and zero when you miss one. Contacts and publicity can also be worth something."
+}

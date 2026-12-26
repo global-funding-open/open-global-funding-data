@@ -1,0 +1,56 @@
+{
+  "title": "When should you start?",
+  "summary": "Put in the deadline and get a date for each step, counting back.",
+  "order": 80,
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "steps": [
+    {
+      "days": 42,
+      "text": "Check every rule on who can apply. Ask for papers that take long, such as tax or registration certificates"
+    },
+    {
+      "days": 35,
+      "text": "Agree the idea with your team and the people it is for"
+    },
+    {
+      "days": 28,
+      "text": "Ask for quotes, partner letters and references"
+    },
+    {
+      "days": 21,
+      "text": "Finish the budget"
+    },
+    {
+      "days": 14,
+      "text": "Finish the first full draft"
+    },
+    {
+      "days": 10,
+      "text": "Give it to someone outside the project to read"
+    },
+    {
+      "days": 5,
+      "text": "Collect signatures and check every document opens"
+    },
+    {
+      "days": 2,
+      "text": "Send it"
+    },
+    {
+      "days": 0,
+      "text": "Deadline. Only for emergencies"
+    }
+  ],
+  "note": "Less than six weeks left? Start with the first step today, and be honest about what you can finish."
+}

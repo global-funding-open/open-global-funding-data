@@ -1,0 +1,50 @@
+{
+  "title": "Your scholarship calendar",
+  "summary": "Put in the deadline and see when to ask for references, tests and documents.",
+  "order": 90,
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "steps": [
+    {
+      "days": 90,
+      "text": "Choose the course and check the entry rules. Book a language test if you need one"
+    },
+    {
+      "days": 75,
+      "text": "Ask for transcripts and certificates, and have them translated if needed"
+    },
+    {
+      "days": 60,
+      "text": "Write rough notes for your personal statement"
+    },
+    {
+      "days": 42,
+      "text": "Ask two or three people for a reference"
+    },
+    {
+      "days": 28,
+      "text": "Finish the first draft and show it to someone you trust"
+    },
+    {
+      "days": 14,
+      "text": "Remind your referees kindly"
+    },
+    {
+      "days": 7,
+      "text": "Check that names and dates match on every document"
+    },
+    {
+      "days": 2,
+      "text": "Send it"
+    },
+    {
+      "days": 0,
+      "text": "Deadline. Check the time zone"
+    }
+  ],
+  "note": "Some courses must accept you before you can ask for the scholarship. That can add months."
+}

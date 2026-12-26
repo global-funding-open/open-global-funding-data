@@ -2,7 +2,7 @@
   "id": "template-quotation-comparison",
   "title": "Quotation comparison",
   "provider": "SowCo",
-  "need": "template",
+  "need": "spreadsheet",
   "cost": "free",
   "summary": "Compare up to four suppliers side by side and record why you chose one. Several embassy grants ask for two or three quotations.",
   "url": "templates/quotation-comparison.xlsx",

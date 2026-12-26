@@ -1,0 +1,25 @@
+{
+  "id": "template-emails-to-copy",
+  "title": "Ten emails you can copy",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "For asking a funder, partner or supplier, following up, and answering a yes or a no.",
+  "good_to_know": "Keep them short. Busy people answer short emails.",
+  "url": "templates/emails-to-copy.docx",
+  "takes": "About 5 minutes for each email",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "last_verified_on": "2026-12-26"
+}

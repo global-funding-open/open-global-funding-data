@@ -1,0 +1,73 @@
+{
+  "title": "What will the scholarship leave you to pay?",
+  "summary": "Add up the full cost of studying and see the gap before you accept.",
+  "order": 60,
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "inputs": [
+    {
+      "name": "tuition",
+      "label": "Tuition for the whole course",
+      "value": 12000,
+      "kind": "money"
+    },
+    {
+      "name": "living",
+      "label": "Living costs for one month",
+      "value": 900,
+      "kind": "money",
+      "hint": "The university's website often gives a figure"
+    },
+    {
+      "name": "months",
+      "label": "Months you will be there",
+      "value": 12,
+      "kind": "number"
+    },
+    {
+      "name": "once",
+      "label": "Travel, visa, health insurance and deposits",
+      "value": 2500,
+      "kind": "money"
+    },
+    {
+      "name": "pays",
+      "label": "The scholarship pays in total",
+      "value": 15000,
+      "kind": "money",
+      "hint": "Count tuition, monthly money and travel together"
+    },
+    {
+      "name": "mine",
+      "label": "You and your family can pay",
+      "value": 3000,
+      "kind": "money"
+    }
+  ],
+  "results": [
+    {
+      "name": "full",
+      "label": "Full cost",
+      "formula": "tuition + living * months + once",
+      "kind": "money"
+    },
+    {
+      "name": "gap",
+      "label": "Still missing",
+      "formula": "max(0, full - pays - mine)",
+      "kind": "money",
+      "main": true
+    },
+    {
+      "name": "monthly",
+      "label": "Missing for each month",
+      "formula": "gap / months",
+      "kind": "money"
+    }
+  ],
+  "note": "Use one currency for everything. Many visas ask for proof of this money before you travel."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "template-community-survey",
+  "title": "Community survey",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "Ten questions to ask people before you design a project, and a table to count the answers.",
+  "good_to_know": "The answers become the best evidence in your application.",
+  "url": "templates/community-survey.docx",
+  "takes": "About 10 minutes for each person",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "last_verified_on": "2026-12-26"
+}
