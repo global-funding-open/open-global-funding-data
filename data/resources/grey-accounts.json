@@ -1,0 +1,24 @@
+{
+  "id": "grey-accounts",
+  "title": "Receive money from abroad",
+  "provider": "Grey",
+  "need": "bank",
+  "cost": "ask",
+  "summary": "Foreign currency accounts and payments for people and businesses, opened online.",
+  "good_to_know": "Opening is free. Services differ by country, so check the transfer and exchange fees first.",
+  "url": "https://grey.co/",
+  "for_types": [
+    "grant",
+    "prize",
+    "scholarship"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

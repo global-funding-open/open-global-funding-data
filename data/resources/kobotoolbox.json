@@ -1,0 +1,23 @@
+{
+  "id": "kobotoolbox",
+  "title": "Collect survey answers on a phone",
+  "provider": "KoboToolbox",
+  "need": "results",
+  "cost": "free",
+  "summary": "Build a form, collect answers without the internet, and download them as a spreadsheet.",
+  "good_to_know": "Free for non-profits up to 5,000 answers a month. Companies pay.",
+  "url": "https://www.kobotoolbox.org/pricing",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

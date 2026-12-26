@@ -1,0 +1,22 @@
+{
+  "id": "odk-data-collection",
+  "title": "Collect data without internet",
+  "provider": "ODK",
+  "need": "results",
+  "cost": "ask",
+  "summary": "Forms for a phone or computer that work offline and send the answers later.",
+  "good_to_know": "Free if you run it on your own server. The hosted version starts at $199 a month.",
+  "url": "https://getodk.org/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

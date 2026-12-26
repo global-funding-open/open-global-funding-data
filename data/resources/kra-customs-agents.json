@@ -1,0 +1,28 @@
+{
+  "id": "kra-customs-agents",
+  "title": "Licensed customs agents in Kenya",
+  "provider": "Kenya Revenue Authority",
+  "need": "transport",
+  "cost": "paid",
+  "price": "Each agent sets a price",
+  "summary": "The official page about customs agents, with a list of the companies licensed for 2026 to 2028.",
+  "good_to_know": "Check that the agent is on the list before you pay.",
+  "url": "https://www.kra.go.ke/tax-experts/about-tax-experts/about-tax-experts/customs-tax-agents",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

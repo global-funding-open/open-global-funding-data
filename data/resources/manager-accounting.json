@@ -1,0 +1,26 @@
+{
+  "id": "manager-accounting",
+  "title": "Free accounting software",
+  "provider": "Manager",
+  "need": "software",
+  "cost": "free",
+  "summary": "Full accounting on one computer, for Windows, Mac or Linux. It works without the internet.",
+  "good_to_know": "Free for one user with no time limit. The online version for teams costs USD 59 a month.",
+  "url": "https://www.manager.io/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

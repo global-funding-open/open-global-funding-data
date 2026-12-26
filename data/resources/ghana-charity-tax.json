@@ -1,0 +1,30 @@
+{
+  "id": "ghana-charity-tax",
+  "title": "Tax rules for charities in Ghana",
+  "provider": "Ghana Revenue Authority",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "How to be approved as a charity for tax, and what can end the approval.",
+  "good_to_know": "Business income has its own limits, even for an approved charity.",
+  "url": "https://gra.gov.gh/wp-content/uploads/2020/09/Practice-Note-on-Charitable-Organisation.pdf",
+  "bring": [
+    "Application form in the note's appendix",
+    "Registration papers",
+    "Constitution"
+  ],
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

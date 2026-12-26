@@ -1,0 +1,24 @@
+{
+  "id": "zoho-books",
+  "title": "Accounting software with a free plan",
+  "provider": "Zoho Books",
+  "need": "money",
+  "cost": "ask",
+  "summary": "Online accounts and invoices, with versions for Kenya, Nigeria and South Africa.",
+  "good_to_know": "The free plan is for very small businesses. Check that it can split costs by project before you use it for a grant.",
+  "url": "https://www.zoho.com/books/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

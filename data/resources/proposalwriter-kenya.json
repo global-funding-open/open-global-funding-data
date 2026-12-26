@@ -1,0 +1,28 @@
+{
+  "id": "proposalwriter-kenya",
+  "title": "Proposal writers in Kenya",
+  "provider": "Proposal Writer",
+  "need": "proposal",
+  "cost": "ask",
+  "summary": "Proposals, concept notes, results tables and budgets for NGOs, faith groups and businesses.",
+  "good_to_know": "It makes no promise that you will win, which is a good sign. Ask for a fixed price in writing.",
+  "url": "https://proposalwriter.co.ke/about/",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,33 @@
+{
+  "id": "standard-bank-order-finance",
+  "title": "Cash for a government order, South Africa",
+  "provider": "Standard Bank",
+  "need": "finance",
+  "cost": "paid",
+  "price": "Up to prime plus 2% interest, and a 2% fee",
+  "summary": "Money to buy the goods for a government purchase order, up to R1.5 million for some departments.",
+  "good_to_know": "For firms that are at least 51% Black-owned, and for goods only.",
+  "url": "https://www.standardbank.co.za/southafrica/business/products-and-services/business-solutions/industry/provincial-government-purchase-order-funding-solution",
+  "takes": "Decision in 14 working days",
+  "bring": [
+    "Purchase order and supplier quotes",
+    "Company and directors' papers",
+    "CSD report",
+    "B-BBEE proof",
+    "Tax clearance PIN"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "zotero-references",
+  "title": "Free tool for references",
+  "provider": "Zotero",
+  "need": "study",
+  "cost": "free",
+  "summary": "Collects your sources and writes the list of references in Word, LibreOffice or Google Docs.",
+  "url": "https://www.zotero.org/",
+  "for_types": [
+    "scholarship",
+    "grant"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "fieldwork-africa",
+  "title": "Survey teams across Africa",
+  "provider": "Fieldwork Africa",
+  "need": "results",
+  "cost": "ask",
+  "summary": "Collects data for evaluations, and says it covers all 54 countries.",
+  "good_to_know": "Ask for the names of recent clients in your country.",
+  "url": "https://www.fieldworkafrica.com/solutions/monitoring-and-evaluation",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

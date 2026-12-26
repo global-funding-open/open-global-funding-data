@@ -1,0 +1,31 @@
+{
+  "id": "kcb-order-finance",
+  "title": "Cash to deliver an order, Kenya",
+  "provider": "KCB Bank",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "A loan that pays for goods or work when you hold a local purchase order. You repay within six months.",
+  "good_to_know": "The interest depends on your risk, on top of a base rate. Ask for the full cost in writing.",
+  "url": "https://ke.kcbgroup.com/products/sme-solutions-lpo-financing",
+  "takes": "Up to 4 days",
+  "bring": [
+    "The purchase order and proof of past contracts",
+    "Application form, passport photo, ID and KRA PIN",
+    "Registration papers",
+    "Three years of accounts, above KES 5 million"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

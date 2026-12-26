@@ -1,0 +1,21 @@
+{
+  "id": "google-for-nonprofits",
+  "title": "Free Google tools for non-profits",
+  "provider": "Google for Nonprofits",
+  "need": "software",
+  "cost": "free",
+  "summary": "Email, documents and storage in your organisation's name, and advertising credit.",
+  "good_to_know": "For registered non-profits in most African countries. Check the list for yours.",
+  "url": "https://support.google.com/nonprofits/answer/3215869?hl=en-GB",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

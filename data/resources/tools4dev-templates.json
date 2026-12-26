@@ -1,0 +1,22 @@
+{
+  "id": "tools4dev-templates",
+  "title": "Free templates for projects and results",
+  "provider": "tools4dev",
+  "need": "results",
+  "cost": "free",
+  "summary": "Word and Excel templates for budgets, results tables, risk lists and evaluation plans.",
+  "good_to_know": "Each one is free. Only the bundle of all 21 costs money.",
+  "url": "https://tools4dev.org/templates-download/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

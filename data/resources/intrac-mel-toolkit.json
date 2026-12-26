@@ -1,0 +1,22 @@
+{
+  "id": "intrac-mel-toolkit",
+  "title": "Guide to measuring results for small NGOs",
+  "provider": "INTRAC",
+  "need": "results",
+  "cost": "free",
+  "summary": "How to plan what you measure, collect it and learn from it, written for small organisations.",
+  "good_to_know": "You can read it online without signing up.",
+  "url": "https://intrac-1.gitbook.io/mel",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

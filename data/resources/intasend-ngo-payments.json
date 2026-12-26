@@ -1,0 +1,30 @@
+{
+  "id": "intasend-ngo-payments",
+  "title": "Receive donations and pay many people",
+  "provider": "IntaSend",
+  "need": "bank",
+  "cost": "ask",
+  "summary": "Collects donations and sends money to many phones at once, with a record of each payment. Holds shillings and dollars.",
+  "good_to_know": "The page names no fees. Ask which of its services work in your country.",
+  "url": "https://intasend.com/products/intasend-ngo-payments",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE",
+    "UG",
+    "TZ",
+    "RW"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

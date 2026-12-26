@@ -1,0 +1,30 @@
+{
+  "id": "zambia-audit-firms",
+  "title": "Registered audit firms in Zambia",
+  "provider": "Zambia Institute of Chartered Accountants",
+  "need": "money",
+  "cost": "paid",
+  "price": "Ask each firm",
+  "summary": "The institute's list. The first part shows the firms that may do audits.",
+  "good_to_know": "The list is dated 4 May 2026.",
+  "url": "https://www.zica.co.zm/wp-content/uploads/2026/08/List-of-Registered-Firms-As-At-04_May_2026.pdf",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZM"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

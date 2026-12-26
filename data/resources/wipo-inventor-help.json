@@ -1,0 +1,30 @@
+{
+  "id": "wipo-inventor-help",
+  "title": "Free patent lawyer for inventors",
+  "provider": "WIPO Inventor Assistance Program",
+  "need": "legal",
+  "cost": "free",
+  "summary": "Volunteer lawyers who help inventors and small firms with little money to protect an invention.",
+  "good_to_know": "In Africa, only for people who live in Kenya, Morocco or South Africa.",
+  "url": "https://www.wipo.int/web/inventor-assistance-program/participating-countries",
+  "for_types": [
+    "prize",
+    "voucher",
+    "subsidy"
+  ],
+  "for_applicants": [
+    "Students & researchers",
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "KE",
+    "MA",
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

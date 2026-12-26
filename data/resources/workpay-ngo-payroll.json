@@ -1,0 +1,23 @@
+{
+  "id": "workpay-ngo-payroll",
+  "title": "Pay and hire a team across Africa",
+  "provider": "Workpay",
+  "need": "staff",
+  "cost": "ask",
+  "summary": "Payroll, time records and expense claims for NGOs. It can also employ people for you in a country where you are not registered.",
+  "good_to_know": "Prices come from the sales team. Ask for the cost for each person each month.",
+  "url": "https://www.myworkpay.com/ngos-and-non-profit",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

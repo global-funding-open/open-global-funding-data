@@ -1,0 +1,31 @@
+{
+  "id": "institut-francais-nigeria-translation",
+  "title": "Translation of certificates, Nigeria",
+  "provider": "Institut français du Nigeria",
+  "need": "language",
+  "cost": "paid",
+  "price": "NGN 16,000 a page, NGN 19,000 for transcripts",
+  "summary": "Certificates, CVs, letters, legal and financial papers.",
+  "good_to_know": "Urgent work costs 25% to 50% more.",
+  "url": "https://www.institutfr-nigeria.org/translation-rates/",
+  "takes": "2 working days for one or two pages",
+  "for_types": [
+    "scholarship",
+    "grant"
+  ],
+  "for_applicants": [
+    "Students & researchers",
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "reliefweb-jobs",
+  "title": "Advertise a job or consultancy",
+  "provider": "ReliefWeb, United Nations OCHA",
+  "need": "staff",
+  "cost": "free",
+  "summary": "Reaches people looking for work in aid and development.",
+  "good_to_know": "For humanitarian and related work only. You may not charge applicants.",
+  "url": "https://reliefweb.int/job-terms",
+  "for_types": [
+    "grant",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

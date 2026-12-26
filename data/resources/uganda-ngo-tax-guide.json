@@ -1,0 +1,24 @@
+{
+  "id": "uganda-ngo-tax-guide",
+  "title": "Tax guide for NGOs in Uganda",
+  "provider": "Uganda Revenue Authority",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "Which taxes an NGO pays, when grants are not taxed, and how to ask for an exemption.",
+  "good_to_know": "For the 2023 to 2024 tax year, so ask if anything has changed.",
+  "url": "https://ura.go.ug/wp-content/uploads/2024/09/TAX-OBLIGATIONS-FOR-NGOs-2023-24.pdf",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

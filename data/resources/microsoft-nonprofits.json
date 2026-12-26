@@ -1,0 +1,21 @@
+{
+  "id": "microsoft-nonprofits",
+  "title": "Cheaper Microsoft software for non-profits",
+  "provider": "Microsoft",
+  "need": "software",
+  "cost": "ask",
+  "summary": "Discounts on Microsoft 365 and yearly cloud credit for organisations that Microsoft accepts as non-profit.",
+  "good_to_know": "You register first, and Microsoft checks your papers.",
+  "url": "https://www.microsoft.com/en-us/nonprofits",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,29 @@
+{
+  "id": "dtb-uganda-ngo-account",
+  "title": "Bank account for NGOs, Uganda",
+  "provider": "Diamond Trust Bank Uganda",
+  "need": "bank",
+  "cost": "ask",
+  "summary": "An account for NGOs in Uganda shillings or US dollars, with no monthly management fee.",
+  "good_to_know": "Payments still cost money. Ask for the bank's price list.",
+  "url": "https://dtbu.dtbafrica.com/account/ngo-premier-current-account",
+  "bring": [
+    "Account opening form",
+    "Passport or national ID",
+    "Passport photo"
+  ],
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "UG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

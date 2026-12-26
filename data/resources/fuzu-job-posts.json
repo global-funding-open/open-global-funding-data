@@ -1,0 +1,30 @@
+{
+  "id": "fuzu-job-posts",
+  "title": "Advertise a job in East Africa and Nigeria",
+  "provider": "Fuzu",
+  "need": "staff",
+  "cost": "paid",
+  "price": "KES 6,000, UGX 150,000 or NGN 30,000 a post",
+  "summary": "A job website with applicants in Kenya, Uganda and Nigeria.",
+  "good_to_know": "This is the smallest package. Bigger ones include help to choose people.",
+  "url": "https://www.fuzu.com/kenya/employers/starter",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE",
+    "UG",
+    "NG"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

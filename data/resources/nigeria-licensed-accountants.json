@@ -1,0 +1,30 @@
+{
+  "id": "nigeria-licensed-accountants",
+  "title": "Licensed accountants and firms in Nigeria",
+  "provider": "Institute of Chartered Accountants of Nigeria",
+  "need": "money",
+  "cost": "paid",
+  "price": "Ask each firm",
+  "summary": "The institute's list of members with an active licence, and their firms.",
+  "good_to_know": "The list is dated 5 November 2026. Check the name of anyone who offers to audit you.",
+  "url": "https://icanig.org/documents/LIST_OF_ACTIVE_LICENCE_HOLDERS_AND_THEIR_FIRMS_AS_AT_5TH_NOVEMBER_2026.pdf",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

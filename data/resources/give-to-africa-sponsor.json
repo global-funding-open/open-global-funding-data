@@ -1,0 +1,22 @@
+{
+  "id": "give-to-africa-sponsor",
+  "title": "US fiscal sponsor for African groups",
+  "provider": "Give to Africa",
+  "need": "sponsor",
+  "cost": "ask",
+  "summary": "A US charity that lets established African-led organisations receive funding from American donors.",
+  "good_to_know": "With a real funding opportunity you can apply all year. The yearly programme opens in November.",
+  "url": "https://2africa.org/fiscal-sponsorships/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

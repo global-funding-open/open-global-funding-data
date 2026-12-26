@@ -1,0 +1,32 @@
+{
+  "id": "kcb-bid-bond",
+  "title": "Bid bond for a tender, Kenya",
+  "provider": "KCB Bank",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Apply online for a guarantee to go with your tender. Up to KES 5 million needs no security, and you do not need a KCB account.",
+  "good_to_know": "It gives a free quote first. Larger amounts go through a branch.",
+  "url": "https://ke.kcbgroup.com/bid-bond",
+  "takes": "At once after approval, says the bank",
+  "bring": [
+    "Tender document",
+    "Company registration",
+    "KRA PIN",
+    "Details of the directors and IDs of the people who sign",
+    "Board resolution"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

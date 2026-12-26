@@ -1,0 +1,20 @@
+{
+  "id": "germany-blocked-account",
+  "title": "Proof of money for a German student visa",
+  "provider": "German Federal Foreign Office",
+  "need": "study",
+  "cost": "free",
+  "summary": "Explains the blocked account, and how to close it later.",
+  "good_to_know": "Ask the embassy if your scholarship letter counts as proof, so you do not lock up money for nothing.",
+  "url": "https://www.auswaertiges-amt.de/en/sperrkonto/388600",
+  "for_types": [
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

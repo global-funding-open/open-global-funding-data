@@ -1,0 +1,30 @@
+{
+  "id": "stanbic-nigeria-order-finance",
+  "title": "Purchase order finance, Nigeria",
+  "provider": "Stanbic IBTC Bank",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "Up to 64% of the value of an order, without property as security. You repay within 120 days, when the buyer pays.",
+  "good_to_know": "For its business customers. The owner gives a personal guarantee.",
+  "url": "https://sponsorships.standardbank.com/nigeriabank/business/products-and-services/finance-your-business/business-loans/see-all-loans/purchase-order-discounting",
+  "bring": [
+    "Application letter and board resolution",
+    "The order or contract",
+    "Supplier's invoice",
+    "Credit bureau report",
+    "Six months of bank statements"
+  ],
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

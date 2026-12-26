@@ -1,0 +1,22 @@
+{
+  "id": "google-startups-cloud",
+  "title": "Cloud credits for startups",
+  "provider": "Google for Startups",
+  "need": "software",
+  "cost": "free",
+  "summary": "Credits to pay for Google Cloud. The amount depends on your stage and your funding.",
+  "good_to_know": "Most of the credit is for startups with investors. Grant money does not count as investment. Non-profits cannot apply.",
+  "url": "https://cloud.google.com/startup",
+  "for_types": [
+    "grant",
+    "prize"
+  ],
+  "for_applicants": [
+    "Startups & Early-stage ventures"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

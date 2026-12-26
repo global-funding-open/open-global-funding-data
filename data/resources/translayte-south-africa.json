@@ -1,0 +1,31 @@
+{
+  "id": "translayte-south-africa",
+  "title": "Certified translation online, South Africa",
+  "provider": "Translayte",
+  "need": "language",
+  "cost": "paid",
+  "price": "USD 24.99 a page",
+  "summary": "Send a scan and get a certified translation for a visa, university or court.",
+  "good_to_know": "Ask the university or embassy first which translators it accepts.",
+  "url": "https://translayte.com/certified-translations/south-africa",
+  "takes": "48 hours",
+  "for_types": [
+    "scholarship",
+    "grant"
+  ],
+  "for_applicants": [
+    "Students & researchers",
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "ZA"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

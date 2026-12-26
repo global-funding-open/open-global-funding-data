@@ -1,0 +1,25 @@
+{
+  "id": "google-digital-skills-africa",
+  "title": "Free digital and AI courses",
+  "provider": "Grow with Google",
+  "need": "writing",
+  "cost": "free",
+  "summary": "Short courses for people in Africa on digital skills, business and AI.",
+  "good_to_know": "Useful proof of skills when a form asks about training.",
+  "url": "https://grow.google/intl/ssa-en",
+  "for_types": [
+    "voucher",
+    "prize",
+    "subsidy",
+    "scholarship"
+  ],
+  "for_applicants": [
+    "Students & researchers",
+    "Startups & Early-stage ventures",
+    "SMEs & Small businesses"
+  ],
+  "stages": [
+    "before"
+  ],
+  "last_verified_on": "2026-12-26"
+}

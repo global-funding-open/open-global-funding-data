@@ -1,0 +1,25 @@
+{
+  "id": "hollard-ghana-bonds",
+  "title": "Bid and performance bonds, Ghana",
+  "provider": "Hollard Ghana",
+  "need": "finance",
+  "cost": "ask",
+  "summary": "An insurer that guarantees your bid, and your work if you win.",
+  "good_to_know": "The page names no price. Ask an insurer and a bank, then compare.",
+  "url": "https://hollard.com.gh/general/business-insurance/commercial-assets-insurance/bonds",
+  "for_types": [
+    "tender"
+  ],
+  "for_applicants": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

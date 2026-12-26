@@ -1,0 +1,21 @@
+{
+  "id": "techsoup-marketplace",
+  "title": "Donated and cheaper software",
+  "provider": "TechSoup",
+  "need": "software",
+  "cost": "ask",
+  "summary": "A marketplace where checked non-profits get software and equipment from many companies for less.",
+  "good_to_know": "The choice depends on your country and the size of your budget.",
+  "url": "https://meet.techsoup.org/what-we-offer",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

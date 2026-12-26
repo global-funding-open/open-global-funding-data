@@ -1,0 +1,25 @@
+{
+  "id": "kenya-nonprofit-tax",
+  "title": "Tax rules for non-profits in Kenya",
+  "provider": "Kenya Revenue Authority",
+  "need": "supplier",
+  "cost": "free",
+  "summary": "Which taxes still apply when you pay staff and consultants from a grant.",
+  "good_to_know": "You still take tax off consultants' fees, even if you are exempt yourself.",
+  "url": "https://www.kra.go.ke/news-center/blog/987-taxation-of-not-for-profit-organisations",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

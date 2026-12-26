@@ -1,0 +1,22 @@
+{
+  "id": "proz-pro-bono",
+  "title": "Free translation for non-profits",
+  "provider": "ProZ Pro Bono",
+  "need": "language",
+  "cost": "free",
+  "summary": "Volunteer translators who help non-profits around the world, in many languages.",
+  "good_to_know": "Ask early, and give them time. They work for free.",
+  "url": "https://probono.proz.com/",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

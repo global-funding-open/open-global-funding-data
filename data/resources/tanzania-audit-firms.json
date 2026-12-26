@@ -1,0 +1,30 @@
+{
+  "id": "tanzania-audit-firms",
+  "title": "Registered audit firms in Tanzania",
+  "provider": "National Board of Accountants and Auditors",
+  "need": "money",
+  "cost": "paid",
+  "price": "Ask each firm",
+  "summary": "The official list of accounting and audit firms, with registration numbers.",
+  "good_to_know": "Ask two or three firms for a price for the same work.",
+  "url": "https://www.nbaa.go.tz/nbaa-firm-list",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "countries": [
+    "TZ"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "open-collective-hosts",
+  "title": "Raise and hold money with a host",
+  "provider": "Open Collective",
+  "need": "sponsor",
+  "cost": "ask",
+  "summary": "A website where a group without a bank account can receive money through a host, and show every payment in public.",
+  "good_to_know": "Each host sets its own fee and rules. Pick one that accepts groups in your country.",
+  "url": "https://opencollective.com/become-a-host",
+  "for_types": [
+    "grant"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-26"
+}
