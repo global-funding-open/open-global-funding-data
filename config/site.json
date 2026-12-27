@@ -18,7 +18,7 @@
       "one": "grant",
       "many": "grants",
       "what": "A grant pays for a project or an organisation's work.",
-      "note": "Currently featuring grants for African grassroots organisations. Some are open worldwide.",
+      "note": "For community groups, charities, researchers and small businesses in Africa. Some are open worldwide.",
       "placeholder": "Try food, solar or Kenya",
       "guide": "For projects and organisations"
     },
@@ -29,8 +29,8 @@
       "one": "subsidy",
       "many": "subsidies",
       "what": "A subsidy lowers the cost of something specific, such as energy, equipment or wages. It usually comes from a government.",
-      "note": "Government money that lowers a cost, such as energy, wages or equipment. Starting with South Africa and the UK.",
-      "placeholder": "Try energy, export or UK",
+      "note": "Money that pays part of a business cost in African countries, such as equipment, exports or research.",
+      "placeholder": "Try equipment, export or Mauritius",
       "guide": "For business costs, part paid back"
     },
     {
@@ -61,10 +61,10 @@
       "name": "Tenders",
       "one": "tender",
       "many": "tenders",
-      "what": "A tender is a contract that organisations bid for. Public bodies use tenders to buy goods and services, and pay whoever wins to deliver them.",
-      "note": "Paid contracts that businesses and organisations can bid for. Starting with African countries.",
+      "what": "A tender is a contract that organisations bid for. Public bodies, companies and charities use tenders to buy goods and services, and pay whoever wins to deliver them.",
+      "note": "Paid contracts in African countries that businesses and organisations can bid for.",
       "placeholder": "Try computers, health or Ethiopia",
-      "guide": "For contracts with public buyers"
+      "guide": "For contracts you can bid for"
     },
     {
       "page": "scholarships",
