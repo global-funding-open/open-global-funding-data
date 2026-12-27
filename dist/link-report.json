@@ -1,6 +1,134 @@
 {
-  "checked_on": "2026-12-26",
+  "checked_on": "2026-12-27",
   "links": [
+    {
+      "url": "https://aphf.africa/?p=3390",
+      "grants": [
+        "resources/aphf-hosting"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://orc.gov.gh/service/incorporation-of-company-limited-by-guarantee/",
+      "grants": [
+        "resources/ghana-ngo-registration"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://orc.gov.gh/wp-content/uploads/2026/07/FINAL-FEES-AND-CHARGES-2026.pdf",
+      "grants": [
+        "resources/ghana-business-registration"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://phoenixinsurancegh.com/contractors-bonds-mobile/",
+      "grants": [
+        "resources/phoenix-ghana-bonds"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://probono.proz.com/",
+      "grants": [
+        "resources/proz-pro-bono"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.cepici.gouv.ci/web/docs/liste-des-pieces-a-fournir-sarl-capital-inf-a-10-000-000-f-cfa.pdf",
+      "grants": [
+        "resources/cote-d-ivoire-business-registration"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.icagh.org/wp-content/uploads/2026/01/List-of-Licensed-Firms-in-Good-Standing-Detailed-31.12.2025.pdf",
+      "grants": [
+        "resources/ghana-licensed-auditors"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.jamii.go.tz/ngos/NIS_user_guide.pdf",
+      "grants": [
+        "resources/tanzania-ngo-registration"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://www.saica.org.za/find-a-member",
+      "grants": [
+        "resources/south-africa-find-accountant"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
+    {
+      "url": "https://2africa.org/fiscal-sponsorships/",
+      "grants": [
+        "resources/give-to-africa-sponsor"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://a4id.org/pro-bono-legal-service/",
+      "grants": [
+        "resources/a4id-legal-help"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://abi.co.ug/development/other/",
+      "grants": [
+        "abi-green-processing-fund-uganda-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 500
+    },
+    {
+      "url": "https://absabank.co.ke/business/get-a-business-loan",
+      "grants": [
+        "resources/absa-order-finance"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://accessbankplc.com/corporate/products-services/supply-chain-finance",
+      "grants": [
+        "resources/access-bank-invoice-finance"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://afaccra.org/?p=7930",
+      "grants": [
+        "resources/alliance-francaise-accra-translation"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://africa-hr.com/industries/ngo/",
+      "grants": [
+        "resources/africa-hr-ngo"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
     {
       "url": "https://africanscholars.yale.edu/admissions/how-apply",
       "grants": [
@@ -13,6 +141,46 @@
       "url": "https://africanscholars.yale.edu/overview",
       "grants": [
         "yale-young-african-scholars-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://africapartners.co.ke/en/",
+      "grants": [
+        "resources/africa-partners-kenya"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://agpo.go.ke/pages/agpo-registration-requirements",
+      "grants": [
+        "resources/kenya-agpo-certificate"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://aidsfonds.grantplatform.com/",
+      "grants": [
+        "nawena-hiv-advocacy-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://aidsfonds.org/news-stories/eoi-nawena/",
+      "grants": [
+        "nawena-hiv-advocacy-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://amref.org/kenya/consulting/",
+      "grants": [
+        "resources/amref-consulting"
       ],
       "result": "ok",
       "http_status": 200
@@ -58,12 +226,36 @@
       "http_status": 200
     },
     {
+      "url": "https://arua.org/early-career-research-fellowships/",
+      "grants": [
+        "arua-early-career-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://aycf1.grantplatform.com/",
       "grants": [
         "africa-youth-climate-fund-2027"
       ],
       "result": "could_not_check",
       "http_status": 403
+    },
+    {
+      "url": "https://baltoncp.com/uganda/",
+      "grants": [
+        "resources/balton-farm-supplies"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://bansisuppliers.co.ke/",
+      "grants": [
+        "resources/bansi-suppliers"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://bayerfoundation-wea.com/",
@@ -90,6 +282,46 @@
       "http_status": 200
     },
     {
+      "url": "https://boauganda.com/bankug/business-banking/sme-guarantees-bonds-and-indemnities/",
+      "grants": [
+        "resources/boa-uganda-bonds"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://bpr.rw/sme-banking/loans-sme",
+      "grants": [
+        "resources/bpr-order-finance"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://brs.go.ke/fee-schedule-companies-registry/",
+      "grants": [
+        "resources/kenya-business-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://burkinafaso.eregulations.org/procedure/1119?l=fr",
+      "grants": [
+        "resources/burkina-faso-business-procedures"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://businesslicenses.gov.zm/business-procedures/details/local-company",
+      "grants": [
+        "resources/zambia-company-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://challenges-prizes.vivatech.com/prizes/africatech-prize",
       "grants": [
         "vivatech-africatech-prize-2027"
@@ -106,9 +338,33 @@
       "http_status": 307
     },
     {
+      "url": "https://civicus.org/index.php/media-resources/resources/toolkits",
+      "grants": [
+        "resources/civicus-toolkits"
+      ],
+      "result": "could_not_check",
+      "http_status": 307
+    },
+    {
+      "url": "https://cloud.google.com/startup",
+      "grants": [
+        "resources/google-startups-cloud"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://codesria.org/call-for-proposals-research-grants-on-university-ecosystems/",
       "grants": [
         "codesria-university-ecosystems-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://companypartners.co.za/npo-registration/",
+      "grants": [
+        "resources/company-partners-npo"
       ],
       "result": "ok",
       "http_status": 200
@@ -130,9 +386,131 @@
       "http_status": 400
     },
     {
+      "url": "https://davisandshirtliff.com/water-pump-projects",
+      "grants": [
+        "resources/davis-shirtliff"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://dennykinsassociates.com/ngo-accounting-services-in-kenya",
+      "grants": [
+        "resources/dennykins-ngo-accounting"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://deviceshop.co.za/business/",
+      "grants": [
+        "resources/deviceshop"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://disasterready.org/meal-certificate",
+      "grants": [
+        "resources/disasterready-meal"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://down2top.org/",
+      "grants": [
+        "resources/down2top-benin"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://dtbu.dtbafrica.com/account/ngo-premier-current-account",
+      "grants": [
+        "resources/dtb-uganda-ngo-account"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://edbmauritius.org/info-centre",
+      "grants": [
+        "mauritius-export-freight-refund",
+        "mauritius-trade-fair-refund"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://edbmauritius.org/wp-content/uploads/2022/10/SME-Refund-Scheme.pdf",
+      "grants": [
+        "mauritius-trade-fair-refund"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://educationusa.state.gov/find-advising-center",
+      "grants": [
+        "resources/educationusa-advice"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://egpuganda.go.ug/images/help-guides/revisedfaqs.pdf",
+      "grants": [
+        "resources/uganda-electronic-procurement"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://enabel.grantplatform.com/",
+      "grants": [
+        "enabel-girls-stem-senegal-2027",
+        "enabel-girls-stem-tanzania-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://epra.go.ke/renewable-energy-registers",
+      "grants": [
+        "resources/epra-solar-register"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://equatorsolargroup.com/sectors/institutions-development/",
+      "grants": [
+        "resources/equator-solar"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters",
       "grants": [
         "erasmus-mundus-joint-masters"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://eximbank.co.tz/business/transaction-banking/ngo-current-account",
+      "grants": [
+        "resources/exim-tanzania-ngo-account"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://explore.unv.org/ov-eligibility",
+      "grants": [
+        "resources/un-online-volunteers"
       ],
       "result": "ok",
       "http_status": 200
@@ -146,6 +524,46 @@
       "http_status": 200
     },
     {
+      "url": "https://gafi.gov.eg/en/contenttemplate/ca1b9d8b-76d1-46dc-a677-eb4ba5ccaae3",
+      "grants": [
+        "resources/egypt-company-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://gea.gov.gh/",
+      "grants": [
+        "resources/ghana-enterprises-agency"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://genderjustice.org.za/jobs/call-for-applications-ada-cso-funding-2027-2029/",
+      "grants": [
+        "sonke-ada-gender-partners-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://getodk.org/",
+      "grants": [
+        "resources/odk-data-collection"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://gichuripartners.com/services/ngo-bookkeeping-services-in-kenya/",
+      "grants": [
+        "resources/gichuri-ngo-bookkeeping"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://gijn.org/stories/submissions-open-gijc27-global-shining-light-awards",
       "grants": [
         "gijn-global-shining-light-award-2027"
@@ -154,12 +572,108 @@
       "http_status": 403
     },
     {
+      "url": "https://gra.gov.gh/domestic-tax/tax-clearance-certificate/",
+      "grants": [
+        "resources/ghana-tax-certificate"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://gra.gov.gh/wp-content/uploads/2020/09/Practice-Note-on-Charitable-Organisation.pdf",
+      "grants": [
+        "resources/ghana-charity-tax"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://grey.co/",
+      "grants": [
+        "resources/grey-accounts"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://grow.google/intl/ssa-en",
+      "grants": [
+        "resources/google-digital-skills-africa"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://gycaf.org/grant-focus/grant-guidelines/",
       "grants": [
         "gycaf-youth-climate-microgrant-2026"
       ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://harambee.co.za/work-seekers/",
+      "grants": [
+        "resources/sa-youth"
+      ],
       "result": "ok",
-      "http_status": 202
+      "http_status": 200
+    },
+    {
+      "url": "https://help.ungm.org/hc/en-us/articles/360012808340-What-are-the-requirements-for-registration-on-UNGM",
+      "grants": [
+        "resources/un-global-marketplace"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://hilsoncomputersgh.com/stores/",
+      "grants": [
+        "resources/hilson-computers-ghana"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://hollard.com.gh/general/business-insurance/commercial-assets-insurance/bonds",
+      "grants": [
+        "resources/hollard-ghana-bonds"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://howtotender.co.za/tender-consultations/",
+      "grants": [
+        "resources/how-to-tender-south-africa"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://humentum.org/courses/ngo-budget-monitoring-essentials",
+      "grants": [
+        "resources/humentum-budget-monitoring"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://humentum.org/courses/ngo-budgeting-essentials/",
+      "grants": [
+        "resources/humentum-budgeting-course"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://humentum.org/resources/humentum-finance-health-check/",
+      "grants": [
+        "resources/humentum-health-check"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://iap.wipo.int/iap/",
@@ -170,20 +684,52 @@
       "http_status": 200
     },
     {
+      "url": "https://icanig.org/documents/LIST_OF_ACTIVE_LICENCE_HOLDERS_AND_THEIR_FIRMS_AS_AT_5TH_NOVEMBER_2026.pdf",
+      "grants": [
+        "resources/nigeria-licensed-accountants"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://ideawild.org/application-guidelines/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://ideawild.org/application/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://iki-small-grants.de/funding/",
+      "grants": [
+        "iki-small-grants-2027"
+      ],
       "result": "ok",
-      "http_status": 202
+      "http_status": 200
+    },
+    {
+      "url": "https://immanafellowships.submittable.com/submit",
+      "grants": [
+        "anh-science-policy-fellowship-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://intasend.com/products/intasend-ngo-payments",
+      "grants": [
+        "resources/intasend-ngo-payments"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://interface-online.org.uk/vouchers/standard-innovation-vouchers/",
@@ -194,6 +740,70 @@
       "http_status": 200
     },
     {
+      "url": "https://intrac-1.gitbook.io/mel",
+      "grants": [
+        "resources/intrac-mel-toolkit"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://jeunesse.francophonie.org/opportunites-jeunesse/item/appel-a-projets-2027-soutien-a-la-distribution-et-a-la-decouvrabilite-des-contenus-francophones",
+      "grants": [
+        "oif-francophone-culture-reach-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ke.kcbgroup.com/bid-bond",
+      "grants": [
+        "resources/kcb-bid-bond"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://ke.kcbgroup.com/products/community-account-kcb-sahl-banking",
+      "grants": [
+        "resources/kcb-community-account"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://ke.kcbgroup.com/products/sme-solutions-lpo-financing",
+      "grants": [
+        "resources/kcb-order-finance"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://kebs.org/?p=2322",
+      "grants": [
+        "resources/kebs-product-mark"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://learn.saylor.org/course/prdv009",
+      "grants": [
+        "resources/saylor-grant-writing"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://learning.intracen.org/local/itcacademy/page.php?id=59",
+      "grants": [
+        "resources/itc-sme-trade-academy"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://lilongwe.diplo.de/mw-en/germany-and-malawi/weitere-themen/2699854-2699854",
       "grants": [
         "german-embassy-malawi-small-projects"
@@ -202,10 +812,123 @@
       "http_status": 400
     },
     {
+      "url": "https://meet.techsoup.org/what-we-offer",
+      "grants": [
+        "resources/techsoup-marketplace"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://monentreprise.bj/APIEX_Guide_pratique_v2_3e1993847e.pdf",
+      "grants": [
+        "resources/benin-business-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://mts.com.ng/business",
+      "grants": [
+        "resources/mts-nigeria"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ngobureau.go.ug/en/services/registration-of-an-indigenous-ngo",
+      "grants": [
+        "resources/uganda-ngo-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://oap.iki-small-grants.de/",
+      "grants": [
+        "iki-small-grants-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://oisportal.thedtic.gov.za/",
       "grants": [
         "sa-agro-processing-support-scheme",
+        "sa-black-industrialists-scheme",
         "sa-emia-export-marketing"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://old.icpak.com/cpa-directory",
+      "grants": [
+        "resources/kenya-licensed-auditors"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://opencollective.com/become-a-host",
+      "grants": [
+        "resources/open-collective-hosts"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://optividaconsultancy.com/",
+      "grants": [
+        "resources/optivida-consultancy"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://pbora.go.ke/",
+      "grants": [
+        "resources/kenya-pbo-registration"
+      ],
+      "result": "could_not_check",
+      "http_status": 502
+    },
+    {
+      "url": "https://primetenders.co.ke/pricing/",
+      "grants": [
+        "resources/prime-tenders-kenya"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://princeclausfund.awardsplatform.com/",
+      "grants": [
+        "prince-claus-seed-award-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://princeclausfund.nl/awards-and-programmes/seed-award/2027-call-for-applications",
+      "grants": [
+        "prince-claus-seed-award-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://printitza.co.za/?p=37509",
+      "grants": [
+        "resources/printitza"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projectaccess.org/become-a-mentee/",
+      "grants": [
+        "resources/project-access-mentoring"
       ],
       "result": "ok",
       "http_status": 200
@@ -299,6 +1022,78 @@
       "http_status": 200
     },
     {
+      "url": "https://proposalcentral.com/",
+      "grants": [
+        "svri-early-career-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://proposalwriter.co.ke/about/",
+      "grants": [
+        "resources/proposalwriter-kenya"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://qdic.org/services/monitoring-and-evaluation-services-in-uganda/",
+      "grants": [
+        "resources/qdic-uganda"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://refurbonline.co.za/",
+      "grants": [
+        "resources/refurbonline"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://registrargeneral.gov.mw/",
+      "grants": [
+        "resources/malawi-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://reliefweb.int/job-terms",
+      "grants": [
+        "resources/reliefweb-jobs"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://research4life.org/access",
+      "grants": [
+        "research4life-free-journals"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://resmobsolutions.com/grant-writing-guide",
+      "grants": [
+        "resources/resmob-proposal-training"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ressources.campusfrance.org/pratique/flyers/en/flyer_CampusBourses_en.pdf",
+      "grants": [
+        "resources/campus-bourses"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://rflgd.org/africa-grant-portfolio",
       "grants": [
         "rfld-pan-african-grants-2027"
@@ -315,9 +1110,33 @@
       "http_status": 200
     },
     {
+      "url": "https://rhcs.co.ke/humanitarian-relief",
+      "grants": [
+        "resources/rhcs-relief-kits"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://rswr.org/womens-groups/further-criteria-and-application-forms/",
       "grants": [
         "rswr-kenya-womens-groups-2026"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://safeguardingsupporthub.org/sites/default/files/documents/How%20to%20note_How%20to%20develop%20your%20organisational%20safeguarding%20policy_Global_Final.pdf",
+      "grants": [
+        "resources/safeguarding-policy-guide"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://sam.gov/entity-registration",
+      "grants": [
+        "resources/sam-gov-registration"
       ],
       "result": "ok",
       "http_status": 200
@@ -339,9 +1158,129 @@
       "http_status": 200
     },
     {
+      "url": "https://scienceforafrica.foundation/funding/deltas-africa-platform-expanding-african-led-research-and-accelerating-translation-impact",
+      "grants": [
+        "deltas-africa-research-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://scuml.efcc.gov.ng/wp-content/uploads/2025/10/SCUML-Registration-Guideline1.pdf",
+      "grants": [
+        "resources/nigeria-scuml-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://senegal.eregulations.org/menu/32?l=fr",
+      "grants": [
+        "resources/senegal-business-registration"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://services.unhcr.org/opportunities/",
+      "grants": [
+        "resources/unhcr-scholarship-finder"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://sfafoundation.fluxx.io/",
+      "grants": [
+        "deltas-africa-research-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://sidianbank.co.ke/sidian-bank-products/bid-bond-services-in-kenya-and-how-they-work-sidian-credible/",
+      "grants": [
+        "resources/sidian-bid-bond"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://socialprotection.go.ke/services-group-registration",
+      "grants": [
+        "resources/kenya-community-group-registration"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://son.gov.ng/mancap-faq/",
+      "grants": [
+        "resources/son-mancap"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://sponsorships.standardbank.com/nigeriabank/business/products-and-services/finance-your-business/business-loans/see-all-loans/purchase-order-discounting",
+      "grants": [
+        "resources/stanbic-nigeria-order-finance"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://sterling.ng/?p=91094",
+      "grants": [
+        "resources/sterling-ngo-account"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://stredconsult.com/research-monitoring-evaluation-and-learning/",
+      "grants": [
+        "resources/stred-consult-ghana"
+      ],
+      "result": "could_not_check",
+      "http_status": 502
+    },
+    {
+      "url": "https://support.atingi.org/help/en-gb/23-about-atingi/59-what-is-atingi",
+      "grants": [
+        "resources/atingi-courses"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://support.google.com/nonprofits/answer/3215869?hl=en-GB",
+      "grants": [
+        "resources/google-for-nonprofits"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://support.google.com/nonprofits/answer/3367631",
       "grants": [
         "google-ad-grants"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://takeielts.britishcouncil.org/take-ielts/prepare/ielts-ready/member",
+      "grants": [
+        "resources/ielts-ready"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://thedocs.worldbank.org/en/doc/02dfc125b8474462b40cdcb71fbfc931-0290012024/original/WB-Finding-Business-Opportunities-WEB-FINAL.pdf",
+      "grants": [
+        "resources/world-bank-business-guide"
       ],
       "result": "ok",
       "http_status": 200
@@ -355,9 +1294,73 @@
       "http_status": 200
     },
     {
+      "url": "https://tools4dev.org/templates-download/",
+      "grants": [
+        "resources/tools4dev-templates"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://totaldigitalpress.com/",
+      "grants": [
+        "resources/total-digital-press"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://translayte.com/certified-translations/south-africa",
+      "grants": [
+        "resources/translayte-south-africa"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://unipod.ur.ac.rw/",
+      "grants": [
+        "resources/unipod-rwanda"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://unu.edu/ias/postdoctoral-fellowship-programme",
       "grants": [
         "jsps-unu-postdoctoral-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ura.go.ug/?p=9413",
+      "grants": [
+        "resources/uganda-tax-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ura.go.ug/wp-content/uploads/2024/09/TAX-OBLIGATIONS-FOR-NGOs-2023-24.pdf",
+      "grants": [
+        "resources/uganda-ngo-tax-guide"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ursb.go.ug/business-company-and-document-registration-fees/",
+      "grants": [
+        "resources/uganda-business-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867802/Participant+Register+%E2%80%94+Register+your+organisation",
+      "grants": [
+        "resources/eu-participant-register"
       ],
       "result": "ok",
       "http_status": 200
@@ -371,12 +1374,28 @@
       "http_status": 200
     },
     {
+      "url": "https://www.accaglobal.com/africa/en/member/find-an-accountant/find-firm.html",
+      "grants": [
+        "resources/acca-find-a-firm"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.adeanet.org/en/call-applications/call-applications-4th-rebecca-rhodes-african-inclusive-literacy-research-prize",
       "grants": [
         "adea-rhodes-literacy-prize-2027"
       ],
       "result": "ok",
       "http_status": 200
+    },
+    {
+      "url": "https://www.afripads.com/app/uploads/2024/11/AFRIpads-Company-Profile-4.pdf",
+      "grants": [
+        "resources/afripads"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://www.angola.emb-japan.go.jp/itpr_pt/apc.html",
@@ -387,12 +1406,44 @@
       "http_status": 403
     },
     {
+      "url": "https://www.anh-academy.org/workstreams/fellowships/round3",
+      "grants": [
+        "anh-science-policy-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.apprenticeships.gov.uk/employers/funding-an-apprenticeship-non-levy",
       "grants": [
         "uk-apprenticeship-training-funding"
       ],
       "result": "ok",
       "http_status": 200
+    },
+    {
+      "url": "https://www.aripo.org/ip-agents",
+      "grants": [
+        "resources/aripo-agents"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.arso-oran.org/call-for-entries-announcement-of-the-14th-continental-essay-competition/",
+      "grants": [
+        "arso-student-essay-prize-2027"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://www.auswaertiges-amt.de/en/sperrkonto/388600",
+      "grants": [
+        "resources/germany-blocked-account"
+      ],
+      "result": "could_not_check",
+      "http_status": 400
     },
     {
       "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
@@ -435,6 +1486,46 @@
       "http_status": 200
     },
     {
+      "url": "https://www.balbusnigeria.com/food-processing-equipment",
+      "grants": [
+        "resources/balbus-food-machines"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.bekinconsulting.co.za/npo-funding-proposal/",
+      "grants": [
+        "resources/bekin-npo-help"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.bidwise.co.za/",
+      "grants": [
+        "resources/bidwise-south-africa"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.bipa.na/business-registration/",
+      "grants": [
+        "resources/namibia-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.bizportal.gov.za/",
+      "grants": [
+        "resources/south-africa-company-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.bj.emb-japan.go.jp/itpr_fr/cooperation_fr.html",
       "grants": [
         "japan-embassy-benin-apl"
@@ -451,9 +1542,57 @@
       "http_status": 403
     },
     {
+      "url": "https://www.brela.go.tz/",
+      "grants": [
+        "resources/tanzania-business-name"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cac.gov.ng/services/business-name",
+      "grants": [
+        "resources/nigeria-business-name"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cac.gov.ng/services/incorporated-trustees",
+      "grants": [
+        "resources/nigeria-incorporated-trustees"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.caineprize.com/submissions",
       "grants": [
         "caine-prize-african-writing-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.campusfrance.org/en/organise-arrival-France",
+      "grants": [
+        "resources/campus-france-arrival"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.canva.com/canva-for-nonprofits/",
+      "grants": [
+        "resources/canva-nonprofits"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.caraproductions.co.ke/",
+      "grants": [
+        "resources/cara-productions"
       ],
       "result": "ok",
       "http_status": 200
@@ -467,6 +1606,38 @@
       "http_status": 502
     },
     {
+      "url": "https://www.centenarybank.co.ug/product-details/centengo_account_current__savings/37/sme_corporate_accounts",
+      "grants": [
+        "resources/centenary-ngo-account"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://www.centenarybank.co.ug/subcategory/local-purchase-order-finance/56/9",
+      "grants": [
+        "resources/centenary-order-finance"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://www.cfetogo.tg/",
+      "grants": [
+        "resources/togo-business-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.cipa.co.bw/wp-content/uploads/2019/10/fees-for-frequently-used-services.pdf",
+      "grants": [
+        "resources/botswana-registration"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
       "grants": [
         "japan-embassy-cameroon-ggp-2027"
@@ -475,9 +1646,25 @@
       "http_status": 403
     },
     {
+      "url": "https://www.co-opbank.co.ke/external-links/lpo-financing/",
+      "grants": [
+        "resources/coop-order-finance"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.developpp.de/en/application/ventures/",
       "grants": [
         "developpp-ventures-2026-q4"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.disasterready.org/free-certificate-project-management",
+      "grants": [
+        "resources/disasterready-projects"
       ],
       "result": "ok",
       "http_status": 200
@@ -491,6 +1678,14 @@
       "http_status": 200
     },
     {
+      "url": "https://www.dromex.co.za/",
+      "grants": [
+        "resources/dromex"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
       "grants": [
         "erasmus-mundus-joint-masters"
@@ -499,9 +1694,90 @@
       "http_status": 200
     },
     {
+      "url": "https://www.egyptembassy.net/media/2021-Civil-Society_Egypt-Fact-Sheet_032521-2.pdf",
+      "grants": [
+        "resources/egypt-ngo-rules"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.elizayo-collab.org/programs/npo-capacity-building/fundraising/proposalwriting",
+      "grants": [
+        "resources/elizayo-proposals"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/BEL25003-10007-lignes-directrices-1.pdf",
+      "grants": [
+        "enabel-girls-stem-senegal-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/BEL25003-10036-Guidelines-1.pdf",
+      "grants": [
+        "enabel-girls-stem-tanzania-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/UGA25001-10033_applicants_Guidelines_Tourism_Product_Accelerator.pdf",
+      "grants": [
+        "enabel-tourism-accelerator-uganda-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/UGA25001-10034_CfP_Applicants_Guidelines_Local_Supplier_Capacity_Development.pdf",
+      "grants": [
+        "enabel-local-suppliers-uganda-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/grants/",
+      "grants": [
+        "enabel-local-suppliers-uganda-2027",
+        "enabel-tourism-accelerator-uganda-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.enterprise-ireland.com/en/supports/innovation-voucher",
       "grants": [
         "enterprise-ireland-innovation-voucher"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.feministhub.org/expression-of-interest-strategic-opportunity-fund/",
+      "grants": [
+        "actionaid-nigeria-defenders-fund"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.fieldworkafrica.com/solutions/monitoring-and-evaluation",
+      "grants": [
+        "resources/fieldwork-africa"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.francophonie.org/sites/default/files/2026-12/Appel_decouvrabilite_2027.pdf",
+      "grants": [
+        "oif-francophone-culture-reach-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -518,6 +1794,22 @@
       "url": "https://www.frontlinedefenders.org/secure/grant.php",
       "grants": [
         "front-line-defenders-protection-grant"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.fuzu.com/kenya/employers/starter",
+      "grants": [
+        "resources/fuzu-job-posts"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gainsuranceltd.com/ug/insurance/group-personal-accident-insurance/",
+      "grants": [
+        "resources/ga-uganda-accident-cover"
       ],
       "result": "ok",
       "http_status": 200
@@ -555,12 +1847,44 @@
       "http_status": 200
     },
     {
+      "url": "https://www.gov.za/faq/finance-business/how-do-i-register-central-supplier-database-government",
+      "grants": [
+        "resources/south-africa-supplier-database"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gov.za/services/register-business-or-organisation/register-non-profit-company",
+      "grants": [
+        "resources/south-africa-non-profit-company"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.gov.za/services/register-nonprofit-organisation",
+      "grants": [
+        "resources/south-africa-npo-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.grantinterface.com/Home/Logon?urlkey=hfg",
       "grants": [
         "hfg-african-fellows-2027"
       ],
       "result": "ok",
       "http_status": 200
+    },
+    {
+      "url": "https://www.gsa.gov.gh/wp-content/uploads/2023/07/GENERAL-GUIDELINES-FOR-APPLICANTS-OF-PRODUCT-CERTIFICATION.pdf",
+      "grants": [
+        "resources/gsa-product-mark"
+      ],
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://www.hfg.org/african-fellows/",
@@ -571,12 +1895,60 @@
       "http_status": 200
     },
     {
+      "url": "https://www.institutfr-nigeria.org/translation-rates/",
+      "grants": [
+        "resources/institut-francais-nigeria-translation"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
+      "grants": [
+        "resources/intrac-proposal-course"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
       "url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
       "grants": [
         "japan-embassy-kenya-ggp-2027"
       ],
       "result": "could_not_check",
       "http_status": 403
+    },
+    {
+      "url": "https://www.kobotoolbox.org/pricing",
+      "grants": [
+        "resources/kobotoolbox"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.kra.go.ke/individual/filing-paying/types-of-taxes/tax-compliance",
+      "grants": [
+        "resources/kenya-tax-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.kra.go.ke/news-center/blog/987-taxation-of-not-for-profit-organisations",
+      "grants": [
+        "resources/kenya-nonprofit-tax"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.kra.go.ke/tax-experts/about-tax-experts/about-tax-experts/customs-tax-agents",
+      "grants": [
+        "resources/kra-customs-agents"
+      ],
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.lms.ac.uk/grants/marm",
@@ -603,6 +1975,38 @@
       "http_status": 200
     },
     {
+      "url": "https://www.manager.io/",
+      "grants": [
+        "resources/manager-accounting"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/nonprofits",
+      "grants": [
+        "resources/microsoft-nonprofits"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.mydolphin.co.ke/",
+      "grants": [
+        "resources/dolphin-stationers"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.myworkpay.com/ngos-and-non-profit",
+      "grants": [
+        "resources/workpay-ngo-payroll"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.mz.emb-japan.go.jp/itprtop_pt/00_000280.html",
       "grants": [
         "japan-embassy-mozambique-apc-2027"
@@ -619,6 +2023,14 @@
       "http_status": 403
     },
     {
+      "url": "https://www.nbaa.go.tz/nbaa-firm-list",
+      "grants": [
+        "resources/tanzania-audit-firms"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.ned.org/apply-for-grant/en/",
       "grants": [
         "ned-democracy-grant-2027-01"
@@ -627,9 +2039,33 @@
       "http_status": 200
     },
     {
+      "url": "https://www.ned.org/fellowships/reagan-fascell-democracy-fellows-program/applying-for-a-fellowship/",
+      "grants": [
+        "reagan-fascell-democracy-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.nedfellowships.org/",
+      "grants": [
+        "reagan-fascell-democracy-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.netherlandsandyou.nl/web/south-africa/themes/international-cultural-cooperation",
       "grants": [
         "netherlands-embassy-south-africa-culture-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.printpeoplegh.com/",
+      "grants": [
+        "resources/print-people-ghana"
       ],
       "result": "ok",
       "http_status": 200
@@ -659,6 +2095,38 @@
       "http_status": 200
     },
     {
+      "url": "https://www.research4life.org/access/how-to-register/",
+      "grants": [
+        "research4life-free-journals"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://www.rgb.rw/fileadmin/user_upload/RGB/Laws_and_regulations/NNGO_Application_Requirements__10_.pdf",
+      "grants": [
+        "resources/rwanda-ngo-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.rra.gov.rw/en/domestic-tax-services/other-services/about-tax-clearance-certificate-tcc",
+      "grants": [
+        "resources/rwanda-tax-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.rra.gov.rw/en/domestic-tax-services/registration-de-registration/default-title",
+      "grants": [
+        "resources/rwanda-business-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.rw.emb-japan.go.jp/itpr_en/00_000024.html",
       "grants": [
         "japan-embassy-rwanda-ggp"
@@ -667,9 +2135,33 @@
       "http_status": 403
     },
     {
+      "url": "https://www.sabs.co.za/sabs-laboratory-services",
+      "grants": [
+        "resources/sabs-laboratories"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.sadc.int/node/6732",
       "grants": [
         "sadc-media-awards-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.safetyhub.co.ke/",
+      "grants": [
+        "resources/safety-hub-kenya"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.sars.gov.za/individuals/manage-your-tax-compliance-status/how-to-request-your-tax-compliance-status/",
+      "grants": [
+        "resources/south-africa-tax-status"
       ],
       "result": "ok",
       "http_status": 200
@@ -691,9 +2183,57 @@
       "http_status": 403
     },
     {
+      "url": "https://www.sedfa.org.za/",
+      "grants": [
+        "resources/sedfa-business-support"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.sgg.gov.ma/Portals/0/association_pdf/Procedure_declaration_association.pdf",
+      "grants": [
+        "resources/morocco-association-registration"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.standardbank.co.za/southafrica/business/products-and-services/business-solutions/industry/provincial-government-purchase-order-funding-solution",
+      "grants": [
+        "resources/standard-bank-order-finance"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.starsfellows.africa/applyattypp/",
       "grants": [
         "african-stars-training-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.stias.ac.za/fellowships/apply/iso-lomso",
+      "grants": [
+        "stias-iso-lomso-fellowship-2028"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.svri.org/svri-early-career-research-fellowships/",
+      "grants": [
+        "svri-early-career-fellowship-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.taranis.co.za/",
+      "grants": [
+        "resources/taranis-tender-training"
       ],
       "result": "ok",
       "http_status": 200
@@ -707,9 +2247,25 @@
       "http_status": 200
     },
     {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/black-industrialists-scheme-bis/",
+      "grants": [
+        "sa-black-industrialists-scheme"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/export-marketing-and-investment-assistance/",
       "grants": [
         "sa-emia-export-marketing"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/film-incentive/sa-emerging-black-film/",
+      "grants": [
+        "sa-black-film-incentive"
       ],
       "result": "ok",
       "http_status": 200
@@ -723,6 +2279,14 @@
       "http_status": 200
     },
     {
+      "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/technology-and-human-resource-for-industry-programme/",
+      "grants": [
+        "sa-thrip-applied-research"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.theearthprize.org/competition",
       "grants": [
         "earth-prize-2027"
@@ -731,9 +2295,25 @@
       "http_status": 200
     },
     {
+      "url": "https://www.tia.org.za/core/uploads/2020/06/TIA-Technology-Stations-Brochure-19-June-2020.pdf",
+      "grants": [
+        "resources/tia-technology-stations"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
       "grants": [
         "tony-elumelu-entrepreneurship-programme-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.tra.go.tz/page/starting-business-income-for-individuals-and-paying-taxes",
+      "grants": [
+        "resources/tanzania-tax-number"
       ],
       "result": "ok",
       "http_status": 200
@@ -779,6 +2359,14 @@
       "http_status": 403
     },
     {
+      "url": "https://www.ukcisa.org.uk/Information--Advice/Preparation-and-Arrival/Preparing-for-your-arrival-to-the-UK",
+      "grants": [
+        "resources/ukcisa-arrival"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.unicefventurefund.org/apply-funding",
       "grants": [
         "unicef-venture-fund-startup-funding"
@@ -806,6 +2394,62 @@
       "url": "https://www.wipo.int/export/sites/www/pct/en/fees/fee_reduction.pdf",
       "grants": [
         "wipo-pct-fee-reduction"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.wipo.int/web/inventor-assistance-program/participating-countries",
+      "grants": [
+        "resources/wipo-inventor-help"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.zica.co.zm/wp-content/uploads/2026/08/List-of-Registered-Firms-As-At-04_May_2026.pdf",
+      "grants": [
+        "resources/zambia-audit-firms"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.zimra.co.zw/frequently-asked-questions",
+      "grants": [
+        "resources/zimbabwe-tax-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.zoho.com/books/",
+      "grants": [
+        "resources/zoho-books"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.zotero.org/",
+      "grants": [
+        "resources/zotero-references"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.zra.org.zm/wp-content/uploads/2023/06/Tax-Clearance-Certificate.pdf",
+      "grants": [
+        "resources/zambia-tax-certificate"
+      ],
+      "result": "could_not_check",
+      "http_status": null
+    },
+    {
+      "url": "https://yaelearning.org/",
+      "grants": [
+        "resources/young-africa-elearning"
       ],
       "result": "ok",
       "http_status": 200
