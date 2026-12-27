@@ -4,7 +4,6 @@
   "provider": "SAICA",
   "need": "money",
   "cost": "free",
-  "price": "Free to check",
   "summary": "Type a name or member number to see if an accountant really is a member of the national institute.",
   "good_to_know": "Ask for a fixed price before you agree, and say if you are a small group.",
   "url": "https://www.saica.org.za/verify-a-member",
