@@ -7,7 +7,7 @@
   "price": "GH₵130 for a business name, GH₵585 for a company in 2026",
   "summary": "The official list of fees for a business name or a company limited by shares.",
   "good_to_know": "A company also pays a 1% duty on its stated capital.",
-  "url": "https://orc.gov.gh/wp-content/uploads/2026/07/FINAL-FEES-AND-CHARGES-2026.pdf",
+  "url": "https://orc.gov.gh/fees.php",
   "for_types": [
     "grant",
     "subsidy",
@@ -22,5 +22,5 @@
   "countries": [
     "GH"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }

@@ -1,13 +1,13 @@
 {
   "id": "aphf-hosting",
-  "title": "Fiscal sponsor for health projects",
-  "provider": "Africa Public Health Foundation",
+  "title": "Find a fiscal host in Africa",
+  "provider": "CivSource Directory of African Fiscal Hosts",
   "need": "sponsor",
-  "cost": "paid",
-  "price": "Up to 15%, and sometimes a set-up cost",
-  "summary": "Holds the money and looks after finance, staff papers and compliance for projects that share its aims.",
-  "good_to_know": "Ask which countries it accepts, because the page does not say.",
-  "url": "https://aphf.africa/?p=3390",
+  "cost": "ask",
+  "price": "Each host sets its own fee",
+  "summary": "A list of African organisations that can hold grant money for a group that is not registered. You can search by country.",
+  "good_to_know": "Some hosts only take certain kinds of work. Ask for the fee and a written agreement first.",
+  "url": "https://directory.civsourceafrica.org/directory-listings/",
   "for_types": [
     "grant"
   ],
@@ -19,5 +19,5 @@
     "before",
     "after"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }

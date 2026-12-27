@@ -7,7 +7,7 @@
   "price": "You see the fee after your application is accepted",
   "summary": "The official guide to the online system. You need at least five members, three leaders with CVs, and a constitution.",
   "good_to_know": "Files must be under 2 MB each.",
-  "url": "https://www.jamii.go.tz/ngos/NIS_user_guide.pdf",
+  "url": "https://nis.jamii.go.tz/NIS_user_guide.pdf",
   "for_types": [
     "grant",
     "tender",
@@ -20,5 +20,5 @@
   "countries": [
     "TZ"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }

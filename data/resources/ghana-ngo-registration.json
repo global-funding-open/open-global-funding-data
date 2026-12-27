@@ -7,7 +7,7 @@
   "price": "GH₵490 in 2026",
   "summary": "NGOs usually register as a company limited by guarantee. You need two directors, a secretary and an auditor who agrees to act.",
   "good_to_know": "The auditor must be licensed in Ghana and will charge separately.",
-  "url": "https://orc.gov.gh/service/incorporation-of-company-limited-by-guarantee/",
+  "url": "https://orc.gov.gh/service-incorporation-of-company-limited-by-guarantee.php",
   "for_types": [
     "grant",
     "tender",
@@ -20,5 +20,5 @@
   "countries": [
     "GH"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }

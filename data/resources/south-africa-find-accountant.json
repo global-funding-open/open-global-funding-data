@@ -1,13 +1,13 @@
 {
   "id": "south-africa-find-accountant",
-  "title": "Find a chartered accountant in South Africa",
+  "title": "Check a chartered accountant in South Africa",
   "provider": "SAICA",
   "need": "money",
-  "cost": "paid",
-  "price": "Ask each firm",
-  "summary": "Search by area for chartered accountants who are taking on work, and check that a member is in good standing.",
-  "good_to_know": "Say you are small and ask for a fixed price before you agree.",
-  "url": "https://www.saica.org.za/find-a-member",
+  "cost": "free",
+  "price": "Free to check",
+  "summary": "Type a name or member number to see if an accountant really is a member of the national institute.",
+  "good_to_know": "Ask for a fixed price before you agree, and say if you are a small group.",
+  "url": "https://www.saica.org.za/verify-a-member",
   "for_types": [
     "grant",
     "subsidy",
@@ -26,5 +26,5 @@
     "before",
     "after"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }

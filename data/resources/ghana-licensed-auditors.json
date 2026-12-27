@@ -6,8 +6,8 @@
   "cost": "paid",
   "price": "Ask each firm",
   "summary": "The official list of licensed firms. Funders may refuse accounts signed by someone who is not licensed.",
-  "good_to_know": "This list is for 2025, so ask the firm to show its current licence.",
-  "url": "https://www.icagh.org/wp-content/uploads/2026/01/List-of-Licensed-Firms-in-Good-Standing-Detailed-31.12.2025.pdf",
+  "good_to_know": "This list is from December 2026. Ask the firm to show its current licence.",
+  "url": "https://icagh.org/wp-content/uploads/2026/12/2026-List-of-Licensed-Firms-in-Good-Standing-15.12.2026-website.pdf",
   "for_types": [
     "grant",
     "subsidy",
@@ -26,5 +26,5 @@
     "before",
     "after"
   ],
-  "last_verified_on": "2026-12-26"
+  "last_verified_on": "2026-12-27"
 }
