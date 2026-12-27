@@ -1,0 +1,34 @@
+{
+  "id": "east-african-educational-publishers",
+  "title": "School books, Kenya",
+  "provider": "East African Educational Publishers",
+  "need": "goods",
+  "cost": "paid",
+  "price": "School books are about KES 920 each",
+  "summary": "Textbooks, storybooks and teacher's guides for Kenyan schools, plus African novels. Large orders paid in cash can get up to 30% off.",
+  "good_to_know": "They also list offices or sellers in Uganda, Tanzania, Rwanda and Zambia. Ask about delivery, because the page does not explain it.",
+  "url": "https://www.eastafricanpublishers.com/shop/",
+  "takes": "Ask when you order",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "KE"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

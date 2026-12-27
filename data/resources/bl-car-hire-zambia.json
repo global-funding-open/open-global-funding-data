@@ -1,0 +1,34 @@
+{
+  "id": "bl-car-hire-zambia",
+  "title": "Car, 4x4 and minibus hire, Zambia",
+  "provider": "BL Car Hire",
+  "need": "transport",
+  "cost": "paid",
+  "price": "From ZMW 650 a day, 4x4 from ZMW 2,900",
+  "summary": "Cars, 4x4s and buses from Lusaka or Livingstone, with or without a driver.",
+  "good_to_know": "They say every car has full insurance. Ask about the deposit and the cost of a driver.",
+  "url": "https://blcarhire.com/",
+  "takes": "Book ahead",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "ZM"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.2",
+  "id": "percy-sladen-field-research-2027",
+  "category": "grant",
+  "title": "Percy Sladen grant for field research abroad",
+  "summary": "Up to £2,000 for research trips in nature and earth science, outside the country where you live.",
+  "funder": {
+    "name": "The Percy Sladen Memorial Fund",
+    "website": "https://www.linnean.org/"
+  },
+  "official_url": "https://www.linnean.org/the-society/medals-awards-prizes-grants/percy-sladen-memorial-fund-grants",
+  "application_url": "https://www.linnean.org/the-society/medals-awards-prizes-grants/percy-sladen-memorial-fund-grants",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_max": 2000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-30",
+    "note": "closes every year on 30 January and 30 September"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "The trip must be to a country other than the one you live in, and start after the trustees meet in mid-March. The fund's entry in the UK charity register says it has no nationality rule. Ask for the form by email, using the address on the page."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers",
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply",
+    "Small budgets only"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.linnean.org/the-society/medals-awards-prizes-grants/percy-sladen-memorial-fund-grants",
+    "first_listed_on": "2026-12-27",
+    "last_verified_on": "2026-12-27"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kids-book-store-nigeria",
+  "title": "Children's books in bulk, Nigeria",
+  "provider": "Kids Book Store",
+  "need": "goods",
+  "cost": "paid",
+  "price": "Ask for a quote",
+  "summary": "Story books and learning books for schools, libraries and charities, with a lower price for large orders.",
+  "good_to_know": "You pay before they send the books. Tell them the ages, the number of copies and your budget.",
+  "url": "https://kidsbookstore.ng/bulk-purchase/",
+  "takes": "1 to 3 days in Lagos, 3 to 7 elsewhere",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "NG"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

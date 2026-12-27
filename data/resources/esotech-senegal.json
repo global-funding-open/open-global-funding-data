@@ -1,0 +1,34 @@
+{
+  "id": "esotech-senegal",
+  "title": "Solar panels, pumps and installation, Senegal",
+  "provider": "Esotech",
+  "need": "equipment",
+  "cost": "paid",
+  "price": "Full kits from about XOF 3.5 million",
+  "summary": "Solar panels, batteries, water pumps and full kits, set up in Dakar and across Senegal.",
+  "good_to_know": "The set-up has a two-year guarantee. The website is in French, and you can ask for a free quote there.",
+  "url": "https://esotech.sn/",
+  "takes": "Free quote first",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "SN"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

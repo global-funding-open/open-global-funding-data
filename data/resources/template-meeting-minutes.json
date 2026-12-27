@@ -1,0 +1,26 @@
+{
+  "id": "template-meeting-minutes",
+  "title": "Meeting minutes and signed decision",
+  "provider": "SowCo",
+  "need": "template",
+  "cost": "free",
+  "summary": "An invitation, minutes and a one-page signed decision, for when a bank, office or funder asks for proof that your group agreed.",
+  "url": "templates/meeting-minutes.docx",
+  "takes": "20 minutes after a meeting",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "voucher",
+    "prize",
+    "tender"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

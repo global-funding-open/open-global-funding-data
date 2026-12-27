@@ -1,0 +1,31 @@
+{
+  "id": "ida-foundation",
+  "title": "Medicines and medical supplies for clinics and charities",
+  "provider": "IDA Foundation",
+  "need": "goods",
+  "cost": "paid",
+  "price": "Orders start at USD 5,000",
+  "summary": "A non-profit supplier of medicines and medical items for health projects in low- and middle-income countries.",
+  "good_to_know": "Only health groups allowed to give out medicines can order, and you must register first. Check your country's import rules.",
+  "url": "https://www.idafoundation.org/faq",
+  "takes": "2 to 4 weeks to send if in stock",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}

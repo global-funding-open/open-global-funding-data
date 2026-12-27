@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-circular-business-support-2027",
+  "category": "grant",
+  "title": "Business support for repair and recycling firms: West Africa",
+  "summary": "Two grants for organisations that will coach small businesses that reuse, repair or recycle electronics and batteries. One covers Ghana or Nigeria, the other Senegal or Côte d'Ivoire.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/BEL23009-10021-Guidelines_for_Applicants_CfP.pdf",
+  "application_url": "https://www.enabel.be/grants/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 80000,
+    "amount_max": 100000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-29",
+    "closes_at": "23:55",
+    "timezone": "Europe/Brussels",
+    "note": "short concept note first"
+  },
+  "geography": {
+    "countries": [
+      "GH",
+      "NG",
+      "SN",
+      "CI"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For public bodies, non-profits and foundations registered in one of the four countries. You need five years of local work with small firms and two circular economy programmes in that time. Apply alone, in English for Ghana and Nigeria, in French for the others."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/BEL23009-10021-Guidelines_for_Applicants_CfP.pdf",
+    "first_listed_on": "2026-12-27",
+    "last_verified_on": "2026-12-27"
+  }
+}

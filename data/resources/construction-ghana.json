@@ -1,0 +1,34 @@
+{
+  "id": "construction-ghana",
+  "title": "Building materials, Ghana",
+  "provider": "Construction Ghana",
+  "need": "equipment",
+  "cost": "paid",
+  "price": "For example, cement GHS 114.40 a bag",
+  "summary": "Cement, steel, wood, blocks, pipes, roofing and tools, delivered to your building site.",
+  "good_to_know": "Some items show no price, so ask first. Prices change often, so get the quote in writing before you put it in a budget.",
+  "url": "https://constructionghana.com/",
+  "takes": "1 to 7 days to deliver",
+  "for_types": [
+    "grant",
+    "subsidy",
+    "tender",
+    "voucher",
+    "prize"
+  ],
+  "for_applicants": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures",
+    "Students & researchers"
+  ],
+  "countries": [
+    "GH"
+  ],
+  "stages": [
+    "before",
+    "after"
+  ],
+  "last_verified_on": "2026-12-27"
+}
