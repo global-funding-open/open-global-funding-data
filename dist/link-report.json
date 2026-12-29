@@ -1,6 +1,14 @@
 {
-  "checked_on": "2026-12-28",
+  "checked_on": "2026-12-29",
   "links": [
+    {
+      "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
+      "grants": [
+        "resources/intrac-proposal-course"
+      ],
+      "result": "dead",
+      "http_status": 404
+    },
     {
       "url": "https://2africa.org/fiscal-sponsorships/",
       "grants": [
@@ -222,8 +230,8 @@
       "grants": [
         "resources/boa-uganda-bonds"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://bpr.rw/sme-banking/loans-sme",
@@ -342,8 +350,8 @@
       "grants": [
         "german-embassy-senegal-microprojects"
       ],
-      "result": "could_not_check",
-      "http_status": 400
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://davisandshirtliff.com/water-pump-projects",
@@ -468,6 +476,14 @@
       "http_status": 200
     },
     {
+      "url": "https://esd.sanbs.org.za/",
+      "grants": [
+        "sanbs-black-owned-suppliers-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://esotech.sn/",
       "grants": [
         "resources/esotech-senegal"
@@ -487,6 +503,22 @@
       "url": "https://explore.unv.org/ov-eligibility",
       "grants": [
         "resources/un-online-volunteers"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://forms.gle/oMdGuTTSjRcq6qV47",
+      "grants": [
+        "michael-elliott-african-storytelling-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://forms.gle/t5D1rEqNdXi25dEo9",
+      "grants": [
+        "enterprise-zambia-growth-grants-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -584,8 +616,8 @@
       "grants": [
         "gycaf-youth-climate-microgrant-2026"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://harambee.co.za/work-seekers/",
@@ -676,25 +708,41 @@
       "http_status": 200
     },
     {
+      "url": "https://icfj.org/our-work/michael-elliott-award-excellence-african-storytelling",
+      "grants": [
+        "michael-elliott-african-storytelling-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://ideawild.org/application-guidelines/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://ideawild.org/application/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://iki-small-grants.de/funding/",
       "grants": [
         "iki-small-grants-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://imgf.worldvision.co.zm/calls/ez2-micro-call-1/apply/",
+      "grants": [
+        "enterprise-zambia-micro-grants-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -808,8 +856,8 @@
       "grants": [
         "german-embassy-malawi-small-projects"
       ],
-      "result": "could_not_check",
-      "http_status": 400
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://meet.techsoup.org/what-we-offer",
@@ -840,16 +888,16 @@
       "grants": [
         "resources/uganda-ngo-registration"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://nis.jamii.go.tz/NIS_user_guide.pdf",
       "grants": [
         "resources/tanzania-ngo-registration"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://northsouthtravel.co.uk/partners",
@@ -898,8 +946,8 @@
       "grants": [
         "resources/optivida-consultancy"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://orc.gov.gh/fees.php",
@@ -930,13 +978,53 @@
       "grants": [
         "resources/kenya-pbo-registration"
       ],
-      "result": "could_not_check",
-      "http_status": 502
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://phoenixinsurancegh.com/contractors-bonds/",
       "grants": [
         "resources/phoenix-ghana-bonds"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://plos.org/fees/",
+      "grants": [
+        "plos-free-publishing-africa"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
+    },
+    {
+      "url": "https://ppda.mw/storage/documents/opentenders/202728-ADVERTISEMENT.pdf",
+      "grants": [
+        "malawi-machinga-college-services-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%2027-28FY.pdf",
+      "grants": [
+        "malawi-zomba-hospital-catering-security-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ppda.mw/storage/documents/opentenders/Advertisement-%20Framework%20Agreements%20Duty%20Free%20Shops%20ADL.pdf",
+      "grants": [
+        "malawi-duty-free-shop-goods-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://ppda.mw/storage/documents/opentenders/BWB-1.pdf",
+      "grants": [
+        "malawi-blantyre-market-toilets-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -982,9 +1070,73 @@
       "http_status": 200
     },
     {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00481439",
+      "grants": [
+        "kenya-government-records-scanning-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485450",
+      "grants": [
+        "drc-food-processing-equipment-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
+      "grants": [
+        "ethiopia-amhara-work-clothes-tools-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485468",
+      "grants": [
+        "drc-textbook-guides-printing-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485504",
+      "grants": [
+        "ghana-senior-high-school-building-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485793",
+      "grants": [
+        "drc-kwilu-schools-health-centres-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486380",
       "grants": [
         "nigeria-irrigation-water-users-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486490",
+      "grants": [
+        "somalia-puntland-training-farm-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487054",
+      "grants": [
+        "madagascar-farm-project-tablets-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1014,6 +1166,14 @@
       "http_status": 200
     },
     {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487122",
+      "grants": [
+        "madagascar-health-centre-solar-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487124",
       "grants": [
         "madagascar-nutrition-laptops-2027"
@@ -1038,6 +1198,14 @@
       "http_status": 200
     },
     {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487381",
+      "grants": [
+        "eswatini-english-reading-materials-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487387",
       "grants": [
         "eswatini-education-touchscreens-2027"
@@ -1057,6 +1225,14 @@
       "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487922",
       "grants": [
         "eswatini-education-maths-materials-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487927",
+      "grants": [
+        "eswatini-siswati-reading-materials-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1115,7 +1291,7 @@
         "resources/reliefweb-jobs"
       ],
       "result": "ok",
-      "http_status": 200
+      "http_status": 202
     },
     {
       "url": "https://research4life.org/access",
@@ -1178,8 +1354,8 @@
       "grants": [
         "resources/safeguarding-policy-guide"
       ],
-      "result": "could_not_check",
-      "http_status": 403
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://sam.gov/entity-registration",
@@ -1193,6 +1369,14 @@
       "url": "https://samac.org.za/socio-economic-development-applications/",
       "grants": [
         "samac-community-development-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://sanbs.org.za/sanbs-enterprise-development-advert",
+      "grants": [
+        "sanbs-black-owned-suppliers-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1217,6 +1401,22 @@
       "url": "https://scuml.efcc.gov.ng/wp-content/uploads/2025/10/SCUML-Registration-Guideline1.pdf",
       "grants": [
         "resources/nigeria-scuml-certificate"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://selfhelpafrica.org/enterprisezambia/growth-and-scale-facility/",
+      "grants": [
+        "enterprise-zambia-growth-grants-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://selfhelpafrica.org/enterprisezambia/micro-grants-facility/",
+      "grants": [
+        "enterprise-zambia-micro-grants-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1290,8 +1490,8 @@
       "grants": [
         "resources/stred-consult-ghana"
       ],
-      "result": "could_not_check",
-      "http_status": 502
+      "result": "ok",
+      "http_status": 202
     },
     {
       "url": "https://support.atingi.org/help/en-gb/23-about-atingi/59-what-is-atingi",
@@ -1313,6 +1513,14 @@
       "url": "https://support.google.com/nonprofits/answer/3367631",
       "grants": [
         "google-ad-grants"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://switch-2-ce.impactamplifier.co.za/",
+      "grants": [
+        "switch-circular-plastic-ewaste-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1506,8 +1714,8 @@
       "grants": [
         "resources/germany-blocked-account"
       ],
-      "result": "could_not_check",
-      "http_status": 400
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.awesomefoundation.org/en/chapters/conservationandclimate",
@@ -1666,8 +1874,8 @@
       "grants": [
         "africa-aipreneur-prize-2027"
       ],
-      "result": "could_not_check",
-      "http_status": 502
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.centenarybank.co.ug/product-details/centengo_account_current__savings/37/sme_corporate_accounts",
@@ -1698,16 +1906,8 @@
       "grants": [
         "resources/botswana-registration"
       ],
-      "result": "could_not_check",
-      "http_status": 403
-    },
-    {
-      "url": "https://www.cmr.emb-japan.go.jp/itpr_fr/economic_cooperation-fr.html",
-      "grants": [
-        "japan-embassy-cameroon-ggp-2027"
-      ],
-      "result": "could_not_check",
-      "http_status": 403
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.co-opbank.co.ke/external-links/lpo-financing/",
@@ -1782,6 +1982,30 @@
       "http_status": 200
     },
     {
+      "url": "https://www.enabel.be/app/uploads/2026/12/2108BDI-10634_Cahier-des-charges.pdf",
+      "grants": [
+        "enabel-catering-bujumbura-burundi-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/BDI22002-10204_Cahier-des-charges.pdf",
+      "grants": [
+        "enabel-farmer-field-schools-burundi-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/BDI23004-10018-CSC-Travaux-de-rehabilitation-et-de-construction_VF.pdf",
+      "grants": [
+        "enabel-training-centres-building-burundi-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.enabel.be/app/uploads/2026/12/BEL23009-10021-Guidelines_for_Applicants_CfP.pdf",
       "grants": [
         "enabel-circular-business-support-2027"
@@ -1801,6 +2025,38 @@
       "url": "https://www.enabel.be/app/uploads/2026/12/BEL25003-10036-Guidelines-1.pdf",
       "grants": [
         "enabel-girls-stem-tanzania-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10540_CSC-Travaux-sous-forme-daccord-cadre-pour-la-conception-et-realisation-des-systeme-solaires.pdf",
+      "grants": [
+        "enabel-solar-power-dr-congo-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10853_Cahier-des-charges-services-connexion-Internet_VSAT-LEO-SUD-UBANGI-TSHOPO.pdf",
+      "grants": [
+        "enabel-satellite-internet-dr-congo-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/CSCGIN2300-10369_GBD_vf.pdf",
+      "grants": [
+        "enabel-guinea-event-communication-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.enabel.be/app/uploads/2026/12/UGA22009-10398_Tender-Specifications_Kangaroo-Mothers-Chairs-1.pdf",
+      "grants": [
+        "enabel-newborn-care-chairs-uganda-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -1904,6 +2160,46 @@
       "http_status": 200
     },
     {
+      "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4295802",
+      "grants": [
+        "ghana-juaboso-school-furniture-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4300381",
+      "grants": [
+        "ghana-cape-coast-university-computers-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4303093",
+      "grants": [
+        "ghana-juaboso-sewing-salon-machines-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4303560",
+      "grants": [
+        "ghana-atiwa-east-school-block-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4307862",
+      "grants": [
+        "ghana-atiwa-east-teachers-homes-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.google.com/intl/en-GB_us/nonprofits/offerings/google-ad-grants/",
       "grants": [
         "google-ad-grants"
@@ -2000,20 +2296,20 @@
       "http_status": 200
     },
     {
+      "url": "https://www.ilri.org/tenders/design-development-and-launch-transformed-ilri-corporate-website-ilriorg-post-launch",
+      "grants": [
+        "ilri-website-design-build-kenya-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.institutfr-nigeria.org/translation-rates/",
       "grants": [
         "resources/institut-francais-nigeria-translation"
       ],
       "result": "ok",
       "http_status": 200
-    },
-    {
-      "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
-      "grants": [
-        "resources/intrac-proposal-course"
-      ],
-      "result": "could_not_check",
-      "http_status": 403
     },
     {
       "url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
@@ -2176,6 +2472,30 @@
       "http_status": 200
     },
     {
+      "url": "https://www.nrc.no/tender/26-nrc-rdc-009-et-012",
+      "grants": [
+        "nrc-building-hygiene-school-supplies-north-kivu-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.nrc.no/tender/26-nrc-rdc-010-et-011",
+      "grants": [
+        "nrc-building-hygiene-school-supplies-ituri-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.nrc.no/tender/appel-doffre-a-contrat-cadre-pour-la-fournitures-des-kits-scolaires-au-sud--kivu--rdc",
+      "grants": [
+        "nrc-school-kits-south-kivu-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
       "url": "https://www.printpeoplegh.com/",
       "grants": [
         "resources/print-people-ghana"
@@ -2267,6 +2587,14 @@
       "url": "https://www.sadc.int/node/6732",
       "grants": [
         "sadc-media-awards-2027"
+      ],
+      "result": "ok",
+      "http_status": 200
+    },
+    {
+      "url": "https://www.sadc.int/procurement-opportunities/tender-provision-security-services-spgrc-three-year-contract-0",
+      "grants": [
+        "sadc-seed-centre-security-zambia-2027"
       ],
       "result": "ok",
       "http_status": 200
@@ -2364,8 +2692,8 @@
       "grants": [
         "resources/taranis-tender-training"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": 508
     },
     {
       "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/agro-processing-support-scheme/",
@@ -2580,8 +2908,8 @@
       "grants": [
         "resources/young-africa-elearning"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     }
   ]
 }
