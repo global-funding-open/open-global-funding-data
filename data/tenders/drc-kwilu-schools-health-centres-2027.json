@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "drc-kwilu-schools-health-centres-2027",
+  "category": "tender",
+  "title": "Building 55 schools, clinics and halls: DR Congo",
+  "summary": "A recovery project wants builders for schools, health centres and community halls in Kwilu province. The work is split into nine lots of five to nine buildings.",
+  "funder": {
+    "name": "STAR-RDC project, DR Congo",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485793",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485793",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-21",
+    "closes_at": "11:00",
+    "timezone": "Africa/Kinshasa"
+  },
+  "geography": {
+    "countries": [
+      "CD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For building firms. Bid for one lot or several. Each lot needs a guarantee of about US$17,000 to US$33,000 and must be finished in six months. The documents cost US$100. Hand in a paper bid in Kinshasa."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Water, sanitation & infrastructure",
+    "Education & skills training",
+    "Health & wellbeing"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485793",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

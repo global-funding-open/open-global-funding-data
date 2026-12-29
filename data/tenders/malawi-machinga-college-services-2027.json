@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.2",
+  "id": "malawi-machinga-college-services-2027",
+  "category": "tender",
+  "title": "Catering, cleaning, security and supplies: Machinga, Malawi",
+  "summary": "A teacher training college wants suppliers for 12 months. The lots are catering, cleaning, security, landscaping, stationery and hardware.",
+  "funder": {
+    "name": "Machinga Teacher Training College, Malawi",
+    "website": "https://ppda.mw/"
+  },
+  "official_url": "https://ppda.mw/storage/documents/opentenders/202728-ADVERTISEMENT.pdf",
+  "application_url": "https://ppda.mw/storage/documents/opentenders/202728-ADVERTISEMENT.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-18",
+    "closes_at": "14:00",
+    "timezone": "Africa/Blantyre"
+  },
+  "geography": {
+    "countries": [
+      "MW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Bid for one or two lots. Malawian-owned and small local firms get a 20% preference. The documents cost K10,000. You need a 1% guarantee or a signed bid promise. Put your bid in the tender box in Liwonde."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://ppda.mw/storage/documents/opentenders/202728-ADVERTISEMENT.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

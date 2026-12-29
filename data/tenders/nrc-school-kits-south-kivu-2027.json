@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "nrc-school-kits-south-kivu-2027",
+  "category": "tender",
+  "title": "School kits and teaching kits: South Kivu, DR Congo",
+  "summary": "NRC wants suppliers of school kits, teacher kits and classroom trunks for up to two years.",
+  "funder": {
+    "name": "Norwegian Refugee Council (NRC)",
+    "website": "https://www.nrc.no/"
+  },
+  "official_url": "https://www.nrc.no/tender/appel-doffre-a-contrat-cadre-pour-la-fournitures-des-kits-scolaires-au-sud--kivu--rdc",
+  "application_url": "https://www.nrc.no/tender/appel-doffre-a-contrat-cadre-pour-la-fournitures-des-kits-scolaires-au-sud--kivu--rdc",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "16:00",
+    "timezone": "Africa/Lubumbashi"
+  },
+  "geography": {
+    "countries": [
+      "CD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a trade register number, tax clearance, proof you are not bankrupt, and past contracts to show. No bid guarantee is asked. Prices are in US dollars. Email your bid to cd.tender@nrc.no or hand it in at the NRC office in Bukavu."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.nrc.no/globalassets/pdf/tenders/dr-congo/26-nrc-rdc-013/avis-dappel-doffre--itb-26-nrc-rdc-013.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

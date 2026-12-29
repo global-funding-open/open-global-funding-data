@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "enterprise-zambia-micro-grants-2027",
+  "category": "grant",
+  "title": "Grants for small farm and food businesses: Zambia",
+  "summary": "Pays up to 75% of a project that helps a small food or farming business grow and work with small farmers.",
+  "funder": {
+    "name": "ENTERPRISE Zambia 2.0 (Germany and the EU)",
+    "website": "https://selfhelpafrica.org/enterprisezambia/"
+  },
+  "official_url": "https://selfhelpafrica.org/enterprisezambia/micro-grants-facility/",
+  "application_url": "https://imgf.worldvision.co.zm/calls/ez2-micro-call-1/apply/",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 10000,
+    "amount_max": 50000,
+    "match_funding_percent": 25
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-26",
+    "closes_at": "17:00",
+    "timezone": "Africa/Lusaka",
+    "note": "short first form"
+  },
+  "geography": {
+    "countries": [
+      "ZM"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For companies registered in Zambia, open for six months or more, with yearly sales of ZMW 200,000 to 50 million. The work must be in listed districts of North-Western and Copperbelt. You pay at least 25%."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://selfhelpafrica.org/enterprisezambia/wp-content/uploads/sites/21/2026/12/Micro-Grants-Call-1-Guidelines.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

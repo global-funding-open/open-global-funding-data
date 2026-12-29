@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-satellite-internet-dr-congo-2027",
+  "category": "tender",
+  "title": "Satellite internet for two offices: DR Congo",
+  "summary": "Enabel wants a firm to install and run satellite internet at its offices in Sud-Ubangi and Tshopo. It must be a different service from Starlink.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10853_Cahier-des-charges-services-connexion-Internet_VSAT-LEO-SUD-UBANGI-TSHOPO.pdf",
+  "application_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10853_Cahier-des-charges-services-connexion-Internet_VSAT-LEO-SUD-UBANGI-TSHOPO.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-21",
+    "closes_at": "10:30",
+    "timezone": "Europe/Brussels"
+  },
+  "geography": {
+    "countries": [
+      "CD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For registered firms with average yearly sales of €100,000 and similar work worth €30,000 in three years. You need permission to sell internet in DR Congo before starting. Bid in French on Belgium's free site publicprocurement.be."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10853_Cahier-des-charges-services-connexion-Internet_VSAT-LEO-SUD-UBANGI-TSHOPO.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

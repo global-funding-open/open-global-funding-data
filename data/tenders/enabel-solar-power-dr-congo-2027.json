@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-solar-power-dr-congo-2027",
+  "category": "tender",
+  "title": "Designing and installing solar power: DR Congo",
+  "summary": "Enabel wants up to three firms to design, install and look after solar power systems in several regions, for up to four years.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10540_CSC-Travaux-sous-forme-daccord-cadre-pour-la-conception-et-realisation-des-systeme-solaires.pdf",
+  "application_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10540_CSC-Travaux-sous-forme-daccord-cadre-pour-la-conception-et-realisation-des-systeme-solaires.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-01",
+    "closes_at": "10:30",
+    "timezone": "Europe/Brussels"
+  },
+  "geography": {
+    "countries": [
+      "CD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For firms registered in DR Congo, with average yearly sales of €1 million and five hybrid solar projects over 10 kWp, two of them in DR Congo. Joint bids are allowed. Bid in French on Belgium's free site publicprocurement.be."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/COD2299611SH6-10540_CSC-Travaux-sous-forme-daccord-cadre-pour-la-conception-et-realisation-des-systeme-solaires.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

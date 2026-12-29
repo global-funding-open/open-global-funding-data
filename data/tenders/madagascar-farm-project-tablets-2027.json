@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "madagascar-farm-project-tablets-2027",
+  "category": "tender",
+  "title": "440 tablets for a farming project: Madagascar",
+  "summary": "A national food and farming project wants to buy 440 tablets, with related services, delivered within 60 days.",
+  "funder": {
+    "name": "Food Systems Resilience Project, Madagascar",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487054",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487054",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-12",
+    "closes_at": "10:00",
+    "timezone": "Indian/Antananarivo"
+  },
+  "geography": {
+    "countries": [
+      "MG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For suppliers and authorised distributors. Hand in a paper bid at the project office in Antananarivo, with a guarantee of MGA 11,000,000. Ask for the documents in writing and they are sent by email."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Agriculture & food security"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487054",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "malawi-blantyre-market-toilets-2027",
+  "category": "tender",
+  "title": "Running market toilets: Blantyre, Malawi",
+  "summary": "The city council wants groups or firms to run five new public toilet blocks in markets. You collect the user fees and pay the council a monthly rent.",
+  "funder": {
+    "name": "Blantyre City Council, Malawi",
+    "website": "https://ppda.mw/"
+  },
+  "official_url": "https://ppda.mw/storage/documents/opentenders/BWB-1.pdf",
+  "application_url": "https://ppda.mw/storage/documents/opentenders/BWB-1.pdf",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-11"
+  },
+  "geography": {
+    "countries": [
+      "MW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Youth groups, women's groups, community groups, cooperatives, vendor associations and small firms can apply. Send a profile, proof of registration, a business plan, the rent you offer and two referees. Use the tender box in Chichiri."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Community groups & CBOs",
+    "Registered NGOs & Non-profits",
+    "Social enterprises",
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://ppda.mw/storage/documents/opentenders/BWB-1.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

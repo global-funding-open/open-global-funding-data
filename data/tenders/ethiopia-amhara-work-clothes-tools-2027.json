@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "ethiopia-amhara-work-clothes-tools-2027",
+  "category": "tender",
+  "title": "Work clothes, shoes and hand tools: Amhara, Ethiopia",
+  "summary": "The regional infrastructure bureau wants suppliers of work clothes, shoes and gloves, and hand tools. Each is a separate lot, delivered to eight towns.",
+  "funder": {
+    "name": "Amhara Urban and Infrastructure Bureau, Ethiopia",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-11",
+    "closes_at": "11:00",
+    "timezone": "Africa/Addis_Ababa"
+  },
+  "geography": {
+    "countries": [
+      "ET"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a business licence, tax clearance, VAT registration and a TIN. Guarantees run from 88,000 to 500,000 birr. The documents cost 1,500 birr. Hand in a paper bid in Bahir Dar."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485460",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

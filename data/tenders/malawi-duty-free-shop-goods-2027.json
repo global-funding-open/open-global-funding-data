@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "malawi-duty-free-shop-goods-2027",
+  "category": "tender",
+  "title": "Crafts, coffee, clothing and food for airport shops: Malawi",
+  "summary": "The airport company wants suppliers for its duty free shops for 12 months. There are 13 lots, such as crafts, coffee and tea, cloth, jewellery, nuts and groceries.",
+  "funder": {
+    "name": "Airport Developments Limited, Malawi",
+    "website": "https://ppda.mw/"
+  },
+  "official_url": "https://ppda.mw/storage/documents/opentenders/Advertisement-%20Framework%20Agreements%20Duty%20Free%20Shops%20ADL.pdf",
+  "application_url": "https://ppda.mw/storage/documents/opentenders/Advertisement-%20Framework%20Agreements%20Duty%20Free%20Shops%20ADL.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-19",
+    "closes_at": "10:00",
+    "timezone": "Africa/Blantyre"
+  },
+  "geography": {
+    "countries": [
+      "MW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For suppliers in Malawi. The documents cost K10,000, which is not paid back, and you collect them from the airport company. Put a sealed bid in the tender box at its head office at Lilongwe airport."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://ppda.mw/storage/documents/opentenders/Advertisement-%20Framework%20Agreements%20Duty%20Free%20Shops%20ADL.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

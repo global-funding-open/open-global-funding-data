@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "somalia-puntland-training-farm-2027",
+  "category": "tender",
+  "title": "Building a training farm: Puntland, Somalia",
+  "summary": "The agriculture ministry of Puntland wants a builder for a demonstration and research farm, with a training hall, fence, water tank and irrigation pipes.",
+  "funder": {
+    "name": "Ministry of Agriculture and Irrigation, Puntland",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486490",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486490",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-13",
+    "closes_at": "11:30",
+    "timezone": "Africa/Mogadishu"
+  },
+  "geography": {
+    "countries": [
+      "SO"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For building firms. The documents are free if you ask in writing. You sign a bid promise instead of paying a guarantee. Hand in a paper bid in Garowe. The work must be finished in six months."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Water, sanitation & infrastructure"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00486490",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

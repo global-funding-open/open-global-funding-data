@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-newborn-care-chairs-uganda-2027",
+  "category": "tender",
+  "title": "Chairs for mothers of newborn babies: Uganda",
+  "summary": "Enabel wants a supplier of about 295 reclining chairs that let mothers hold small babies skin to skin. They go to health facilities over four years.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/UGA22009-10398_Tender-Specifications_Kangaroo-Mothers-Chairs-1.pdf",
+  "application_url": "https://www.enabel.be/app/uploads/2026/12/UGA22009-10398_Tender-Specifications_Kangaroo-Mothers-Chairs-1.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-25",
+    "closes_at": "10:00",
+    "timezone": "Africa/Kampala"
+  },
+  "geography": {
+    "countries": [
+      "UG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need average yearly sales of €200,000, two similar contracts of €100,000 each, a letter from the maker and a biomedical engineer. Hand in or post a sealed paper bid with a USB copy at Enabel in Nakasero, Kampala."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/UGA22009-10398_Tender-Specifications_Kangaroo-Mothers-Chairs-1.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

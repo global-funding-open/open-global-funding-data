@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "enterprise-zambia-growth-grants-2027",
+  "category": "grant",
+  "title": "Growth grants for food companies: Zambia",
+  "summary": "Pays up to half of a project that helps an established food or farming company grow and buy from more small farmers.",
+  "funder": {
+    "name": "ENTERPRISE Zambia 2.0 (Germany and the EU)",
+    "website": "https://selfhelpafrica.org/enterprisezambia/"
+  },
+  "official_url": "https://selfhelpafrica.org/enterprisezambia/growth-and-scale-facility/",
+  "application_url": "https://forms.gle/t5D1rEqNdXi25dEo9",
+  "access": "expression_of_interest",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 100000,
+    "amount_max": 1000000,
+    "match_funding_percent": 50
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-26",
+    "closes_at": "17:00",
+    "timezone": "Africa/Lusaka",
+    "note": "concept note first"
+  },
+  "geography": {
+    "countries": [
+      "ZM"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For companies registered in Zambia with two years of business and audited accounts. The work must be in Lusaka, Central, Copperbelt or North-Western. You pay at least 50%. Send the request form early: you need it approved first."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Agriculture & food security",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://selfhelpafrica.org/enterprisezambia/wp-content/uploads/sites/21/2026/12/EZ-2.0-GSF-Call-1-Guidelines-for-Applicants-1.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.2",
+  "id": "ghana-juaboso-school-furniture-2027",
+  "category": "tender",
+  "title": "School desks, tables and chairs: Juaboso, Ghana",
+  "summary": "The district assembly wants to buy 550 metal dual desks and 60 sets of tables and chairs for basic schools.",
+  "funder": {
+    "name": "Juaboso District Assembly, Ghana",
+    "website": "https://www.ghaneps.gov.gh/"
+  },
+  "official_url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4295802",
+  "application_url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4295802",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-12",
+    "closes_at": "12:00",
+    "timezone": "Africa/Accra"
+  },
+  "geography": {
+    "countries": [
+      "GH"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For suppliers in Ghana. Taking part costs GHS 500, paid online. You need a guarantee of 2%. The notice is on GHANEPS, Ghana's electronic procurement system. Make your account early."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ghaneps.gov.gh/epps/cft/prepareViewCfTWS.do?resourceId=4295802",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

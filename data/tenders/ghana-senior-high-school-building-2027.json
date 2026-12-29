@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "ghana-senior-high-school-building-2027",
+  "category": "tender",
+  "title": "Building work at 20 senior high schools: Ghana",
+  "summary": "The education ministry wants builders for classrooms, dormitories, labs and toilets. The work is split into 10 packages, and each firm can win only one.",
+  "funder": {
+    "name": "Ministry of Education, Ghana",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485504",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485504",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-14",
+    "closes_at": "10:00",
+    "timezone": "Africa/Accra"
+  },
+  "geography": {
+    "countries": [
+      "GH"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For building firms. The documents cost GHS 2,500, paid in cash and not paid back. Each package needs a guarantee, from 375,000 as a bank guarantee. Hand in a sealed paper bid in Accra."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Water, sanitation & infrastructure"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00485504",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

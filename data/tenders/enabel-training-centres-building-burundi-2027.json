@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-training-centres-building-burundi-2027",
+  "category": "tender",
+  "title": "Building work at 15 training centres: Burundi",
+  "summary": "Enabel wants builders to repair and extend 15 trade schools and training centres. There are three lots of five centres each.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/BDI23004-10018-CSC-Travaux-de-rehabilitation-et-de-construction_VF.pdf",
+  "application_url": "https://www.enabel.be/app/uploads/2026/12/BDI23004-10018-CSC-Travaux-de-rehabilitation-et-de-construction_VF.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-04",
+    "closes_at": "10:00",
+    "timezone": "Europe/Brussels"
+  },
+  "geography": {
+    "countries": [
+      "BI"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For registered firms with sales of €650,000 in one of the last three years and three similar jobs of €350,000. You must join a site visit: 11 to 18 January, by lot. Bid in French on Belgium's free e-Procurement site (publicprocurement.be)."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Water, sanitation & infrastructure",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/BDI23004-10018-CSC-Travaux-de-rehabilitation-et-de-construction_VF.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

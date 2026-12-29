@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "nrc-building-hygiene-school-supplies-north-kivu-2027",
+  "category": "tender",
+  "title": "Building, hygiene and school supplies: North Kivu, DR Congo",
+  "summary": "NRC wants suppliers for up to two years. The lots include building materials, wood, doors, plumbing, hygiene kits and school kits.",
+  "funder": {
+    "name": "Norwegian Refugee Council (NRC)",
+    "website": "https://www.nrc.no/"
+  },
+  "official_url": "https://www.nrc.no/tender/26-nrc-rdc-009-et-012",
+  "application_url": "https://www.nrc.no/tender/26-nrc-rdc-009-et-012",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "16:00",
+    "timezone": "Africa/Lubumbashi"
+  },
+  "geography": {
+    "countries": [
+      "CD"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a trade register number, tax clearance, proof you are not bankrupt, and past contracts to show. No bid guarantee is asked. Email your bid to cd.tender@nrc.no or hand it in at the NRC office in Goma or Beni."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Water, sanitation & infrastructure",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.nrc.no/globalassets/pdf/tenders/dr-congo/26-nrc-rdc-009/avis-dappel-doffre-itb-26-nrc-rdc-009-et-012.docx.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

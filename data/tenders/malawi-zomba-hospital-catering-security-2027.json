@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.2",
+  "id": "malawi-zomba-hospital-catering-security-2027",
+  "category": "tender",
+  "title": "Hospital catering and security: Zomba, Malawi",
+  "summary": "Zomba Mental Hospital wants one supplier for catering and one for security guards, each for 12 months.",
+  "funder": {
+    "name": "Zomba Mental Hospital, Malawi",
+    "website": "https://ppda.mw/"
+  },
+  "official_url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%2027-28FY.pdf",
+  "application_url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%2027-28FY.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-14",
+    "closes_at": "10:00",
+    "timezone": "Africa/Blantyre"
+  },
+  "geography": {
+    "countries": [
+      "MW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Bid for catering, security or both. The documents cost K30,000, which is not paid back, and can be sent by email. Deliver a sealed bid to the hospital in Zomba."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://ppda.mw/storage/documents/opentenders/ADVERT%20FOR%2027-28FY.pdf",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

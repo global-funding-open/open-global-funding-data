@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "ilri-website-design-build-kenya-2027",
+  "category": "tender",
+  "title": "New website for a livestock research centre: Kenya",
+  "summary": "ILRI wants a firm to design, build and launch its new website, then look after it.",
+  "funder": {
+    "name": "International Livestock Research Institute (ILRI)",
+    "website": "https://www.ilri.org/"
+  },
+  "official_url": "https://www.ilri.org/tenders/design-development-and-launch-transformed-ilri-corporate-website-ilriorg-post-launch",
+  "application_url": "https://www.ilri.org/tenders/design-development-and-launch-transformed-ilri-corporate-website-ilriorg-post-launch",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "17:00",
+    "timezone": "Africa/Nairobi"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For registered firms, also outside Kenya. You need tax papers, audited accounts for 2023 to 2025 and three similar projects. No bid guarantee. Send the technical and price offers in two separate emails, to the addresses on the page."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ilri.org/tenders/design-development-and-launch-transformed-ilri-corporate-website-ilriorg-post-launch",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": "2.2",
+  "id": "sanbs-black-owned-suppliers-2027",
+  "category": "grant",
+  "title": "Funding for black-owned suppliers: South Africa",
+  "summary": "The national blood service gives funding and business support to black-owned businesses that could become its suppliers.",
+  "funder": {
+    "name": "South African National Blood Service (SANBS)",
+    "website": "https://sanbs.org.za/"
+  },
+  "official_url": "https://sanbs.org.za/sanbs-enterprise-development-advert",
+  "application_url": "https://esd.sanbs.org.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Proposals are costed up to R250,000"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "16:00",
+    "timezone": "Africa/Johannesburg"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "For registered, working businesses that are at least 51% black-owned and do not supply SANBS yet. Send company papers, a tax PIN, a B-BBEE paper, a proposal of up to 7 pages, quotes and a one-minute video. Apply on the portal only."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Startups & Early-stage ventures"
+  ],
+  "funding_type": [
+    "Project & activity grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "New applicants only"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://sanbs.org.za/files/topics/e39e016f-6c1a-4d66-b929-8b6dd479cfe8.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}

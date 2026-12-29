@@ -1,0 +1,69 @@
+{
+  "schema_version": "2.2",
+  "id": "switch-circular-plastic-ewaste-2027",
+  "category": "grant",
+  "title": "Grants for plastic and e-waste businesses: six countries",
+  "summary": "Grants and six months of coaching for businesses that reuse, repair or recycle plastic packaging or electronics.",
+  "funder": {
+    "name": "Impact Amplifier, for the EU and Germany",
+    "website": "https://switch-2-ce.impactamplifier.co.za/"
+  },
+  "official_url": "https://switch-2-ce.impactamplifier.co.za/",
+  "application_url": "https://switch-2-ce.impactamplifier.co.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 30000,
+    "amount_max": 95000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-18"
+  },
+  "geography": {
+    "countries": [
+      "ZA",
+      "BW",
+      "NA",
+      "MZ",
+      "AO",
+      "ET"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "Your business must be registered in one of the six countries, have sold for two years and be mostly locally owned. You add some of your own money. An EU page gives 8 January as the last day, so apply before then to be safe."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses",
+    "Social enterprises"
+  ],
+  "funding_type": [
+    "Matching / co-funded grants"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required",
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://switch-2-ce.impactamplifier.co.za/",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

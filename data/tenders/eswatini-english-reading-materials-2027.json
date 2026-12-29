@@ -1,0 +1,59 @@
+{
+  "schema_version": "2.2",
+  "id": "eswatini-english-reading-materials-2027",
+  "category": "tender",
+  "title": "Printed English reading materials: Eswatini",
+  "summary": "The education ministry wants a supplier to print and deliver English reading materials for Grade 1 classes.",
+  "funder": {
+    "name": "Ministry of Education and Training, Eswatini",
+    "website": "https://projects.worldbank.org/"
+  },
+  "official_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487381",
+  "application_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487381",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-29",
+    "closes_at": "09:00",
+    "timezone": "Africa/Mbabane"
+  },
+  "geography": {
+    "countries": [
+      "SZ"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Hand in a sealed paper bid at the ministry in Mbabane. You need a bank guarantee of E200,000. The documents cost E1,500, which is not paid back."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "open_data_feed",
+    "source_url": "https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00487381",
+    "source_licence": "CC-BY-4.0",
+    "first_listed_on": "2026-12-28",
+    "last_verified_on": "2026-12-28"
+  }
+}

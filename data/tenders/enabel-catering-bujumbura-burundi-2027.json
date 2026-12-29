@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "enabel-catering-bujumbura-burundi-2027",
+  "category": "tender",
+  "title": "Catering for meetings: Bujumbura, Burundi",
+  "summary": "Enabel wants caterers for its office in Bujumbura for three years. The lots are buffets with service, meals delivered, and sandwiches.",
+  "funder": {
+    "name": "Enabel (Belgian development agency)",
+    "website": "https://www.enabel.be/"
+  },
+  "official_url": "https://www.enabel.be/app/uploads/2026/12/2108BDI-10634_Cahier-des-charges.pdf",
+  "application_url": "https://www.enabel.be/app/uploads/2026/12/2108BDI-10634_Cahier-des-charges.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-15",
+    "closes_at": "10:00",
+    "timezone": "Africa/Bujumbura"
+  },
+  "geography": {
+    "countries": [
+      "BI"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "yes",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be on the trade or professional register. Bid for one lot or all three. No bid guarantee. Hand in or post a sealed paper bid in French, with PDF copies on USB, at the Enabel office in Rohero. Email bids are refused."
+  },
+  "application": {
+    "method": "post",
+    "languages": [
+      "fr"
+    ]
+  },
+  "focus_area": [
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "SMEs & Small businesses"
+  ],
+  "funding_type": [
+    "Public tenders & contracts"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Registration required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.enabel.be/app/uploads/2026/12/2108BDI-10634_Cahier-des-charges.pdf",
+    "first_listed_on": "2026-12-29",
+    "last_verified_on": "2026-12-29"
+  }
+}
