@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-29",
+  "checked_on": "2026-12-30",
   "links": [
     {
       "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
@@ -46,8 +46,8 @@
       "grants": [
         "resources/access-bank-invoice-finance"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://afaccra.org/?p=7930",
@@ -616,8 +616,8 @@
       "grants": [
         "gycaf-youth-climate-microgrant-2026"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://harambee.co.za/work-seekers/",
@@ -720,16 +720,16 @@
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://ideawild.org/application/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://iki-small-grants.de/funding/",
@@ -888,16 +888,16 @@
       "grants": [
         "resources/uganda-ngo-registration"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://nis.jamii.go.tz/NIS_user_guide.pdf",
       "grants": [
         "resources/tanzania-ngo-registration"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://northsouthtravel.co.uk/partners",
@@ -1490,8 +1490,8 @@
       "grants": [
         "resources/stred-consult-ghana"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": 502
     },
     {
       "url": "https://support.atingi.org/help/en-gb/23-about-atingi/59-what-is-atingi",
@@ -2692,8 +2692,8 @@
       "grants": [
         "resources/taranis-tender-training"
       ],
-      "result": "could_not_check",
-      "http_status": 508
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://www.thedtic.gov.za/financial-and-non-financial-support/incentives/agro-processing-support-scheme/",
