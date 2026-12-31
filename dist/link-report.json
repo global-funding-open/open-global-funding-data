@@ -1,14 +1,6 @@
 {
-  "checked_on": "2026-12-30",
+  "checked_on": "2026-12-31",
   "links": [
-    {
-      "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
-      "grants": [
-        "resources/intrac-proposal-course"
-      ],
-      "result": "dead",
-      "http_status": 404
-    },
     {
       "url": "https://2africa.org/fiscal-sponsorships/",
       "grants": [
@@ -230,8 +222,8 @@
       "grants": [
         "resources/boa-uganda-bonds"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://bpr.rw/sme-banking/loans-sme",
@@ -946,8 +938,8 @@
       "grants": [
         "resources/optivida-consultancy"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://orc.gov.gh/fees.php",
@@ -1291,7 +1283,7 @@
         "resources/reliefweb-jobs"
       ],
       "result": "ok",
-      "http_status": 202
+      "http_status": 200
     },
     {
       "url": "https://research4life.org/access",
@@ -1354,8 +1346,8 @@
       "grants": [
         "resources/safeguarding-policy-guide"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://sam.gov/entity-registration",
@@ -1906,8 +1898,8 @@
       "grants": [
         "resources/botswana-registration"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://www.co-opbank.co.ke/external-links/lpo-financing/",
@@ -2310,6 +2302,14 @@
       ],
       "result": "ok",
       "http_status": 200
+    },
+    {
+      "url": "https://www.intrac.org/courses/developing-strong-collaborative-funding-proposals/",
+      "grants": [
+        "resources/intrac-proposal-course"
+      ],
+      "result": "could_not_check",
+      "http_status": 403
     },
     {
       "url": "https://www.ke.emb-japan.go.jp/itpr_en/ggp1.html",
