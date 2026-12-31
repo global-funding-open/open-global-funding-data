@@ -8,7 +8,7 @@ import yaml
 
 from common import FOLDERS, ROOT
 
-FIELDS = {"title": str, "summary": str, "order": int, "for_types": list, "own_page": bool, "stage": str}
+FIELDS = {"title": str, "summary": str, "order": int, "for_types": list, "own_page": bool, "stage": str, "listings": str}
 LINK = re.compile(r"\[([^\]]+)\]\(([^)\s]+)\)")
 
 

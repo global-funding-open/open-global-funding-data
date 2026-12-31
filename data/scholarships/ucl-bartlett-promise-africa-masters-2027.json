@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.2",
+  "id": "ucl-bartlett-promise-africa-masters-2027",
+  "category": "scholarship",
+  "title": "Bartlett Promise master's scholarship at UCL, London",
+  "summary": "Pays all fees, living costs, one return flight and visa costs for a master's in building, planning or architecture at University College London.",
+  "funder": {
+    "name": "The Bartlett, University College London (UCL)",
+    "website": "https://www.ucl.ac.uk/bartlett"
+  },
+  "official_url": "https://www.ucl.ac.uk/bartlett/study/scholarships-and-funding/bartlett-promise-scholarship/bartlett-promise-sub-saharan-africa-masters-scholarship",
+  "application_url": "https://www.ucl.ac.uk/bartlett/study/scholarships-and-funding/bartlett-promise-scholarship/bartlett-promise-sub-saharan-africa-masters-scholarship",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "note": "for living costs, plus all fees",
+    "amount_min": 18348,
+    "amount_max": 18348
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-03-31",
+    "closes_at": "23:45",
+    "timezone": "Europe/London",
+    "opens_on": "2027-02-15"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "BJ",
+      "BW",
+      "BF",
+      "BI",
+      "CV",
+      "CF",
+      "TD",
+      "KM",
+      "CD",
+      "DJ",
+      "CG",
+      "CI",
+      "GQ",
+      "ER",
+      "SZ",
+      "ET",
+      "GA",
+      "GM",
+      "GH",
+      "GN",
+      "GW",
+      "KE",
+      "LS",
+      "LR",
+      "MG",
+      "MW",
+      "ML",
+      "MR",
+      "MU",
+      "MZ",
+      "NA",
+      "NE",
+      "NG",
+      "RW",
+      "ST",
+      "SN",
+      "SL",
+      "SO",
+      "ZA",
+      "SS",
+      "TZ",
+      "TG",
+      "UG",
+      "ZM",
+      "ZW"
+    ],
+    "note": "Sub-Saharan Africa, but not Cameroon or Sudan for now, because of UK visa rules"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Get your UCL offer first: it must be in by 31 March, and applying for a course costs about £90. You must be a citizen living in the region, with a household income under £42,875, and must not have studied outside Sub-Saharan Africa. Form opens 15 February."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Water, sanitation & infrastructure",
+    "Community & civic development"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.ucl.ac.uk/bartlett/study/scholarships-and-funding/bartlett-promise-scholarship/bartlett-promise-sub-saharan-africa-masters-scholarship",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

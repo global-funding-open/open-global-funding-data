@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.2",
+  "id": "kbf-africa-prize-2027",
+  "category": "prize",
+  "title": "KBF Africa Prize for African-led organisations",
+  "summary": "A large prize for an organisation started and run by Africans that has made lives better in Africa. It rewards all of its work, not one project.",
+  "funder": {
+    "name": "King Baudouin Foundation",
+    "website": "https://kbs-frb.be/en"
+  },
+  "official_url": "https://kbs-frb.be/en/kbf-africa-prize-2027-2028",
+  "application_url": "https://www.mykbf.be/s/Call/119W5000002fEnRIAU",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 250000,
+    "amount_max": 250000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-25"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "excluded_countries": [
+      "TZ",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be based in Africa and active since 2023 or earlier. Send your 2025 annual reports and two letters from people outside the organisation. This time, work on mental health or women's income is not eligible, nor are groups in Tanzania or Zimbabwe."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Registered NGOs & Non-profits",
+    "Social enterprises"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Past experience required"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://kbs-frb.be/en/kbf-africa-prize-2027-2028",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

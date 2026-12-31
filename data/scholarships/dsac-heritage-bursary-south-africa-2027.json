@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.2",
+  "id": "dsac-heritage-bursary-south-africa-2027",
+  "category": "scholarship",
+  "title": "Heritage studies bursary: South Africa",
+  "summary": "Pays fees, books, housing, meals and transport for students of history, archaeology, museums, archives, libraries and similar subjects.",
+  "funder": {
+    "name": "Department of Sport, Arts and Culture, South Africa",
+    "website": "https://www.dsac.gov.za/"
+  },
+  "official_url": "https://dsacevents.dsac.gov.za/dsacHer_Burs_Herit/front_page.php",
+  "application_url": "https://dsacevents.dsac.gov.za/dsacHer_Burs_Herit/front_page.php",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "ZAR",
+    "note": "a year",
+    "amount_max": 110000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31",
+    "opens_on": "2026-11-17"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For South Africans under 40 studying full time, with marks of 65% or more and a household income of R350,000 a year or less. You need certified copies less than three months old. If you had it in 2026, apply again."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Arts, culture & media",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Bachelor's degree",
+    "Master's degree",
+    "PhD / Doctorate"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://dsacevents.dsac.gov.za/dsacHer_Burs_Herit/public/docs/bursHer_advert_2027.pdf",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "schema_version": "2.2",
+  "id": "armscor-bursary-south-africa-2027",
+  "category": "scholarship",
+  "title": "Armscor bursary for engineering and computing: South Africa",
+  "summary": "Pays fees, housing, meals, books and a living allowance for full-time study at a public university in South Africa.",
+  "funder": {
+    "name": "Armscor",
+    "website": "https://armscor.co.za/"
+  },
+  "official_url": "https://armscor.co.za/wp-content/uploads/2026/12/2027-ARMSCOR-EXTERNAL-BURSARY-SCHEME-AD.pdf",
+  "application_url": "https://armscor.co.za/wp-content/uploads/2026/12/2027-ARMSCOR-EXTERNAL-BURSARY-SCHEME-AD.pdf",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Fees, housing, meals, books, allowance"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-26"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For South Africans from previously disadvantaged groups whose parents earn R1 million a year or less. You need good marks in maths, science and English, and an interest in defence work. Email or post the form with certified copies."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Technology & digital innovation",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Bachelor's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://armscor.co.za/wp-content/uploads/2026/12/2027-ARMSCOR-EXTERNAL-BURSARY-SCHEME-AD.pdf",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

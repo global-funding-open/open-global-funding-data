@@ -252,3 +252,7 @@ button:hover,.btn:hover{border-color:var(--main)}
 .calc .plan dt{flex:0 0 132px;font-weight:600}
 .links a{white-space:nowrap}
 @media(max-width:719px){.pick{grid-template-columns:1fr 1fr}.pick .full{grid-column:1/-1}.pick select{width:100%;min-width:0}}
+.lists{margin-top:24px}
+.lists summary{padding:12px 0;font-weight:600;cursor:pointer}
+.lists ul{padding-left:20px}
+.lists li{margin:8px 0}

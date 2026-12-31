@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "totalenergies-nnpc-masters-france-2027",
+  "category": "scholarship",
+  "title": "TotalEnergies and NNPC master's scholarship in France",
+  "summary": "A fully paid master's degree in France for young Nigerians, in management, engineering or geosciences.",
+  "funder": {
+    "name": "TotalEnergies Nigeria and NNPC Limited",
+    "website": "https://csr-ngscholarship.totalenergies.com/"
+  },
+  "official_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+  "application_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Full scholarship"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31",
+    "opens_on": "2026-11-03"
+  },
+  "geography": {
+    "countries": [
+      "NG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You need a first degree with a 2:1 or better, finished in the last five years, and must have done your NYSC year. Applying is free, and no agents are used. Applying to a public university in France helps. Only shortlisted people hear back."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Climate, energy & environment"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://csr-ngscholarship.totalenergies.com/scholarships/tis",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

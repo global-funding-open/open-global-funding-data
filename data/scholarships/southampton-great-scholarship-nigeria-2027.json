@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.2",
+  "id": "southampton-great-scholarship-nigeria-2027",
+  "category": "scholarship",
+  "title": "GREAT Scholarship for Nigerians at Southampton, UK",
+  "summary": "Takes £10,000 off the fees for a one-year master's in arts, humanities, medicine or education.",
+  "funder": {
+    "name": "University of Southampton and the British Council",
+    "website": "https://www.southampton.ac.uk/"
+  },
+  "official_url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-great-nigeria",
+  "application_url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-great-nigeria",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "note": "taken off fees",
+    "amount_min": 10000,
+    "amount_max": 10000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-30",
+    "closes_at": "17:00",
+    "timezone": "Europe/London"
+  },
+  "geography": {
+    "countries": [
+      "NG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For Nigerian passport holders who live in Nigeria. Apply for your course first, then fill in the scholarship form. You pay the rest of the fees and all living costs yourself."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Health & wellbeing",
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.southampton.ac.uk/study/fees-funding/scholarships/partnerships-great-nigeria",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

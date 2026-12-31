@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.2",
+  "id": "ruth-first-scholarship-durham-2027",
+  "category": "scholarship",
+  "title": "Ruth First Scholarship at Durham University",
+  "summary": "Pays for one student from southern Africa to do a one-year master's in the UK. It covers fees, flights, visa, and a room and meals in college.",
+  "funder": {
+    "name": "Ruth First Educational Trust, Durham University",
+    "website": "https://www.durham.ac.uk/"
+  },
+  "official_url": "https://dur.ac.uk/study/scholarships/postgraduate/ruth-first-scholarship/",
+  "application_url": "https://dur.ac.uk/study/scholarships/postgraduate/ruth-first-scholarship/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Fees, flights, visa, room and meals"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-03-01"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "BW",
+      "SZ",
+      "LS",
+      "MW",
+      "MZ",
+      "NA",
+      "ZA",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For students from historically disadvantaged backgrounds with an honours degree, no master's yet, and no study outside southern Africa. Show voluntary community work. Apply for your Durham course by the same date. MBAs are not covered."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Marginalised & minority groups"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://dur.ac.uk/study/scholarships/postgraduate/ruth-first-scholarship/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "schema_version": "2.2",
+  "id": "eni-oxford-african-scholarship-2027",
+  "category": "scholarship",
+  "title": "Eni-Oxford African Scholarships",
+  "summary": "Pays all fees, living costs and flights for a one-year master's at the University of Oxford. Two people are chosen each year.",
+  "funder": {
+    "name": "St Antony's College, University of Oxford",
+    "website": "https://www.sant.ox.ac.uk/"
+  },
+  "official_url": "https://www.sant.ox.ac.uk/study-here/fees-and-scholarships/",
+  "application_url": "https://www.sant.ox.ac.uk/study-here/fees-and-scholarships/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "note": "for living costs (about), plus fees and flights",
+    "amount_min": 20000,
+    "amount_max": 20000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-01",
+    "closes_at": "17:00",
+    "timezone": "Europe/London"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "GH",
+      "CI",
+      "KE",
+      "MZ",
+      "NG"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must normally live in one of the six countries. Apply to Oxford for your course first: many close on 26 January, long before this form does. MBA, law and public policy courses are not covered. You would study at St Antony's College."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.sant.ox.ac.uk/study-here/fees-and-scholarships/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

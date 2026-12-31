@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "blue-ocean-student-competition-2027",
+  "category": "prize",
+  "title": "Blue Ocean business pitch competition for students",
+  "summary": "Pitch a business idea in a short video. There are three main prizes, six regional prizes and a public vote.",
+  "funder": {
+    "name": "Blue Ocean Competition",
+    "website": "https://blueoceancompetition.org/"
+  },
+  "official_url": "https://blueoceancompetition.org/compete/",
+  "application_url": "https://blueoceancompetition.org/register/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 500,
+    "amount_max": 1000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-21",
+    "note": "midnight where you live"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For secondary school students, alone or in a team of up to five. It is free. Do the free online course first, then put a video of under five minutes in English on YouTube. You can only enter once."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://blueoceancompetition.org/compete/",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

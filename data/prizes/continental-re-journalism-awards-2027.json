@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "continental-re-journalism-awards-2027",
+  "category": "prize",
+  "title": "Pan-African insurance journalism awards",
+  "summary": "Awards for stories about insurance in Africa, in print, online, on radio or TV, or on social media. Winners get a trip to the ceremony.",
+  "funder": {
+    "name": "Continental Reinsurance",
+    "website": "https://www.continental-re.com/"
+  },
+  "official_url": "https://www.continental-re.com/2027-submissions-are-now-open/?lang=eng",
+  "application_url": "https://www.continental-re.com/2027-submissions-are-now-open/?lang=eng",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Travel and hotel for winners are paid"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For journalists based in Africa. The story must have come out in the 12 months before the closing date, in English, French or Arabic. Send one entry per category, with a short profile and a photo. The page does not give prize amounts."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en",
+      "fr",
+      "ar"
+    ]
+  },
+  "focus_area": [
+    "Arts, culture & media",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.continental-re.com/2027-submissions-are-now-open/?lang=eng",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

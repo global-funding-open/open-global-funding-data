@@ -1,0 +1,63 @@
+{
+  "schema_version": "2.2",
+  "id": "childrens-peace-prize-2027",
+  "category": "prize",
+  "title": "International Children's Peace Prize",
+  "summary": "For a young person who has fought for children's rights and changed something real. It pays for their project and helps with their education.",
+  "funder": {
+    "name": "KidsRights",
+    "website": "https://www.kidsrights.org/"
+  },
+  "official_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
+  "access": "nomination_only",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "amount_min": 50000,
+    "amount_max": 50000,
+    "note": "for the winner's project"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-03-31",
+    "closes_at": "17:00",
+    "timezone": "Europe/Amsterdam"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For children aged 12 to 18, alone or in a group of up to five. Organisations cannot win it. Anyone who knows the child can put them forward on the online form, and the child must agree first."
+  },
+  "application": {
+    "method": "nomination",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Human rights & justice",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.kidsrights.org/what-we-do/young-changemakers/the-international-childrens-peace-prize-2027/",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

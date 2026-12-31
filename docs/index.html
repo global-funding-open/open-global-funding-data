@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<title>__TITLE__ (__SHORT_NAME__)</title>
+<title>__SEARCH_TITLE__ | __SHORT_NAME__</title>
 __HEAD__
 </head>
 <body>
@@ -17,6 +17,11 @@ __TABS__
 </ul>
 </nav>
 __PANEL__
+<!--lists--><details class="wrap lists"><summary>Browse by country or topic</summary>
+<ul>
+__LISTS__
+</ul>
+</details><!--/lists-->
 <!--alerts-->
 <section class="wrap" aria-labelledby="alerts-heading"><div class="alerts">
 <div>
@@ -317,12 +322,13 @@ function fresh(){limit=PAGE;remember();render()}
 function reset(){FIELDS.forEach(f=>$(f).value="");fresh()}
 // The sections. Each has its own address, so the back button and shared links work.
 let prefer=()=>{};
+const HOME=document.title;
 function section(id){
   kind=KINDS.find(k=>k.page===id)||KINDS[0];
   grants=all.filter(g=>g.category===kind.category);
   document.querySelectorAll(".types a").forEach(a=>a.hash==="#"+kind.page?a.setAttribute("aria-current","true"):a.removeAttribute("aria-current"));
   $("scope").textContent=kind.note;
-  document.title=(kind===KINDS[0]?"":kind.name+" | ")+S.title+(kind===KINDS[0]?` (${S.short_name})`:"");
+  document.title=kind===KINDS[0]?HOME:kind.name+" | "+S.title;
   $("q").placeholder=kind.placeholder;$("q").setAttribute("aria-label","Search "+kind.many);
   $("submitlink").textContent="Submit a "+kind.one;$("submitlink").href="contribute.html?type="+kind.category+"#submit";
   $("morehead").textContent=`Other ${kind.many} to check`;

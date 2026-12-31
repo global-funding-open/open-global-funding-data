@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "wergle-flomp-humour-poetry-2027",
+  "category": "prize",
+  "title": "Free funny poem contest",
+  "summary": "Cash prizes for funny poems, with three main prizes and ten smaller ones. Winning poems are published online.",
+  "funder": {
+    "name": "Winning Writers",
+    "website": "https://winningwriters.com/"
+  },
+  "official_url": "https://winningwriters.com/our-contests/wergle-flomp-humor-poetry-contest-free",
+  "application_url": "https://winningwriters.com/our-contests/wergle-flomp-humor-poetry-contest-free",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 200,
+    "amount_max": 2000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-01"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "Free to enter, at any age. Send one funny poem of up to 250 lines in English. It can be one you have already published. The words must be your own, not written by AI. Leave your name off the poem."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Arts, culture & media"
+  ],
+  "applicant_type": [
+    "Unregistered groups / Individuals"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [
+    "Individuals can apply"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://winningwriters.com/our-contests/wergle-flomp-humor-poetry-contest-free",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

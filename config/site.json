@@ -4,7 +4,7 @@
   "publisher": "SowCo",
   "tagline": "Making non‑dilutive funding discoverable for builders and changemakers everywhere.",
   "intro": "Funding you don't repay or give up ownership for. Free to use, and checked against each funder's page.",
-  "description": "Free, checked information on grants, scholarships, prizes, tenders and other funding you do not repay.",
+  "description": "Open grants, tenders, scholarships, prizes, subsidies and vouchers for people and organisations in Africa. Free to search, and checked against each funder's page.",
   "site_url": "",
   "operator": "Abena Asiedua Buabeng",
   "contact_email": "hello@sowco.co.uk",
@@ -80,9 +80,35 @@
   ],
   "lists": [
     {
+      "page": "funding-closing-this-month-in-africa",
+      "title": "Funding closing this month in Africa",
+      "intro": "Grants, tenders, scholarships and prizes that close in the next 30 days, with the soonest first.",
+      "match": {
+        "region": "africa",
+        "closes_within": 30
+      },
+      "link": ""
+    },
+    {
+      "page": "grants-for-ngos-in-africa",
+      "title": "Grants for NGOs and community groups in Africa",
+      "intro": "Open grants that NGOs, charities and community groups in African countries can apply for.",
+      "match": {
+        "category": [
+          "grant"
+        ],
+        "region": "africa",
+        "applicant_type": [
+          "Registered NGOs & Non-profits",
+          "Community groups & CBOs"
+        ]
+      },
+      "link": "#grants"
+    },
+    {
       "page": "grants-for-ngos-in-kenya",
       "title": "Grants for NGOs and community groups in Kenya",
-      "intro": "Open grants that organisations in Kenya can apply for, including some open across Africa or worldwide.",
+      "intro": "Open grants that organisations in Kenya can apply for, including some open across Africa.",
       "match": {
         "category": [
           "grant"
@@ -98,7 +124,7 @@
     {
       "page": "funding-in-south-africa",
       "title": "Grants and other funding in South Africa",
-      "intro": "Open grants, subsidies, prizes and vouchers that organisations and businesses in South Africa can apply for, including some open across Africa or worldwide.",
+      "intro": "Open grants, subsidies, prizes and vouchers that organisations and businesses in South Africa can apply for, including some open across Africa.",
       "match": {
         "category": [
           "grant",
@@ -109,6 +135,40 @@
         "country": "ZA"
       },
       "link": "?country=ZA"
+    },
+    {
+      "page": "grants-and-tenders-in-ghana",
+      "title": "Grants, tenders and scholarships in Ghana",
+      "intro": "Open grants, tenders, scholarships and other funding for people and organisations in Ghana. Use the button below to add funding open to all of Africa.",
+      "match": {
+        "category": [
+          "grant",
+          "tender",
+          "subsidy",
+          "voucher",
+          "prize",
+          "scholarship"
+        ],
+        "names": "GH"
+      },
+      "link": "?country=GH"
+    },
+    {
+      "page": "grants-and-tenders-in-malawi",
+      "title": "Grants, tenders and scholarships in Malawi",
+      "intro": "Open grants, tenders, scholarships and other funding for people and organisations in Malawi. Use the button below to add funding open to all of Africa.",
+      "match": {
+        "category": [
+          "grant",
+          "tender",
+          "subsidy",
+          "voucher",
+          "prize",
+          "scholarship"
+        ],
+        "names": "MW"
+      },
+      "link": "?country=MW"
     },
     {
       "page": "grants-for-women-led-groups-in-africa",
@@ -184,6 +244,19 @@
         "region": "africa"
       },
       "link": "#tenders"
+    },
+    {
+      "page": "prizes-and-awards-in-africa",
+      "title": "Prizes and awards for people in Africa",
+      "intro": "Open prizes, awards and competitions with money to win for people, startups and organisations in African countries.",
+      "match": {
+        "category": [
+          "prize"
+        ],
+        "region": "africa"
+      },
+      "link": "#prizes"
     }
-  ]
+  ],
+  "search_title": "Grants, tenders and scholarships in Africa"
 }

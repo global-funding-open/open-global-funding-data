@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.2",
+  "id": "st-gallen-global-ideas-competition-2027",
+  "category": "prize",
+  "title": "Global Ideas Competition for master's and PhD students",
+  "summary": "Write up a new way to solve a problem that people cannot agree on. Three winners share the money, and the best 100 get a paid trip to a conference in Switzerland.",
+  "funder": {
+    "name": "St. Gallen Symposium",
+    "website": "https://symposium.org/"
+  },
+  "official_url": "https://symposium.org/initiatives/global-ideas-competition/",
+  "application_url": "https://symposium.org/initiatives/global-ideas-competition/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "CHF 20,000 shared by three winners"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-01",
+    "note": "until noon on 2 February, UTC"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For people born in 1997 or later who are studying for a master's or higher on 1 February 2027. Enter alone, not as a team. Send a paper of up to 1,000 words and a video of up to three minutes. It is free. Say if you used AI."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Community & civic development",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://symposium.org/initiatives/global-ideas-competition/",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

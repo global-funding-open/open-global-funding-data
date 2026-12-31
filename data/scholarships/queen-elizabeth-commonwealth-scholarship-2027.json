@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.2",
+  "id": "queen-elizabeth-commonwealth-scholarship-2027",
+  "category": "scholarship",
+  "title": "Queen Elizabeth Commonwealth Scholarships",
+  "summary": "Pays for a two-year master's in another Commonwealth country, such as Ghana, Kenya, Uganda, Lesotho or Eswatini. It covers fees, living costs and flights.",
+  "funder": {
+    "name": "Association of Commonwealth Universities (ACU)",
+    "website": "https://www.acu.ac.uk/"
+  },
+  "official_url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+  "application_url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Fees, living costs and flights"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-13",
+    "closes_at": "15:00",
+    "timezone": "UTC",
+    "opens_on": "2026-11-26"
+  },
+  "geography": {
+    "countries": [
+      "BW",
+      "CM",
+      "GM",
+      "GA",
+      "GH",
+      "KE",
+      "SZ",
+      "LS",
+      "MW",
+      "MU",
+      "MZ",
+      "NA",
+      "NG",
+      "RW",
+      "SC",
+      "SL",
+      "ZA",
+      "TZ",
+      "TG",
+      "UG",
+      "ZM"
+    ],
+    "note": "Commonwealth countries, in Africa and elsewhere"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For citizens and refugees of a Commonwealth country who hold a 2:1 degree or equal. No age limit. You cannot study in your own country. You must also apply to the university for a place, so check its own closing date."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.acu.ac.uk/funding-opportunities/for-students/scholarships/queen-elizabeth-commonwealth-scholarships/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

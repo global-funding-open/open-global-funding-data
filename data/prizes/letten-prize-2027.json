@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "letten-prize-2027",
+  "category": "prize",
+  "title": "Letten Prize for young researchers",
+  "summary": "For a researcher whose work helps with big problems in health, development or the environment. A quarter is yours, and the rest pays for research.",
+  "funder": {
+    "name": "The Letten Foundation",
+    "website": "https://lettenprize.com/"
+  },
+  "official_url": "https://lettenprize.com/criteria/",
+  "application_url": "https://lettenprize.com/apply/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "NOK",
+    "amount_min": 2500000,
+    "amount_max": 2500000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-02-05"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For researchers under 45, from any country and any subject. Fill in the PDF form on the Apply page and email it to the address given there."
+  },
+  "application": {
+    "method": "email",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Health & wellbeing",
+    "Climate, energy & environment",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://lettenprize.com/criteria/",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

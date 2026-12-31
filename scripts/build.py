@@ -14,6 +14,7 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
+from urllib.parse import quote
 
 from calculators import as_resource, load_calculators, show as show_calculator
 from common import FOLDERS, ROOT, allowed_values, closing_moment, config, expand_countries, load_live, load_records, read_json, size_info, status
@@ -151,16 +152,21 @@ def deadline_text(grant):
     return f"Rolling until {day(deadline['closes_on'])}" if "closes_on" in deadline else "Rolling"
 
 
-def matches(grant, rules, regions):
+def matches(grant, rules, regions, today=None):
     """Whether a listing belongs on one of the pages in config/site.json, under "lists"."""
     countries, everywhere = set(grant["computed"]["countries"]), grant["computed"]["is_global"]
     for field, wanted in rules.items():
         if field == "country":
             fits = wanted in countries or (everywhere and wanted not in grant["geography"].get("excluded_countries", []))
+        elif field == "closes_within":  # A number of days from today.
+            closes = grant["deadline"]["closes_on"] if grant["deadline"]["type"] == "fixed" else None
+            fits = bool(closes) and 0 <= (date.fromisoformat(closes) - today).days <= wanted
+        elif field == "names":  # Listings that name this country, without the ones open to a whole region.
+            fits = wanted in grant["geography"].get("countries", [])
         elif field == "region":
             fits = everywhere or bool(countries & set(regions["regions"][wanted]))
         elif field == "any":
-            fits = any(matches(grant, {key: value}, regions) for key, value in wanted.items())
+            fits = any(matches(grant, {key: value}, regions, today) for key, value in wanted.items())
         else:
             have = grant[field] if isinstance(grant[field], list) else [grant[field]]
             fits = bool(set(have) & set(wanted))
@@ -187,6 +193,12 @@ def lock(page):
     rules = (f"default-src 'self'; script-src 'self'{hashes}; connect-src 'self' https://api.web3forms.com; "
              "img-src 'self' data:; object-src 'none'; base-uri 'self'; frame-src https:; form-action 'self' https:")
     return page.replace("<!--csp-->", f'<meta http-equiv="Content-Security-Policy" content="{rules}">')
+
+
+def structured(data):
+    """Facts about a page in the form search engines read (schema.org). It is data, not a script that runs."""
+    text = json.dumps({"@context": "https://schema.org", **data}, ensure_ascii=False).replace("<", "\\u003c")
+    return f'<script type="application/ld+json">{text}</script>'
 
 
 def reading_time(text):
@@ -314,7 +326,7 @@ def topic_help(match, sections, countries):
     """The links to guides and help on a page such as grants-for-ngos-in-kenya.html."""
     kinds = [s for s in sections if s["category"] in match.get("category", [])]
     links = [f'<a href="applying-for-{s["page"]}.html">How to {"bid" if s["category"] == "tender" else "apply"} for {s["name"].lower()}</a>' for s in kinds]
-    country = match.get("country")
+    country = match.get("country") or match.get("names")
     asked = "&amp;".join(([f"for={kinds[0]['category']}"] if len(kinds) == 1 else []) + ([f"country={country}"] if country else []))
     links.append(f'<a href="find-help.html{"?" + asked if asked else ""}">Free and paid providers{" for " + html.escape(countries[country]) if country else ""}</a>')
     return "\n".join(f"<li>{link}</li>" for link in links)
@@ -325,7 +337,7 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     parts = {p.stem[1:]: p.read_text(encoding="utf-8") for p in out.glob("_*.html")}
     for path in out.glob("_*.html"):
         path.unlink()
-    values = {key.upper(): site[key] for key in ("title", "short_name", "publisher", "tagline", "intro", "description", "brevo_form_url", "form_key")}
+    values = {key.upper(): site[key] for key in ("title", "short_name", "publisher", "search_title", "tagline", "intro", "description", "brevo_form_url", "form_key")}
     values["SITE_URL"] = site["site_url"].rstrip("/") + "/" if site["site_url"] else ""
 
     # The sign-up form and the email address only appear once they are set in config/site.json.
@@ -351,8 +363,12 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     # A page is made only while it has enough listings to be worth a visit.
     pages = {}
     for item in site["lists"]:
-        found = [g for g in grants if g["computed"]["status"] != "paused" and matches(g, item["match"], regions)]
+        found = [g for g in grants if g["computed"]["status"] != "paused" and matches(g, item["match"], regions, today)]
         if len(found) >= 3:
+            # On a country's page, listings only for that country come first.
+            country = item["match"].get("country") or item["match"].get("names")
+            if country:
+                found.sort(key=lambda g: g["geography"].get("countries") != [country])
             pages[item["page"] + ".html"] = {**item, "found": found}
     blocks = {
         "PANEL": parts["panel"].strip(),
@@ -372,6 +388,9 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
         **resources,
     }
     repo_link = f"https://github.com/{settings['repo']}" if settings["repo"] else ""
+
+    def more_lists(but=""):
+        return "\n".join(f'<li><a href="{name}">{html.escape(item["title"])}</a></li>' for name, item in pages.items() if name != but)
 
     def render(template, page, extra=None):
         for name in ("head", "header", "footer"):
@@ -396,13 +415,22 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     noun_of = {i["category"]: i["one"].capitalize() for i in site["sections"]}
     for name, item in pages.items():
         page = parts["list"].replace("__ITEMS__", list_items(item["found"], noun_of)).replace("__HELP__", topic_help(item["match"], sections, regions["countries"]))
-        extra = {"HEADING": item["title"], "DESCRIPTION": item["intro"], "LINK": item["link"]}
+        extra = {"HEADING": item["title"], "DESCRIPTION": item["intro"], "LINK": item["link"], "DAY": today.strftime("%-d %B %Y"),
+                 "SHARE": "https://wa.me/?text=" + quote(f"{item['title']}: {values['SITE_URL']}{name}")}
+        page = page.replace("__MORE__", more_lists(name))
+        if values["SITE_URL"]:
+            page = page.replace("</head>", structured({"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": site["title"], "item": values["SITE_URL"]},
+                {"@type": "ListItem", "position": 2, "name": item["title"], "item": values["SITE_URL"] + name}]}) + "\n</head>")
         (out / name).write_text(lock(render(page, name, extra)), encoding="utf-8")
 
     own_pages = [g for g in short_guides if g["own_page"]]
     for g in own_pages:
         extra = {"HEADING": g["title"], "DESCRIPTION": g["summary"], "TIME": reading_time(g["body"])}
-        (out / f"guide-{g['id']}.html").write_text(lock(render(parts["guide"].replace("__BODY__", to_html(g["body"])), f"guide-{g['id']}.html", extra)), encoding="utf-8")
+        # A guide can end with a few open listings that fit it, from one of the lists above.
+        fits = [x for x in pages.get(g.get("listings", "") + ".html", {}).get("found", []) if x["category"] in g["for_types"]][:5]
+        shown = (f'<h2 id="open-now">Open now</h2>\n<ul class="listing">\n{list_items(fits, noun_of)}\n</ul>\n<p><a href="{g["listings"]}.html">See the full list</a></p>') if fits else ""
+        (out / f"guide-{g['id']}.html").write_text(lock(render(parts["guide"].replace("__BODY__", to_html(g["body"]) + "\n" + shown), f"guide-{g['id']}.html", extra)), encoding="utf-8")
 
     for path in out.glob("*.html"):
         if path.name in pages or path.name.startswith("guide-"):
@@ -411,6 +439,16 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
         own = re.search(r"<!--description: (.*?)-->\n?", template)  # A page can carry its own summary for search engines.
         if own:
             template = template.replace(own[0], "")
+        if path.name == "index.html" and values["SITE_URL"]:
+            base, owner = values["SITE_URL"], {"@type": "Organization", "name": site["publisher"], "url": values["SITE_URL"]}
+            template = template.replace("</head>", structured({"@graph": [
+                {"@type": "WebSite", "name": site["title"], "alternateName": site["short_name"], "url": base, "publisher": owner},
+                {"@type": "Dataset", "name": f"{site['title']}: open funding for Africa", "description": site["description"], "url": base,
+                 "license": "https://creativecommons.org/licenses/by/4.0/", "isAccessibleForFree": True, "creator": owner,
+                 "dateModified": today.isoformat(), "spatialCoverage": "Africa",
+                 "keywords": ["grants", "tenders", "scholarships", "prizes", "subsidies", "vouchers", "Africa", "funding"],
+                 "distribution": [{"@type": "DataDownload", "encodingFormat": kind, "contentUrl": f"{base}dist/active-grants.{end}"}
+                                  for kind, end in (("text/csv", "csv"), ("application/json", "json"))]}]}) + "\n</head>")
         text = render(template, "" if path.name == "index.html" else path.name, {"DESCRIPTION": own[1]} if own else None)
         shown = {key: value for key, value in settings.items() if key != "credits"}
         text = text.replace("/*__SETTINGS__*/{}", json.dumps(shown, ensure_ascii=False).replace("<", "\\u003c"))
@@ -419,7 +457,8 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     if values["SITE_URL"]:
         guides = [f"applying-for-{section['page']}.html" for section in site["sections"]]
         addresses = ["", "resources.html", *guides, *(f"guide-{g['id']}.html" for g in own_pages), "after-you-win.html", "find-help.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "about.html", "contribute.html", *pages]
-        rows = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + name)}</loc><lastmod>{today.isoformat()}</lastmod></url>\n" for name in addresses)
+        changed = f"<lastmod>{today.isoformat()}</lastmod>"  # Only for pages that show listings. The others rarely change.
+        rows = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + name)}</loc>{changed if not name or name in pages else ''}</url>\n" for name in addresses)
         (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                          f"{rows}</urlset>\n", encoding="utf-8")
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {values['SITE_URL']}sitemap.xml\n", encoding="utf-8")

@@ -1,0 +1,68 @@
+{
+  "schema_version": "2.2",
+  "id": "twente-scholarship-netherlands-2027",
+  "category": "scholarship",
+  "title": "University of Twente master's scholarship, Netherlands",
+  "summary": "Pays part of the cost of a master's in the Netherlands. Students from lower-income countries can also be put forward for up to €12,000 more.",
+  "funder": {
+    "name": "University of Twente",
+    "website": "https://www.utwente.nl/en/"
+  },
+  "official_url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+  "application_url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "EUR",
+    "note": "for one year",
+    "amount_min": 3000,
+    "amount_max": 22000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-01",
+    "closes_at": "16:00",
+    "timezone": "Europe/Amsterdam",
+    "opens_on": "2026-10-15"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "People from outside the EU and EEA"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must be in the top 5 to 10% of your class. Get your admission letter first, which can take eight weeks. It is not a full scholarship. In your letter, ask to be considered for the Kipaji Scholarship too, if your country is on its list."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Technology & digital innovation"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Master's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

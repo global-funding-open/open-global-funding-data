@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "funza-lushaka-teaching-bursary-2027",
+  "category": "scholarship",
+  "title": "Funza Lushaka bursary to become a teacher: South Africa",
+  "summary": "Pays fees, housing, meals and books while you train to be a teacher.",
+  "funder": {
+    "name": "Department of Basic Education, South Africa",
+    "website": "https://www.education.gov.za/"
+  },
+  "official_url": "https://www.funzalushaka.doe.gov.za/",
+  "application_url": "https://www.funzalushaka.doe.gov.za/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Fees, housing, meals and books, up to a cap"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31",
+    "opens_on": "2026-10-01"
+  },
+  "geography": {
+    "countries": [
+      "ZA"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For South Africans aged 30 or under with a place on an approved teaching degree. For each year paid, you must teach one year in a public school. Apply online on the government eServices site, then give your papers to your university."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Bachelor's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.funzalushaka.doe.gov.za/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

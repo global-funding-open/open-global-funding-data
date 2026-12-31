@@ -1,0 +1,92 @@
+{
+  "schema_version": "2.2",
+  "id": "cega-east-west-africa-fellowship-2027",
+  "category": "scholarship",
+  "title": "CEGA fellowship in measuring what works",
+  "summary": "Sixteen weeks of training in impact evaluation, at the University of California, Berkeley or online. Berkeley places include flights, housing, meals and visa.",
+  "funder": {
+    "name": "Center for Effective Global Action (CEGA)",
+    "website": "https://cega.berkeley.edu/"
+  },
+  "official_url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
+  "application_url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Stipend. Berkeley: flights, housing, meals"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-17",
+    "closes_at": "17:00",
+    "timezone": "UTC"
+  },
+  "geography": {
+    "countries": [
+      "DJ",
+      "ET",
+      "GH",
+      "GN",
+      "GW",
+      "KE",
+      "LR",
+      "MG",
+      "MU",
+      "MZ",
+      "RW",
+      "SC",
+      "UG",
+      "BJ",
+      "BF",
+      "BI",
+      "CI",
+      "GM",
+      "MW",
+      "ML",
+      "MR",
+      "NE",
+      "NG",
+      "SN",
+      "SL",
+      "TZ",
+      "TG",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For citizens of East or West African countries with a master's in a social science, working at an NGO, think tank, ministry or university, or doing a PhD. Which country you are from decides if you go to Berkeley or join online."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "PhD / Doctorate",
+    "Postdoctoral & research"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://cega.berkeley.edu/article/cega-fellowship-program-2027-2028-request-for-applications/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

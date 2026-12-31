@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.2",
+  "id": "manchester-global-futures-bachelors-2027",
+  "category": "scholarship",
+  "title": "University of Manchester scholarship for a bachelor's degree",
+  "summary": "Takes £12,000 a year off the fees for a three-year bachelor's degree in the UK.",
+  "funder": {
+    "name": "University of Manchester",
+    "website": "https://www.manchester.ac.uk/"
+  },
+  "official_url": "https://www.manchester.ac.uk/study/international/country-specific-information/kenya/scholarships/",
+  "application_url": "https://www.manchester.ac.uk/study/international/country-specific-information/kenya/scholarships/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "note": "over three years, taken off fees",
+    "amount_max": 36000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-04-08",
+    "note": "25 February if you sat your exams in 2026"
+  },
+  "geography": {
+    "countries": [
+      "BW",
+      "GH",
+      "KE",
+      "MU",
+      "NG",
+      "ZA",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "You must pay the rest of the fees and all living costs yourself. You need a course offer first, and must have lived mostly in your country for three years. Medicine, dentistry and architecture are not covered. You need 60% each year to keep it."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Open to all focus areas"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Bachelor's degree"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.manchester.ac.uk/study/international/country-specific-information/kenya/scholarships/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

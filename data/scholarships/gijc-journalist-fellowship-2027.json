@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "gijc-journalist-fellowship-2027",
+  "category": "scholarship",
+  "title": "Fellowship to an investigative journalism conference",
+  "summary": "Pays for journalists to go to the Global Investigative Journalism Conference in the Netherlands in October 2027. It covers flights, hotel and most meals.",
+  "funder": {
+    "name": "Global Investigative Journalism Network (GIJN)",
+    "website": "https://gijn.org/"
+  },
+  "official_url": "https://gijn.org/stories/gijc2027-fellowship-application/",
+  "application_url": "https://gijn.org/stories/gijc2027-fellowship-application/",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "not_stated",
+    "note": "Flights, hotel, ticket and most meals"
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-01-31"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Journalists in developing countries"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For working journalists, including freelancers. Experience in investigations or data helps. Visa costs and daily spending money are not paid. Apply in English. Afterwards you write a story or give a talk to colleagues."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Arts, culture & media",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers"
+  ],
+  "funding_type": [
+    "Scholarships & fellowships"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "education_level": [
+    "Vocational & short courses"
+  ],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://gijn.org/stories/gijc2027-fellowship-application/",
+    "first_listed_on": "2026-12-30",
+    "last_verified_on": "2026-12-30"
+  }
+}

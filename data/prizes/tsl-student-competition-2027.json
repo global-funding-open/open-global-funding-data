@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.2",
+  "id": "tsl-student-competition-2027",
+  "category": "prize",
+  "title": "Sustainable living essay competition for schools",
+  "summary": "Students write about how world leaders should respond to extreme weather such as El Niño. There is a grand prize and a runner-up.",
+  "funder": {
+    "name": "Trust for Sustainable Living",
+    "website": "https://trustforsustainableliving.org/"
+  },
+  "official_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
+  "application_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate/how-to-enter",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "GBP",
+    "amount_min": 500,
+    "amount_max": 1000
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-03-01"
+  },
+  "geography": {
+    "regions": [
+      "africa"
+    ],
+    "note": "Any country"
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For students aged 7 to 18, in two age groups. A teacher makes the account and enters the work on the website, not by email. Write in English, but it does not need to be perfect. The teacher's school can win up to £500 too."
+  },
+  "application": {
+    "method": "online_form",
+    "languages": [
+      "en"
+    ]
+  },
+  "focus_area": [
+    "Climate, energy & environment",
+    "Education & skills training"
+  ],
+  "applicant_type": [
+    "Students & researchers",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://trustforsustainableliving.org/take-part/international-schools-essay-competition-and-debate",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}

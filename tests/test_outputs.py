@@ -234,3 +234,29 @@ def test_alerts_appear_once_configured(repo, make, now):
     write_json(repo / "config/site.json", {**site, "brevo_form_url": "https://sibforms.com"})
     with pytest.raises(ValueError):
         build(repo, now=now)
+
+
+def test_search_engines_get_titles_links_and_facts(repo, make, now):
+    for n, places in enumerate(({"countries": ["GH", "KE"]}, {"countries": ["GH"]}, {"countries": ["GH", "MW"]}, {"regions": ["africa"]})):
+        write_json(repo / f"data/grants/g-{n}.json", make(id=f"g-{n}", geography=places))
+    build(repo, site_url="https://example.org", now=now)
+    site = repo / "_site"
+    home, ghana, places = ((site / f).read_text() for f in ("index.html", "grants-and-tenders-in-ghana.html", "sitemap.xml"))
+    assert "<title>Grants, tenders and scholarships in Africa | OpGFD</title>" in home and 'href="grants-and-tenders-in-ghana.html"' in home
+    facts = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', home)[1])
+    assert [item["@type"] for item in facts["@graph"]] == ["WebSite", "Dataset"]
+    assert "BreadcrumbList" in ghana and "g-3" not in ghana and ghana.index("#g-1") < ghana.index("#g-0")
+    assert "grants-for-ngos-in-africa.html" in ghana and "about.html</loc></url>" in places and "in-ghana.html</loc><lastmod>" in places
+
+
+def test_closing_soon_page_and_open_listings_under_a_guide(repo, make, now):
+    from datetime import timedelta
+    for n, days in enumerate((3, 20, 30, 45)):
+        write_json(repo / f"data/tenders/t-{n}.json", make(id=f"t-{n}", category="tender", funding_type=["Public tenders & contracts"], geography={"countries": ["GH"]},
+                   deadline={"type": "fixed", "closes_on": (now.date() + timedelta(days=days)).isoformat()}))
+    (repo / "data/guides").mkdir(parents=True, exist_ok=True)
+    (repo / "data/guides/a-guide.md").write_text("---\ntitle: Bid in Ghana\nsummary: How to bid.\nfor_types: [tender]\nown_page: true\nlistings: grants-and-tenders-in-ghana\n---\n\nText.\n")
+    build(repo, site_url="https://example.org", now=now)
+    soon, guide = ((repo / "_site" / f).read_text() for f in ("funding-closing-this-month-in-africa.html", "guide-a-guide.html"))
+    assert soon.count('href="./#t-') == 3 and "#t-3" not in soon and "https://wa.me/?text=Funding%20closing" in soon
+    assert guide.count('href="./#t-') == 4 and 'href="grants-and-tenders-in-ghana.html"' in guide

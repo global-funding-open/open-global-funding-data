@@ -1,0 +1,78 @@
+{
+  "schema_version": "2.2",
+  "id": "sadc-school-essay-competition-2027",
+  "category": "prize",
+  "title": "SADC essay competition for secondary schools",
+  "summary": "Prizes for school essays on how roads, farming and minerals can help build industry in Southern Africa. There are national and regional winners.",
+  "funder": {
+    "name": "Southern African Development Community (SADC)",
+    "website": "https://www.sadc.int/"
+  },
+  "official_url": "https://www.sadc.int/latest-news/call-entries-2027-sadc-secondary-school-essay-competition",
+  "application_url": "https://www.sadc.int/latest-news/call-entries-2027-sadc-secondary-school-essay-competition",
+  "access": "open_call",
+  "funding": {
+    "amount_status": "stated",
+    "currency": "USD",
+    "amount_min": 200,
+    "amount_max": 1500
+  },
+  "deadline": {
+    "type": "fixed",
+    "closes_on": "2027-03-31"
+  },
+  "geography": {
+    "countries": [
+      "AO",
+      "BW",
+      "KM",
+      "CD",
+      "SZ",
+      "LS",
+      "MG",
+      "MW",
+      "MU",
+      "MZ",
+      "NA",
+      "SC",
+      "ZA",
+      "TZ",
+      "ZM",
+      "ZW"
+    ]
+  },
+  "eligibility": {
+    "registration_required": "not_stated",
+    "fiscal_sponsor": "not_stated",
+    "note": "For secondary school learners in a SADC country, one essay each. Write 900 to 1,000 words in English, or 1,100 to 1,200 in French or Portuguese. Your school head sends it to the ministry of education by 31 March."
+  },
+  "application": {
+    "method": "other",
+    "languages": [
+      "en",
+      "fr",
+      "pt"
+    ]
+  },
+  "focus_area": [
+    "Education & skills training",
+    "Livelihoods & economic inclusion"
+  ],
+  "applicant_type": [
+    "Students & researchers",
+    "Schools, clinics & local institutions"
+  ],
+  "funding_type": [
+    "Challenge prizes & awards"
+  ],
+  "led_by": [
+    "Open to all"
+  ],
+  "eligibility_tags": [],
+  "provenance": {
+    "source_type": "primary_funder",
+    "source_url": "https://www.sadc.int/latest-news/call-entries-2027-sadc-secondary-school-essay-competition",
+    "first_listed_on": "2026-12-31",
+    "last_verified_on": "2026-12-31"
+  }
+}
