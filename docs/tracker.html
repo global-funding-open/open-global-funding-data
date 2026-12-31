@@ -37,10 +37,12 @@ __HEADER__
 <div class="actions"><a class="btn primary" href="./">Find funding</a></div>
 </div>
 <div id="board"></div>
-<div class="actions" id="exports" hidden><button type="button" id="dates">Add all deadlines to my calendar</button><button type="button" id="sheet">Download as a spreadsheet</button><a class="btn" id="share" target="_blank" rel="noopener">Share list on WhatsApp</a></div>
+<div class="actions" id="exports" hidden><button type="button" id="dates">Add all deadlines to my calendar</button><button type="button" id="sheet">Download as a spreadsheet</button><button type="button" id="share" aria-expanded="false" aria-controls="sharebox">Share my list</button></div>
+<div id="sharebox" class="sharebox" hidden></div>
 <p class="note" id="footnote">Dates can change. Always check the deadline on the official page.</p>
 </main>
 __FOOTER__
+<script src="share.js"></script>
 <script>
 "use strict";
 const S=/*__SETTINGS__*/{},$=id=>document.getElementById(id),KINDS=S.sections;
@@ -155,7 +157,7 @@ function render(focus){
   const by=(a,b)=>(a.closes||"9999").localeCompare(b.closes||"9999")||a.title.localeCompare(b.title);
   $("board").replaceChildren(...GROUPS.flatMap(([name,stages])=>{const mine=data.items.filter(x=>stages.includes(x.stage)).sort(by);
     return mine.length?[el("h2",{},`${name} (${mine.length})`),el("ul",{className:"cards"},...mine.map(card))]:[]}));
-  $("empty").hidden=data.items.length>0;$(data.items.length?"message":"footnote").before($("keep"));$("keep").hidden=$("tools").hidden=false;$("exports").hidden=!data.items.length;$("share").href="https://wa.me/?text="+encodeURIComponent("Funding we are following:\n\n"+data.items.filter(x=>x.stage!=="no").map(x=>[x.title,x.closes?"Closes "+day(x.closes):"",x.url].filter(Boolean).join("\n")).join("\n\n"));
+  $("empty").hidden=data.items.length>0;$(data.items.length?"message":"footnote").before($("keep"));$("keep").hidden=$("tools").hidden=false;$("exports").hidden=!data.items.length;if(!data.items.length)$("sharebox").hidden=true;$("share").onclick=()=>{const b=$("sharebox");b.hidden=!b.hidden;$("share").setAttribute("aria-expanded",!b.hidden);b.replaceChildren(sharePanel({title:"Funding we are following",text:"Funding we are following:\n\n"+data.items.filter(x=>x.stage!=="no").map(x=>[x.title,x.closes?"Closes "+day(x.closes):"",x.url].filter(Boolean).join("\n")).join("\n\n")}))};
   $("dates").hidden=!upcoming().length;fromSaved();state();
   if(focus&&$(focus))$(focus).focus()}
 

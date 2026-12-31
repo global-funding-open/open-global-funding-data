@@ -15,7 +15,7 @@ After the first deployment, these files are on the website:
 
 `api.html` on the website explains these files with examples, and `openapi.json` describes them for tools.
 
-Each open listing also has its own page, `listing/<id>.html`, made by `scripts/listings.py`. `computed.page_url` holds its address. The page stays after the listing closes and then says so, so shared links keep working.
+Each open listing also has its own page, `listing/<id>.html`, made by `scripts/listings.py`. `computed.page_url` holds its address. The page stays after the listing closes and then says so, so shared links keep working. `scripts/pictures.py` draws two pictures of each listing: `listing/<id>.png`, a wide one for link previews, and `listing/<id>-details.png`, a tall one to save or send. `docs/share.js` holds the share buttons for every page.
 
 ## Set up the repository
 

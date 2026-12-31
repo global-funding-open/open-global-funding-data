@@ -21,6 +21,10 @@ def address(listing_id):
     return f"listing/{listing_id}.html"
 
 
+def picture_address(listing_id):
+    return f"listing/{listing_id}.png"
+
+
 def money(number, currency):
     return f"{currency} {number:,.0f}"
 
@@ -52,6 +56,25 @@ def deadline_text(grant):
     if deadline["type"] == "fixed":
         return f"Closes {day(deadline['closes_on'])}"
     return f"Rolling until {day(deadline['closes_on'])}" if "closes_on" in deadline else "Rolling"
+
+
+def tall_address(listing_id):
+    return f"listing/{listing_id}-details.png"
+
+
+def picture_facts(grant, countries):
+    """The details on the pictures. The most useful ones come first, because a long listing may not fit them all."""
+    who = grant["eligibility"]
+    registration = REGISTRATION[who["registration_required"]] if who["registration_required"] != "not_stated" and grant["category"] != "scholarship" else ""
+    facts = [("Where", shortly(where(grant, countries))), ("Who can apply", ", ".join(grant["applicant_type"])), ("Level", ", ".join(grant.get("education_level", []))),
+             ("Registration", registration), ("How to apply", METHODS[grant["application"]["method"]] if grant["application"]["method"] != "other" else ""),
+             ("Apply in", languages(grant)), ("Good to know", who.get("note", ""))]
+    return [(label, text) for label, text in facts if text]
+
+
+def picture_words(grant):
+    """What the picture says, for people who cannot see it."""
+    return f"{grant['title']}, {grant['funder']['name']}. {amount_text(grant)}. {deadline_text(grant)}."
 
 
 def about_usd(grant):
@@ -142,20 +165,13 @@ def rows(grant, countries):
     return "\n".join(f"<div><dt>{name}</dt><dd>{esc(text)}</dd></div>" for name, text in found if text)
 
 
-def share_text(grant, countries, link, title, bold=""):
-    """What a visitor sends or pastes. WhatsApp shows words between stars in bold; other places would show the stars."""
-    return (f"{bold}{grant['title']}{bold}\n{grant['funder']['name']}\n\n{amount_text(grant)}{about_usd(grant)}\n{deadline_text(grant)}\n"
-            f"For: {shortly(where(grant, countries))}\n\nDetails: {link}\n\nFound on {title}, free to use.")
-
-
-def share_links(grant, countries, link, title):
-    text, subject, name = share_text(grant, countries, link, title), quote(grant["title"], safe=""), esc(grant["title"])
-    to = lambda label, url: f'<a class="btn" href="{esc(url)}" target="_blank" rel="noopener" aria-label="Share on {label}: {name}">{label}</a>'
-    return (f'<div class="actions share"><button type="button" class="primary" id="copy" data-text="{esc(text)}" hidden>Copy text and link</button>'
-            + to("WhatsApp", "https://wa.me/?text=" + quote(share_text(grant, countries, link, title, "*"), safe=""))
-            + to("Facebook", "https://www.facebook.com/sharer/sharer.php?u=" + quote(link, safe=""))
-            + to("LinkedIn", "https://www.linkedin.com/sharing/share-offsite/?url=" + quote(link, safe=""))
-            + f'<a class="btn" href="mailto:?subject={subject}&amp;body={quote(text, safe="")}">Email</a></div>\n<p class="note" id="copied" role="status"></p>')
+def share_place(grant, countries, link):
+    """The picture and the place where docs/share.js puts the share buttons."""
+    text = (f"{grant['title']}\n{grant['funder']['name']}\n\n{amount_text(grant)}{about_usd(grant)}\n{deadline_text(grant)}\n"
+            f"For: {shortly(where(grant, countries))}")
+    image = tall_address(grant["id"])
+    return (f'<img class="shareimage" src="{image}" alt="{esc(picture_words(grant))}" width="1080" height="1350" loading="lazy">\n'
+            f'<div id="sharehere" data-title="{esc(grant["title"])}" data-text="{esc(text)}" data-link="{esc(link)}" data-picture="{image}"></div>')
 
 
 def alike(grant, others):
@@ -166,7 +182,7 @@ def alike(grant, others):
     return sorted((o for o in others if o["id"] != grant["id"] and o["computed"]["status"] == "open"), key=score, reverse=True)[:4]
 
 
-def listing_page(grant, kind, countries, same_kind, base, title):
+def listing_page(grant, kind, countries, same_kind, base):
     own = grant["geography"].get("countries", [])
     country = own[0] if len(own) == 1 and not grant["geography"].get("regions") else ""
     official = "Read about this " + kind["one"] if grant["access"] == "nomination_only" else "Go to funder's page" if kind["category"] == "grant" else "Go to official page"
@@ -183,7 +199,7 @@ def listing_page(grant, kind, countries, same_kind, base, title):
 <p>{esc(grant["summary"])}</p>
 {dead}<div class="actions"><a class="btn primary" href="{esc(grant.get("application_url") or grant["official_url"])}" target="_blank" rel="noopener">{official}</a><a class="btn" href="./#{grant["id"]}">Track or add to calendar</a></div>
 <h2>Share this {esc(kind["one"])}</h2>
-{share_links(grant, countries, base + address(grant["id"]), title)}
+{share_place(grant, countries, base + address(grant["id"]))}
 <h2>Before you apply</h2>
 <div class="details plain-details"><dl>
 {rows(grant, countries)}

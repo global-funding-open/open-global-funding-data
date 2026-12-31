@@ -7,6 +7,7 @@ import urllib.error
 import xml.etree.ElementTree as ET
 
 import pytest
+from PIL import Image
 
 from build import build
 from calculators import answers, check_calculators, load_calculators
@@ -258,7 +259,7 @@ def test_closing_soon_page_and_open_listings_under_a_guide(repo, make, now):
     (repo / "data/guides/a-guide.md").write_text("---\ntitle: Bid in Ghana\nsummary: How to bid.\nfor_types: [tender]\nown_page: true\nlistings: grants-and-tenders-in-ghana\n---\n\nText.\n")
     build(repo, site_url="https://example.org", now=now)
     soon, guide = ((repo / "_site" / f).read_text() for f in ("funding-closing-this-month-in-africa.html", "guide-a-guide.html"))
-    assert soon.count('href="listing/t-') == 3 and "listing/t-3" not in soon and "https://wa.me/?text=Funding%20closing" in soon
+    assert soon.count('href="listing/t-') == 3 and "listing/t-3" not in soon and 'data-link="https://example.org/funding-closing-this-month-in-africa.html"' in soon
     assert guide.count('href="listing/t-') == 4 and 'href="grants-and-tenders-in-ghana.html"' in guide
 
 
@@ -270,10 +271,16 @@ def test_each_listing_has_a_page_to_share(repo, make, now):
     page = (site / "listing/a-first.html").read_text()
     assert '<meta property="og:title" content="Seeds &amp; &quot;tools&quot; &lt;b&gt;">' in page and "<b>\n" not in page
     assert '<link rel="canonical" href="https://example.org/listing/a-first.html">' in page
-    assert "sharer.php?u=https%3A%2F%2Fexample.org%2Flisting%2Fa-first.html" in page and 'id="copy"' in page
+    assert 'data-link="https://example.org/listing/a-first.html"' in page and 'src="share.js"' in page
+    assert '<meta property="og:image" content="https://example.org/listing/a-first.png">' in page
+    with Image.open(site / "listing/a-first.png") as image:
+        assert image.size == (1200, 630)
+    with Image.open(site / "listing/a-first-details.png") as image:
+        assert image.size == (1080, 1350)
+    assert (site / "listing/a-first.png").stat().st_size < 60_000 and not (site / "listing/b-gone.png").exists()
     assert not re.search(r"__[A-Z_]+__", page)
     gone = (site / "listing/b-gone.html").read_text()  # A shared link still says something once a listing has gone.
-    assert "no longer list this" in gone and 'content="noindex"' in gone and "sharer.php" not in gone
+    assert "no longer list this" in gone and 'content="noindex"' in gone and "sharehere" not in gone and "banner.png" in gone
     places = (site / "sitemap.xml").read_text()
     assert "listing/a-first.html" in places and "b-gone" not in places
     api = json.loads((site / "dist/active-grants.json").read_text())

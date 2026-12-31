@@ -45,6 +45,7 @@ __CHOICES__
 <!--/alerts-->
 </main>
 __FOOTER__
+<script src="share.js"></script>
 <script>
 "use strict";
 const S=/*__SETTINGS__*/{};
@@ -158,16 +159,12 @@ function reason(g,v){
   return g.focus_area.includes(ANY)&&(asked.length||w.some(x=>!told.includes(" "+x)&&ALL.includes(" "+x)))?"Open to any kind of work":""}
 // Each listing has its own page, so a shared link shows its own title. See scripts/listings.py.
 const page=g=>"listing/"+g.id+".html",link=g=>new URL(page(g),document.baseURI).href;
-// WhatsApp shows words between stars in bold. Other places would show the stars.
-const message=(g,bold="")=>`${bold}${g.title}${bold}\n${g.funder.name}\n\n${amount(g)}\n${when(g)[0].split(" (")[0]}\nFor: ${shortly(where(g))}\n\nDetails: ${link(g)}\n\nFound on ${S.title}, free to use.`;
+const message=g=>`${g.title}\n${g.funder.name}\n\n${amount(g)}\n${when(g)[0].split(" (")[0]}\nFor: ${shortly(where(g))}`;
 function shareButton(g){
-  const said=el("p",{className:"trackinfo",role:"status"}),q=encodeURIComponent;
-  const to=(name,url)=>el("a",{className:"btn",href:url,target:"_blank",rel:"noopener","aria-label":`Share on ${name}: ${g.title}`},name);
-  const byHand=()=>{const t=el("textarea",{value:message(g),rows:9,readOnly:true,"aria-label":"Text to copy"});said.replaceChildren("Select this text and copy it.",t);t.select()};
-  const copy=el("button",{type:"button",className:"primary",onclick:()=>{try{navigator.clipboard.writeText(message(g)).then(()=>said.textContent="Copied. Paste it into a post, a group or a message.",byHand)}catch{byHand()}}},"Copy text and link");
-  const box=el("div",{className:"sharebox",id:g.id+"--share",hidden:true},el("div",{className:"actions"},copy,to("WhatsApp","https://wa.me/?text="+q(message(g,"*"))),to("Facebook","https://www.facebook.com/sharer/sharer.php?u="+q(link(g))),
-    to("LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+q(link(g))),el("a",{className:"btn",href:`mailto:?subject=${q(g.title)}&body=${q(message(g))}`},"Email")),said);
-  const b=el("button",{type:"button","aria-expanded":false,"aria-controls":box.id,"aria-label":"Share: "+g.title,onclick:()=>{box.hidden=!box.hidden;b.setAttribute("aria-expanded",!box.hidden)}},"Share");
+  const box=el("div",{className:"sharebox",id:g.id+"--share",hidden:true});
+  const b=el("button",{type:"button","aria-expanded":false,"aria-controls":box.id,"aria-label":"Share: "+g.title,onclick:()=>{
+    if(!box.firstChild)box.append(el("img",{src:"listing/"+g.id+"-details.png",alt:"Picture with the details of this listing",width:1080,height:1350}),sharePanel({title:g.title,text:message(g),link:link(g),picture:"listing/"+g.id+"-details.png"}));
+    box.hidden=!box.hidden;b.setAttribute("aria-expanded",!box.hidden)}},"Share");
   return[b,box]}
 // The languages an application can be written in, most useful first.
 function speaks(g){

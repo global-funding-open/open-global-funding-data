@@ -14,12 +14,13 @@ import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import date, datetime, timezone
 from email.utils import format_datetime
-from urllib.parse import quote
+from urllib.parse import urlparse
 
 from calculators import as_resource, load_calculators, show as show_calculator
 from common import FOLDERS, ROOT, allowed_values, closing_moment, config, expand_countries, load_live, load_records, read_json, size_info, status
 from guides import load_guides, to_html
-from listings import address, amount_text, closed_page, deadline_text, first_cards, listing_page, short_line
+from listings import address, amount_text, closed_page, deadline_text, first_cards, listing_page, picture_address, picture_facts, picture_words, short_line, tall_address
+from pictures import tall_picture, wide_picture
 
 FILE_KINDS = {"docx": "Word", "xlsx": "Excel", "csv": "Excel", "pptx": "PowerPoint", "pdf": "reading or printing", "zip": "your computer"}
 ORDER = {"open": 0, "upcoming": 1, "paused": 2}
@@ -372,7 +373,7 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
             template = template.replace(f"__{name.upper()}__", parts[name].strip())
         for key, block in blocks.items():
             template = template.replace(f"__{key}__", block)
-        for key, value in {"HEADING": site["title"], **values, "PAGE": page, **(extra or {})}.items():
+        for key, value in {"HEADING": site["title"], "IMAGE": "banner.png", "IMAGE_ALT": f"{site['title']}: {site['tagline']}", **values, "PAGE": page, **(extra or {})}.items():
             template = template.replace(f"__{key}__", html.escape(value))
         if not values["SITE_URL"]:
             template = re.sub(r'<link rel="canonical"[^>]*>\n?', "", template)
@@ -390,8 +391,7 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     noun_of = {i["category"]: i["one"].capitalize() for i in site["sections"]}
     for name, item in pages.items():
         page = parts["list"].replace("__ITEMS__", list_items(item["found"], noun_of)).replace("__HELP__", topic_help(item["match"], sections, regions["countries"]))
-        extra = {"HEADING": item["title"], "DESCRIPTION": item["intro"], "LINK": item["link"], "DAY": today.strftime("%-d %B %Y"),
-                 "SHARE": "https://wa.me/?text=" + quote(f"{item['title']}: {values['SITE_URL']}{name}")}
+        extra = {"HEADING": item["title"], "DESCRIPTION": item["intro"], "LINK": item["link"], "DAY": today.strftime("%-d %B %Y")}
         page = page.replace("__MORE__", more_lists(name))
         if values["SITE_URL"]:
             page = page.replace("</head>", structured({"@type": "BreadcrumbList", "itemListElement": [
@@ -404,8 +404,12 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     kinds = {i["category"]: i for i in site["sections"]}
     for g in grants:
         kind, page = kinds[g["category"]], address(g["id"])
-        body = listing_page(g, kind, regions["countries"], of_kind[g["category"]], values["SITE_URL"], site["title"])
-        extra = {"HEADING": g["title"], "DESCRIPTION": f"{amount_text(g)}. {deadline_text(g)}. {g['summary']}"}
+        body = listing_page(g, kind, regions["countries"], of_kind[g["category"]], values["SITE_URL"])
+        told = (kind["one"], g["title"], g["funder"]["name"], amount_text(g), "No fixed deadline" if deadline_text(g) == "Rolling" else deadline_text(g), g["summary"], picture_facts(g, regions["countries"]),
+                site["title"], urlparse(values["SITE_URL"]).netloc or site["title"])
+        wide_picture(*told).save(out / picture_address(g["id"]))
+        tall_picture(*told).save(out / tall_address(g["id"]))
+        extra = {"IMAGE": picture_address(g["id"]), "IMAGE_ALT": picture_words(g), "HEADING": g["title"], "DESCRIPTION": f"{amount_text(g)}. {deadline_text(g)}. {g['summary']}"}
         page_html = parts["listing"].replace("__BODY__", body)
         if values["SITE_URL"]:
             page_html = page_html.replace("</head>", structured({"@type": "BreadcrumbList", "itemListElement": [

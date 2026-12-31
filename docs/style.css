@@ -71,8 +71,10 @@ button:hover,.btn:hover{border-color:var(--main)}
 #list h2 a:hover,#extra h2 a:hover{text-decoration:underline}
 .usd{font-weight:400}
 .sharebox{margin-top:12px}
-.sharebox textarea,#copied textarea{display:block;margin-top:8px;max-width:34em}
-.one .share{margin-top:8px}
+.sharepanel .actions{margin-top:8px!important}
+.sharebox img,.shareimage{display:block;width:100%;max-width:300px;height:auto;border:1px solid var(--line);border-radius:8px}
+.prose .sharelist{padding:0}
+.sharepanel textarea{display:block;margin-top:8px;max-width:34em}
 .one .facts{font-size:1.0625rem}
 .prose .plain-details{margin-top:0;padding-top:0;border:0}
 .sub{color:var(--mute);font-size:.9375rem}
