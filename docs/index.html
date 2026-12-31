@@ -156,9 +156,19 @@ function reason(g,v){
   const hits=a=>w.reduce((n,x,i)=>n+(plain(withTerms([a])).includes(" "+x)?1+(i?0:.5):0),0);
   if(areas.length)return"Covers "+areas.sort((a,b)=>hits(b)-hits(a))[0];
   return g.focus_area.includes(ANY)&&(asked.length||w.some(x=>!told.includes(" "+x)&&ALL.includes(" "+x)))?"Open to any kind of work":""}
-const link=g=>location.origin+location.pathname+"#"+g.id;
-const message=g=>`*${g.title}*\n${g.funder.name}\n\n${amount(g)}\n${when(g)[0]}\nFor: ${where(g)}\n\nDetails: ${link(g)}`;
-const FOUND=`\n\nFound on ${S.title}, free to use: ${location.host}`;
+// Each listing has its own page, so a shared link shows its own title. See scripts/listings.py.
+const page=g=>"listing/"+g.id+".html",link=g=>new URL(page(g),document.baseURI).href;
+// WhatsApp shows words between stars in bold. Other places would show the stars.
+const message=(g,bold="")=>`${bold}${g.title}${bold}\n${g.funder.name}\n\n${amount(g)}\n${when(g)[0].split(" (")[0]}\nFor: ${shortly(where(g))}\n\nDetails: ${link(g)}\n\nFound on ${S.title}, free to use.`;
+function shareButton(g){
+  const said=el("p",{className:"trackinfo",role:"status"}),q=encodeURIComponent;
+  const to=(name,url)=>el("a",{className:"btn",href:url,target:"_blank",rel:"noopener","aria-label":`Share on ${name}: ${g.title}`},name);
+  const byHand=()=>{const t=el("textarea",{value:message(g),rows:9,readOnly:true,"aria-label":"Text to copy"});said.replaceChildren("Select this text and copy it.",t);t.select()};
+  const copy=el("button",{type:"button",className:"primary",onclick:()=>{try{navigator.clipboard.writeText(message(g)).then(()=>said.textContent="Copied. Paste it into a post, a group or a message.",byHand)}catch{byHand()}}},"Copy text and link");
+  const box=el("div",{className:"sharebox",id:g.id+"--share",hidden:true},el("div",{className:"actions"},copy,to("WhatsApp","https://wa.me/?text="+q(message(g,"*"))),to("Facebook","https://www.facebook.com/sharer/sharer.php?u="+q(link(g))),
+    to("LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+q(link(g))),el("a",{className:"btn",href:`mailto:?subject=${q(g.title)}&body=${q(message(g))}`},"Email")),said);
+  const b=el("button",{type:"button","aria-expanded":false,"aria-controls":box.id,"aria-label":"Share: "+g.title,onclick:()=>{box.hidden=!box.hidden;b.setAttribute("aria-expanded",!box.hidden)}},"Share");
+  return[b,box]}
 // The languages an application can be written in, most useful first.
 function speaks(g){
   const l=g.application.languages,first=["en","fr","pt","ar","sw"].filter(x=>l.includes(x));
@@ -182,7 +192,7 @@ function trackButton(g){
   paint();return[b,info]}
 function countTracked(){const n=tracked().items.length;$("trackerlink").textContent=n?`My tracker (${n})`:"My tracker"}
 function card(g,why){
-  const[track,trackinfo]=trackButton(g);
+  const[track,trackinfo]=trackButton(g),[share,sharebox]=shareButton(g);
   const[text,cls]=when(g);
   const box=el("div",{className:"details",id:g.id+"--more",hidden:true},
     g.computed.dead_link?el("p",{className:"soon"},"This link did not work when we last checked. Search for the funder's site instead."):"",
@@ -198,13 +208,14 @@ function card(g,why){
   const[main,extra]=amount(g).split(" (");
   return el("li",{className:"card",id:g.id},
     el("div",{className:"head"},
-      el("div",{},el("h2",{},g.title),el("p",{className:"sub"},g.funder.name)),
+      el("div",{},el("h2",{},el("a",{href:page(g)},g.title)),el("p",{className:"sub"},g.funder.name)),
       el("p",{className:"facts"},el("b",{},main,extra?el("span",{style:"font-weight:400"}," ("+extra):""),el("span",{className:cls},text))),
     why?el("p",{className:"why"},"✓ "+why):"",
     el("p",{className:"text"},g.summary),
     el("ul",{className:"badges","aria-label":"Where and who"},el("li",{className:"key"},shortly(where(g))),...[...g.eligibility_tags.filter(t=>t!=="Women-led"&&t!=="Youth-led"),...g.eligibility.audited_accounts_required===false?["No audited accounts asked for"]:[],...g.led_by.filter(x=>x!=="Open to all").map(x=>x.endsWith("-led")?x:"For "+x[0].toLowerCase()+x.slice(1))].map(t=>el("li",{className:"key"},t)),...[...levels(g),speaks(g),...g.applicant_type].filter(Boolean).map(t=>el("li",{},t))),
-    el("div",{className:"actions"},more,track,el("a",{className:"btn",href:"https://wa.me/?text="+encodeURIComponent(message(g)+FOUND),target:"_blank",rel:"noopener","aria-label":"Share on WhatsApp: "+g.title},"Share",el("span",{className:"wide"},"on WhatsApp"))),
+    el("div",{className:"actions"},more,track,share),
     trackinfo,
+    sharebox,
     box)}
 
 function calendar(g){
@@ -392,6 +403,8 @@ function alerts(){
     boxes.forEach(b=>{b.checked=b.value===n.dataset.waitlist||touched&&b.checked});
     form.scrollIntoView({block:"center"});$("email").focus({preventScroll:true})})}
 
+// The page holds the first grants. Anyone who asked for something else should not see them first.
+if(address()||location.search){$("list").replaceChildren();$("count").textContent="Loading…"}
 section(address());
 $("filters").onsubmit=e=>e.preventDefault();
 $("searchform").onsubmit=e=>{e.preventDefault();document.activeElement.blur();$("searchform").scrollIntoView()};

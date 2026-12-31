@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Free funding API for Africa | __SHORT_NAME__</title>
+<!--description: A free, open API of grants, tenders, scholarships, prizes, subsidies and vouchers for Africa. No key and no sign-up. JSON, CSV and RSS.-->
+__HEAD__
+</head>
+<body>
+__HEADER__
+<main class="wrap prose">
+<h1>Free funding API</h1>
+<p>Use our whole list of open grants, tenders, scholarships, prizes, subsidies and vouchers in your own website, app, newsletter or spreadsheet. It is free, and you do not need a key or an account.</p>
+<h2>Choose a format</h2>
+<ul>
+<li><strong>JSON</strong>, for websites and apps: <a href="dist/active-grants.json"><code>__SITE_URL__dist/active-grants.json</code></a></li>
+<li><strong>CSV</strong>, for Excel and Google Sheets: <a href="dist/active-grants.csv"><code>__SITE_URL__dist/active-grants.csv</code></a></li>
+<li><strong>RSS</strong>, for the 50 newest listings: <a href="dist/feed.xml"><code>__SITE_URL__dist/feed.xml</code></a></li>
+</ul>
+<p>Every file holds all six types of funding, even though two of the names say "grants".</p>
+<h2>Try it</h2>
+<h3>In Google Sheets</h3>
+<p>Paste this into an empty cell. The list fills in and refreshes by itself.</p>
+<pre tabindex="0"><code>=IMPORTDATA("__SITE_URL__dist/active-grants.csv")</code></pre>
+<h3>In JavaScript</h3>
+<pre tabindex="0"><code>const answer = await fetch("__SITE_URL__dist/active-grants.json");
+const { grants } = await answer.json();
+const tenders = grants.filter(g => g.category === "tender");</code></pre>
+<h3>In Python</h3>
+<pre tabindex="0"><code>import requests
+
+data = requests.get("__SITE_URL__dist/active-grants.json").json()
+kenya = [g for g in data["grants"] if "KE" in g["computed"]["countries"]]</code></pre>
+<h2>What is in each listing</h2>
+<ul>
+<li><code>id</code>, <code>title</code>, <code>summary</code> and <code>funder.name</code></li>
+<li><code>category</code>: grant, subsidy, voucher, prize, tender or scholarship</li>
+<li><code>funding</code>: the currency, the smallest and largest amount, and a note</li>
+<li><code>deadline</code>: fixed or rolling, with the opening and closing dates</li>
+<li><code>geography</code>: the regions and countries, as two-letter codes</li>
+<li><code>eligibility</code>, <code>applicant_type</code> and <code>focus_area</code>: who can apply, and for what</li>
+<li><code>official_url</code> and <code>application_url</code>: the funder's own pages</li>
+<li><code>computed</code>: values we work out for you, such as <code>status</code>, <code>countries</code>, <code>amount_usd_max</code> and <code>page_url</code>, the page to link to</li>
+</ul>
+<p>The full details are in the <a href="schema/opportunity.schema.json">JSON Schema</a> and the <a href="openapi.json">OpenAPI file</a>.</p>
+<h2>Good to know</h2>
+<ul>
+<li>The files are rebuilt about once a day. Closed listings drop out, so fetch a fresh copy each day rather than keep an old one.</li>
+<li>There is no search in the address. Fetch the file once, then filter it on your side.</li>
+<li>We may add new fields and new values. Ignore any that you do not recognise.</li>
+<li>The service is free and comes without a guarantee. Always send people to the official page to check the rules.</li>
+</ul>
+<h2>Give credit</h2>
+<p>The data is under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. You can use it in free and paid products if you credit us, for example:</p>
+<pre tabindex="0"><code>Data: Open Global Funding Data by SowCo, CC BY 4.0, __SITE_URL__</code></pre>
+<p>Some listings draw on public sources with their own credit lines. They are in the <code>attribution</code> field of the JSON file.</p>
+<h2>Built something, or stuck?</h2>
+<p>We would love to see it, and we are happy to help.</p>
+__CONTACT__
+</main>
+__FOOTER__
+</body>
+</html>

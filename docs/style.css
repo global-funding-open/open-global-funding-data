@@ -67,6 +67,14 @@ button:hover,.btn:hover{border-color:var(--main)}
 .card{border:1px solid var(--line);border-radius:8px;padding:16px;margin-bottom:12px;scroll-margin-top:12px}
 .card.target{border-color:var(--main);box-shadow:0 0 0 1px var(--main)}
 .card h2{font-size:1.0625rem;line-height:1.35;overflow-wrap:anywhere}
+#list h2 a,#extra h2 a{color:inherit;text-decoration:none}
+#list h2 a:hover,#extra h2 a:hover{text-decoration:underline}
+.usd{font-weight:400}
+.sharebox{margin-top:12px}
+.sharebox textarea,#copied textarea{display:block;margin-top:8px;max-width:34em}
+.one .share{margin-top:8px}
+.one .facts{font-size:1.0625rem}
+.prose .plain-details{margin-top:0;padding-top:0;border:0}
 .sub{color:var(--mute);font-size:.9375rem}
 .facts{margin:8px 0;font-size:.9375rem}
 .facts b{display:block}
@@ -256,3 +264,6 @@ button:hover,.btn:hover{border-color:var(--main)}
 .lists summary{padding:12px 0;font-weight:600;cursor:pointer}
 .lists ul{padding-left:20px}
 .lists li{margin:8px 0}
+.prose pre{overflow-x:auto;padding:12px 14px;border-radius:8px;background:var(--soft);font-size:.875rem;max-width:44em}
+.prose code{overflow-wrap:anywhere}
+.prose pre code{overflow-wrap:normal}

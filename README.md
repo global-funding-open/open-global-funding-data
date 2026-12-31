@@ -13,6 +13,10 @@ After the first deployment, these files are on the website:
 | `dist/feed.xml` | RSS |
 | `schema/opportunity.schema.json` | The format of each record |
 
+`api.html` on the website explains these files with examples, and `openapi.json` describes them for tools.
+
+Each open listing also has its own page, `listing/<id>.html`, made by `scripts/listings.py`. `computed.page_url` holds its address. The page stays after the listing closes and then says so, so shared links keep working.
+
 ## Set up the repository
 
 1. Make the repository public. GitHub Actions is free for public repositories, and GitHub only enforces required questions in public ones.

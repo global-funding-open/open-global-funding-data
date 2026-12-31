@@ -1,0 +1,306 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Open Global Funding Data",
+    "version": "1.0.0",
+    "summary": "Open funding for Africa",
+    "description": "Open grants, tenders, scholarships, prizes, subsidies and vouchers for people and organisations in Africa. Free, with no key. Rebuilt about once a day.",
+    "contact": {
+      "name": "SowCo",
+      "url": "https://funding.sowco.co.uk/api.html",
+      "email": "hello@sowco.co.uk"
+    },
+    "license": {
+      "name": "CC BY 4.0",
+      "identifier": "CC-BY-4.0"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://funding.sowco.co.uk"
+    }
+  ],
+  "security": [],
+  "externalDocs": {
+    "url": "https://funding.sowco.co.uk/api.html"
+  },
+  "paths": {
+    "/dist/active-grants.json": {
+      "get": {
+        "operationId": "listFunding",
+        "summary": "Every open listing, as JSON",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/List"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dist/active-grants.csv": {
+      "get": {
+        "operationId": "listFundingCsv",
+        "summary": "Every open listing, as a spreadsheet",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/csv": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/dist/feed.xml": {
+      "get": {
+        "operationId": "newestFunding",
+        "summary": "The 50 newest listings, as RSS",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/xml": {
+                "schema": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "List": {
+        "type": "object",
+        "properties": {
+          "generated_on": {
+            "type": "string",
+            "format": "date"
+          },
+          "licence": {
+            "type": "string"
+          },
+          "credit": {
+            "type": "string"
+          },
+          "attribution": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "count": {
+            "type": "integer"
+          },
+          "grants": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/Listing"
+            }
+          }
+        }
+      },
+      "Listing": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title": {
+            "type": "string"
+          },
+          "summary": {
+            "type": "string"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "grant",
+              "subsidy",
+              "voucher",
+              "prize",
+              "tender",
+              "scholarship"
+            ]
+          },
+          "funder": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              }
+            }
+          },
+          "official_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "application_url": {
+            "type": "string",
+            "format": "uri"
+          },
+          "funding": {
+            "type": "object",
+            "properties": {
+              "amount_status": {
+                "type": "string"
+              },
+              "currency": {
+                "type": "string"
+              },
+              "amount_min": {
+                "type": "number"
+              },
+              "amount_max": {
+                "type": "number"
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          },
+          "deadline": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": [
+                  "fixed",
+                  "rolling"
+                ]
+              },
+              "opens_on": {
+                "type": "string",
+                "format": "date"
+              },
+              "closes_on": {
+                "type": "string",
+                "format": "date"
+              }
+            }
+          },
+          "geography": {
+            "type": "object",
+            "properties": {
+              "regions": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "countries": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "focus_area": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "applicant_type": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "funding_type": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "led_by": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "education_level": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "eligibility_tags": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "computed": {
+            "type": "object",
+            "properties": {
+              "status": {
+                "type": "string",
+                "enum": [
+                  "open",
+                  "upcoming",
+                  "paused"
+                ]
+              },
+              "closes_utc": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date-time"
+              },
+              "countries": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "is_global": {
+                "type": "boolean"
+              },
+              "amount_usd_min": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "amount_usd_max": {
+                "type": [
+                  "number",
+                  "null"
+                ]
+              },
+              "size_tiers": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "dead_link": {
+                "type": "boolean"
+              },
+              "page_url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        },
+        "description": "The main fields. Every field is in schema/opportunity.schema.json. New fields may be added."
+      }
+    }
+  }
+}

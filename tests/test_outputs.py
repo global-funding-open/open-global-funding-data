@@ -31,13 +31,13 @@ def test_build_writes_every_output(repo, make, now):
     row = next(csv.DictReader(io.StringIO((repo / "dist/active-grants.csv").read_text(encoding="utf-8-sig"))))
     assert row["title"].startswith("'=")
     feed = ET.parse(repo / "dist/feed.xml")
-    assert feed.findtext(".//item/link") == "https://example.org/x/#a-first"
+    assert feed.findtext(".//item/link") == "https://example.org/x/listing/a-first.html"
     page = (repo / "_site/index.html").read_text()
     assert '"repo": "owner/name"' in page and "__TITLE__" not in page
     for name in ("grants", "subsidies", "vouchers", "prizes", "tenders", "scholarships"):  # Tabs in the one page.
-        assert f'href="#{name}"' in page
+        assert f'href="all-open-funding.html#{name}"' in page
     assert "oming soon" not in page and "robots.txt" in {p.name for p in (repo / "_site").iterdir()}
-    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "contribute.html", "resources.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "after-you-win.html", "find-help.html", "404.html", *GUIDES}
+    assert {p.name for p in (repo / "_site").glob("*.html")} == {"index.html", "about.html", "api.html", "all-open-funding.html", "contribute.html", "resources.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "after-you-win.html", "find-help.html", "404.html", *GUIDES}
     for path in (repo / "_site").glob("*.html"):
         assert not re.search(r"__[A-Z_]+__", path.read_text())
     assert not list((repo / "_site").glob("_*"))
@@ -53,7 +53,7 @@ def test_every_category_is_published_with_its_own_pages(repo, make, now):
             write_json(repo / f"data/{folder}/{name}.json", make(id=name, category=category, funding_type=[kind], geography={"countries": ["KE"]}))
     assert {g["category"] for g in build(repo, site_url="https://example.org", now=now)} == set(kinds)
     page = (repo / "_site/tenders-in-africa.html").read_text()
-    assert page.count('href="./#tender-') == 3 and "prize-0" not in page and 'rel="canonical" href="https://example.org/tenders-in-africa.html"' in page
+    assert page.count('href="listing/tender-') == 3 and "prize-0" not in page and 'rel="canonical" href="https://example.org/tenders-in-africa.html"' in page
     assert "https://example.org/tenders-in-africa.html" in (repo / "_site/sitemap.xml").read_text()
     assert "tenders-in-africa.html" in (repo / "_site/about.html").read_text()
     assert not (repo / "_site/scholarships-for-african-students.html").exists()  # Too few listings for a page.
@@ -245,7 +245,7 @@ def test_search_engines_get_titles_links_and_facts(repo, make, now):
     assert "<title>Grants, tenders and scholarships in Africa | OpGFD</title>" in home and 'href="grants-and-tenders-in-ghana.html"' in home
     facts = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', home)[1])
     assert [item["@type"] for item in facts["@graph"]] == ["WebSite", "Dataset"]
-    assert "BreadcrumbList" in ghana and "g-3" not in ghana and ghana.index("#g-1") < ghana.index("#g-0")
+    assert "BreadcrumbList" in ghana and "g-3" not in ghana and ghana.index("listing/g-1") < ghana.index("listing/g-0")
     assert "grants-for-ngos-in-africa.html" in ghana and "about.html</loc></url>" in places and "in-ghana.html</loc><lastmod>" in places
 
 
@@ -258,5 +258,44 @@ def test_closing_soon_page_and_open_listings_under_a_guide(repo, make, now):
     (repo / "data/guides/a-guide.md").write_text("---\ntitle: Bid in Ghana\nsummary: How to bid.\nfor_types: [tender]\nown_page: true\nlistings: grants-and-tenders-in-ghana\n---\n\nText.\n")
     build(repo, site_url="https://example.org", now=now)
     soon, guide = ((repo / "_site" / f).read_text() for f in ("funding-closing-this-month-in-africa.html", "guide-a-guide.html"))
-    assert soon.count('href="./#t-') == 3 and "#t-3" not in soon and "https://wa.me/?text=Funding%20closing" in soon
-    assert guide.count('href="./#t-') == 4 and 'href="grants-and-tenders-in-ghana.html"' in guide
+    assert soon.count('href="listing/t-') == 3 and "listing/t-3" not in soon and "https://wa.me/?text=Funding%20closing" in soon
+    assert guide.count('href="listing/t-') == 4 and 'href="grants-and-tenders-in-ghana.html"' in guide
+
+
+def test_each_listing_has_a_page_to_share(repo, make, now):
+    write_json(repo / "data/grants/a-first.json", make(id="a-first", title='Seeds & "tools" <b>'))
+    write_json(repo / "data/grants/b-gone.json", make(id="b-gone", listing_state="withdrawn"))
+    build(repo, site_url="https://example.org", now=now)
+    site = repo / "_site"
+    page = (site / "listing/a-first.html").read_text()
+    assert '<meta property="og:title" content="Seeds &amp; &quot;tools&quot; &lt;b&gt;">' in page and "<b>\n" not in page
+    assert '<link rel="canonical" href="https://example.org/listing/a-first.html">' in page
+    assert "sharer.php?u=https%3A%2F%2Fexample.org%2Flisting%2Fa-first.html" in page and 'id="copy"' in page
+    assert not re.search(r"__[A-Z_]+__", page)
+    gone = (site / "listing/b-gone.html").read_text()  # A shared link still says something once a listing has gone.
+    assert "no longer list this" in gone and 'content="noindex"' in gone and "sharer.php" not in gone
+    places = (site / "sitemap.xml").read_text()
+    assert "listing/a-first.html" in places and "b-gone" not in places
+    api = json.loads((site / "dist/active-grants.json").read_text())
+    assert api["grants"][0]["computed"]["page_url"] == "https://example.org/listing/a-first.html"
+
+
+def test_home_page_can_be_read_without_javascript(repo, make, now):
+    for n in range(12):
+        write_json(repo / f"data/grants/grant-{n}.json", make(id=f"grant-{n}"))
+    build(repo, site_url="https://example.org", now=now)
+    home = (repo / "_site/index.html").read_text().split("<script>")[0]
+    assert home.count('<li class="card">') == 10 and "12 grants" in home
+    assert (repo / "_site/all-open-funding.html").read_text().count('href="listing/grant-') == 12
+
+
+def test_api_description_matches_the_data(repo, make, now):
+    write_json(repo / "data/grants/a-first.json", make(id="a-first"))
+    build(repo, site_url="https://example.org", now=now)
+    spec = json.loads((repo / "_site/openapi.json").read_text())
+    for path in spec["paths"]:
+        assert (repo / "_site" / path.lstrip("/")).exists()
+    api = json.loads((repo / "dist/active-grants.json").read_text())
+    shapes = spec["components"]["schemas"]
+    assert set(api) == set(shapes["List"]["properties"])
+    assert set(api["grants"][0]["computed"]) == set(shapes["Listing"]["properties"]["computed"]["properties"])

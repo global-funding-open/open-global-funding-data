@@ -19,6 +19,7 @@ from urllib.parse import quote
 from calculators import as_resource, load_calculators, show as show_calculator
 from common import FOLDERS, ROOT, allowed_values, closing_moment, config, expand_countries, load_live, load_records, read_json, size_info, status
 from guides import load_guides, to_html
+from listings import address, amount_text, closed_page, deadline_text, first_cards, listing_page, short_line
 
 FILE_KINDS = {"docx": "Word", "xlsx": "Excel", "csv": "Excel", "pptx": "PowerPoint", "pdf": "reading or printing", "zip": "your computer"}
 ORDER = {"open": 0, "upcoming": 1, "paused": 2}
@@ -28,7 +29,7 @@ CSV_COLUMNS = [
     "id", "title", "funder", "category", "status", "summary", "currency", "amount_min", "amount_max", "amount_usd_max", "amount_note",
     "deadline_type", "opens_on", "closes_on", "regions", "countries", "focus_area", "applicant_type",
     "funding_type", "led_by", "education_level", "eligibility_tags", "registration_required", "fiscal_sponsor", "audited_accounts_required", "languages", "official_url", "application_url",
-    "last_verified_on",
+    "last_verified_on", "page_url",
 ]
 
 
@@ -93,6 +94,7 @@ def to_csv(grants):
             "countries": g["computed"]["countries"],
             "languages": g["application"]["languages"],
             "last_verified_on": g["provenance"]["last_verified_on"],
+            "page_url": g["computed"].get("page_url"),
         }
         writer.writerow([csv_cell(flat[c]) for c in CSV_COLUMNS])
     return "\ufeff" + out.getvalue()  # The byte order mark makes Excel read accents correctly.
@@ -108,7 +110,7 @@ def to_rss(grants, site, now):
     newest = sorted(grants, key=lambda g: (g["provenance"]["first_listed_on"], g["id"]), reverse=True)
     for g in newest[:50]:
         item = ET.SubElement(channel, "item")
-        link = f"{base}#{g['id']}"
+        link = base + address(g["id"])
         listed = datetime.fromisoformat(g["provenance"]["first_listed_on"]).replace(tzinfo=timezone.utc)
         for tag, text in (("title", f"{g['title']} ({g['funder']['name']})"), ("link", link),
                           ("description", g["summary"]), ("pubDate", format_datetime(listed))):
@@ -117,39 +119,6 @@ def to_rss(grants, site, now):
         ET.SubElement(item, "guid", isPermaLink="false").text = g["id"]
     ET.indent(rss)
     return '<?xml version="1.0" encoding="UTF-8"?>\n' + ET.tostring(rss, encoding="unicode") + "\n"
-
-
-def money(number, currency):
-    return f"{currency} {number:,.0f}"
-
-
-def amount_text(grant):
-    """The amount in words. docs/index.html says the same thing on its cards."""
-    funding = grant["funding"]
-    low, high, currency = funding.get("amount_min"), funding.get("amount_max"), funding.get("currency")
-    if funding["amount_status"] != "stated":
-        if "max_percent_of_income" in funding:
-            return f"Up to {funding['max_percent_of_income']}% of your yearly income"
-        return funding.get("note") or ("Contract value not stated" if grant["category"] == "tender" else "Amount not stated")
-    if low is None:
-        text = f"Up to {money(high, currency)}"
-    elif high is None:
-        text = f"From {money(low, currency)}"
-    else:
-        text = money(low, currency) if low == high else f"{money(low, currency)} to {money(high, currency)}"
-    return f"{text} {funding['note']}" if "note" in funding else text
-
-
-def deadline_text(grant):
-    deadline, state = grant["deadline"], grant["computed"]["status"]
-    day = lambda value: f"{date.fromisoformat(value):%-d %B %Y}"
-    if state == "paused":
-        return "Paused for now"
-    if state == "upcoming":
-        return f"Opens {day(deadline['opens_on'])}"
-    if deadline["type"] == "fixed":
-        return f"Closes {day(deadline['closes_on'])}"
-    return f"Rolling until {day(deadline['closes_on'])}" if "closes_on" in deadline else "Rolling"
 
 
 def matches(grant, rules, regions, today=None):
@@ -181,7 +150,7 @@ def list_items(grants, noun_of):
     for g in grants:
         name, funder = html.escape(g["title"]), html.escape(g["funder"]["name"])
         facts = " · ".join((noun_of[g["category"]], amount_text(g), deadline_text(g)))
-        items.append(f'<li class="card"><h2><a href="./#{g["id"]}">{name}</a></h2>\n<p class="sub">{funder}</p>\n'
+        items.append(f'<li class="card"><h2><a href="{address(g["id"])}">{name}</a></h2>\n<p class="sub">{funder}</p>\n'
                      f'<p class="facts"><b>{html.escape(facts)}</b></p>\n<p class="text">{html.escape(g["summary"])}</p></li>')
     return "\n".join(items)
 
@@ -332,7 +301,7 @@ def topic_help(match, sections, countries):
     return "\n".join(f"<li>{link}</li>" for link in links)
 
 
-def render_pages(out, site, settings, grants, regions, today, resources, short_guides):
+def render_pages(out, site, settings, grants, regions, today, resources, short_guides, gone):
     """Fill in the templates. Files that start with an underscore are parts, not pages."""
     parts = {p.stem[1:]: p.read_text(encoding="utf-8") for p in out.glob("_*.html")}
     for path in out.glob("_*.html"):
@@ -370,14 +339,20 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
             if country:
                 found.sort(key=lambda g: g["geography"].get("countries") != [country])
             pages[item["page"] + ".html"] = {**item, "found": found}
+    of_kind = {i["category"]: [g for g in grants if g["category"] == i["category"]] for i in site["sections"]}
+    first = site["sections"][0]
+    all_link = '<li><a href="all-open-funding.html">All open funding on one page</a></li>'
+    # The first cards are in the page itself, so it can be read before, or without, JavaScript.
+    panel = (parts["panel"].strip().replace("__FIRST_CARDS__", first_cards(of_kind[first["category"]][:10], regions["countries"], first))
+             .replace("__FIRST_COUNT__", f"{len(of_kind[first['category']])} {html.escape(first['many'])}").replace("__FIRST_NOTE__", html.escape(first["note"])))
     blocks = {
-        "PANEL": parts["panel"].strip(),
+        "PANEL": panel,
         "KINDS": "\n".join(f"<li><strong>{i['name']}:</strong> {i['what']}</li>" for i in sections),
-        "TABS": "\n".join(f'<li><a href="#{i["page"]}">{i["name"]}</a></li>' for i in sections),
+        "TABS": "\n".join(f'<li><a href="all-open-funding.html#{i["page"]}">{i["name"]}</a></li>' for i in sections),
         "CHOICES": "\n".join(f'<label><input type="checkbox" value="{i["name"]}"{" checked" if n == 0 else ""}> {i["name"]}</label>'
                              for n, i in enumerate(sections)),
         "TYPE_OPTIONS": "\n".join(f'<option value="{i["category"]}">{i["one"].capitalize()}</option>' for i in sections),
-        "LISTS": "\n".join(f'<li><a href="{name}">{html.escape(item["title"])}</a></li>' for name, item in pages.items()),
+        "LISTS": all_link + "\n" + "\n".join(f'<li><a href="{name}">{html.escape(item["title"])}</a></li>' for name, item in pages.items()),
         "CREDITS": "\n".join(f"<li>{html.escape(credit)}</li>" for credit in settings["credits"]),
         "CONTACT": contact,
         "EMAIL_POLICY": policy,
@@ -390,7 +365,7 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
     repo_link = f"https://github.com/{settings['repo']}" if settings["repo"] else ""
 
     def more_lists(but=""):
-        return "\n".join(f'<li><a href="{name}">{html.escape(item["title"])}</a></li>' for name, item in pages.items() if name != but)
+        return "\n".join([all_link, *(f'<li><a href="{name}">{html.escape(item["title"])}</a></li>' for name, item in pages.items() if name != but)])
 
     def render(template, page, extra=None):
         for name in ("head", "header", "footer"):
@@ -424,6 +399,31 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
                 {"@type": "ListItem", "position": 2, "name": item["title"], "item": values["SITE_URL"] + name}]}) + "\n</head>")
         (out / name).write_text(lock(render(page, name, extra)), encoding="utf-8")
 
+    # One page for each listing, so it can be shared with its own title and found on its own.
+    (out / "listing").mkdir()
+    kinds = {i["category"]: i for i in site["sections"]}
+    for g in grants:
+        kind, page = kinds[g["category"]], address(g["id"])
+        body = listing_page(g, kind, regions["countries"], of_kind[g["category"]], values["SITE_URL"], site["title"])
+        extra = {"HEADING": g["title"], "DESCRIPTION": f"{amount_text(g)}. {deadline_text(g)}. {g['summary']}"}
+        page_html = parts["listing"].replace("__BODY__", body)
+        if values["SITE_URL"]:
+            page_html = page_html.replace("</head>", structured({"@type": "BreadcrumbList", "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": site["title"], "item": values["SITE_URL"]},
+                {"@type": "ListItem", "position": 2, "name": kind["name"], "item": f"{values['SITE_URL']}all-open-funding.html#{kind['page']}"},
+                {"@type": "ListItem", "position": 3, "name": g["title"], "item": values["SITE_URL"] + page}]}) + "\n</head>")
+        (out / page).write_text(lock(render(page_html, page, extra)), encoding="utf-8")
+    # A shared link must still say something useful after the listing has closed.
+    for g in gone:
+        page = address(g["id"])
+        page_html = parts["listing"].replace("__BODY__", closed_page(g, kinds[g["category"]])).replace("</head>", '<meta name="robots" content="noindex">\n</head>')
+        (out / page).write_text(lock(render(page_html, page, {"HEADING": g["title"], "DESCRIPTION": "This listing is no longer open. See what is open now."})), encoding="utf-8")
+    groups = "\n".join(f'<h2 id="{i["page"]}">{html.escape(i["name"])} ({len(of_kind[i["category"]])})</h2>\n<ul>\n' + "\n".join(map(short_line, of_kind[i["category"]])) + "\n</ul>"
+                       for i in site["sections"] if of_kind[i["category"]])
+    (out / "all-open-funding.html").write_text(lock(render(parts["all"].replace("__GROUPS__", groups), "all-open-funding.html", {
+        "HEADING": "All open funding for Africa", "DAY": today.strftime("%-d %B %Y"),
+        "DESCRIPTION": "Every open grant, tender, scholarship, prize, subsidy and voucher on our list, on one page."})), encoding="utf-8")
+
     own_pages = [g for g in short_guides if g["own_page"]]
     for g in own_pages:
         extra = {"HEADING": g["title"], "DESCRIPTION": g["summary"], "TIME": reading_time(g["body"])}
@@ -433,7 +433,7 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
         (out / f"guide-{g['id']}.html").write_text(lock(render(parts["guide"].replace("__BODY__", to_html(g["body"]) + "\n" + shown), f"guide-{g['id']}.html", extra)), encoding="utf-8")
 
     for path in out.glob("*.html"):
-        if path.name in pages or path.name.startswith("guide-"):
+        if path.name in pages or path.name.startswith("guide-") or path.name == "all-open-funding.html":
             continue
         template = path.read_text(encoding="utf-8")
         own = re.search(r"<!--description: (.*?)-->\n?", template)  # A page can carry its own summary for search engines.
@@ -456,11 +456,12 @@ def render_pages(out, site, settings, grants, regions, today, resources, short_g
 
     if values["SITE_URL"]:
         guides = [f"applying-for-{section['page']}.html" for section in site["sections"]]
-        addresses = ["", "resources.html", *guides, *(f"guide-{g['id']}.html" for g in own_pages), "after-you-win.html", "find-help.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "about.html", "contribute.html", *pages]
+        addresses = ["", "resources.html", *guides, *(f"guide-{g['id']}.html" for g in own_pages), "after-you-win.html", "find-help.html", "paperwork-by-country.html", "calculators.html", "tracker.html", "about.html", "api.html", "contribute.html", "all-open-funding.html", *pages]
+        checked = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + address(g['id']))}</loc><lastmod>{g['provenance']['last_verified_on']}</lastmod></url>\n" for g in grants)
         changed = f"<lastmod>{today.isoformat()}</lastmod>"  # Only for pages that show listings. The others rarely change.
-        rows = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + name)}</loc>{changed if not name or name in pages else ''}</url>\n" for name in addresses)
+        rows = "".join(f"<url><loc>{html.escape(values['SITE_URL'] + name)}</loc>{changed if name in ("", "all-open-funding.html") or name in pages else ''}</url>\n" for name in addresses)
         (out / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                         f"{rows}</urlset>\n", encoding="utf-8")
+                                         f"{rows}{checked}</urlset>\n", encoding="utf-8")
         (out / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {values['SITE_URL']}sitemap.xml\n", encoding="utf-8")
 
 
@@ -469,6 +470,12 @@ def build(root=ROOT, repo="", site_url="", now=None):
     site = config("site", root)
     site["site_url"] = site["site_url"] or site_url
     grants = compile_grants(root, now)
+    if site["site_url"]:
+        for g in grants:
+            g["computed"]["page_url"] = site["site_url"].rstrip("/") + "/" + address(g["id"])
+    open_now = {g["id"] for g in grants}
+    everything = [*load_live(root).values(), *load_records(root / "data" / "archive").values()]
+    gone = [r for r in everything if r["id"] not in open_now]
     dist, out = root / "dist", root / "_site"
     dist.mkdir(exist_ok=True)
 
@@ -502,5 +509,5 @@ def build(root=ROOT, repo="", site_url="", now=None):
         "credits": credits,
     }
     regions = config("regions", root)
-    render_pages(out, site, settings, grants, regions, now.date(), {**guide_blocks(root), **resource_blocks(root, site, regions["countries"])}, load_guides(root))
+    render_pages(out, site, settings, grants, regions, now.date(), {**guide_blocks(root), **resource_blocks(root, site, regions["countries"])}, load_guides(root), gone)
     return grants
