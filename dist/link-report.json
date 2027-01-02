@@ -1,5 +1,5 @@
 {
-  "checked_on": "2027-01-01",
+  "checked_on": "2027-01-02",
   "links": [
     {
       "url": "https://2africa.org/fiscal-sponsorships/",
@@ -512,8 +512,8 @@
       "grants": [
         "resources/epra-solar-register"
       ],
-      "result": "could_not_check",
-      "http_status": 403
+      "result": "ok",
+      "http_status": 200
     },
     {
       "url": "https://equatorsolargroup.com/sectors/institutions-development/",
@@ -784,16 +784,16 @@
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://ideawild.org/application/",
       "grants": [
         "idea-wild-equipment-grant"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://iki-small-grants.de/funding/",
@@ -1370,8 +1370,8 @@
       "grants": [
         "resources/malawi-registration"
       ],
-      "result": "ok",
-      "http_status": 200
+      "result": "could_not_check",
+      "http_status": null
     },
     {
       "url": "https://reliefweb.int/job-terms",
@@ -1578,8 +1578,8 @@
       "grants": [
         "resources/stred-consult-ghana"
       ],
-      "result": "ok",
-      "http_status": 202
+      "result": "could_not_check",
+      "http_status": 502
     },
     {
       "url": "https://support.atingi.org/help/en-gb/23-about-atingi/59-what-is-atingi",
@@ -3141,8 +3141,8 @@
       "grants": [
         "resources/young-africa-elearning"
       ],
-      "result": "could_not_check",
-      "http_status": null
+      "result": "ok",
+      "http_status": 200
     }
   ]
 }
